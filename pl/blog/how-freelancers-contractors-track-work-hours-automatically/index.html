@@ -73,7 +73,7 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Jaka jest najlepsza darmowa aplikacja do rejestrowania czasu pracy dla freelancerów?", "acceptedAnswer": { "@type": "Answer", "text": "Najlepsze darmowe aplikacje oferują automatyczne rejestrowanie, ewidencję projektową i eksport raportów. Aplikacje GPS takie jak Baxilancer oferują bezpłatny okres próbny z rejestrowaniem na podstawie lokalizacji, skanowaniem paragonów i podsumowaniami finansowymi — funkcjami, których aplikacje z ręcznym timerem zazwyczaj nie mają." } },
+      { "@type": "Question", "name": "Jaka jest najlepsza darmowa aplikacja do rejestrowania czasu pracy dla freelancerów?", "acceptedAnswer": { "@type": "Answer", "text": "Najlepsze darmowe aplikacje oferują automatyczne rejestrowanie, ewidencję projektową i eksport raportów. Aplikacje GPS takie jak Baxilancer są darmowe i oferują rejestrowaniem na podstawie lokalizacji, skanowaniem paragonów i podsumowaniami finansowymi — funkcjami, których aplikacje z ręcznym timerem zazwyczaj nie mają." } },
       { "@type": "Question", "name": "Jak działa rejestrowanie czasu pracy przez GPS?", "acceptedAnswer": { "@type": "Answer", "text": "Rejestrowanie czasu przez GPS wykorzystuje usługi lokalizacyjne telefonu do wykrywania, kiedy przyjeżdżasz i wyjeżdżasz z miejsca pracy. Gdy wejdziesz w zarejestrowaną lokalizację projektu, aplikacja rozpoczyna odliczanie bezpieczeństwa (zazwyczaj 10 minut) w celu potwierdzenia, że faktycznie tam pracujesz. Po potwierdzeniu rejestrowanie rozpoczyna się automatycznie." } },
       { "@type": "Question", "name": "Czy automatyczne rejestrowanie czasu jest dokładne?", "acceptedAnswer": { "@type": "Answer", "text": "Tak. Automatyczne rejestrowanie oparte na GPS jest dokładne do kilku metrów od lokalizacji budowy. Eliminuje błędy ludzkie takie jak zapominanie o uruchomieniu lub zatrzymaniu timera, zaokrąglanie godzin czy zgadywanie na koniec tygodnia. Większość systemów zawiera również opcję ręcznej korekty." } },
       { "@type": "Question", "name": "Czy mogę rejestrować czas dla wielu projektów w ciągu jednego dnia?", "acceptedAnswer": { "@type": "Answer", "text": "Tak. Aplikacje GPS wykrywają, na której budowie się znajdujesz i automatycznie przypisują godziny do właściwego projektu. Jeśli odwiedzisz trzy różne budowy w ciągu dnia, każda wizyta jest rejestrowana i przypisana do odpowiedniego projektu bez ręcznego wprowadzania danych." } },
@@ -143,6 +143,8 @@
     .step-flow .step::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 32px; height: 32px; background: var(--primary-green); color: #ffffff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
     @media (max-width: 600px) { h1 { font-size: 24px; } h2 { font-size: 20px; } .comparison-table { font-size: 13px; } .comparison-table th, .comparison-table td { padding: 8px 10px; } }
   </style>
+  <link rel="stylesheet" href="/assets/modern.css?v=1" />
+  <script src="/assets/modern.js?v=1" defer></script>
 </head>
 <body>
 
@@ -538,7 +540,7 @@
   <h2 id="faq">Najczęściej zadawane pytania</h2>
   <div class="card">
     <h3 style="margin-top: 0;">Jaka jest najlepsza darmowa aplikacja do rejestrowania czasu dla freelancerów?</h3>
-    <p>Najlepsze darmowe aplikacje oferują automatyczne rejestrowanie, ewidencję projektową i eksport raportów. Aplikacje GPS jak Baxilancer oferują bezpłatny okres próbny z rejestrowaniem po lokalizacji, skanowaniem paragonów i podsumowaniami finansowymi. Dla podstawowych potrzeb Toggl i Clockify oferują darmowe plany z ręcznymi timerami.</p>
+    <p>Najlepsze darmowe aplikacje oferują automatyczne rejestrowanie, ewidencję projektową i eksport raportów. Aplikacje GPS jak Baxilancer są darmowe i oferują rejestrowaniem po lokalizacji, skanowaniem paragonów i podsumowaniami finansowymi. Dla podstawowych potrzeb Toggl i Clockify oferują darmowe plany z ręcznymi timerami.</p>
     <h3>Jak działa rejestrowanie czasu przez GPS?</h3>
     <p>Wykorzystuje usługi lokalizacyjne telefonu do wykrywania, kiedy przyjeżdżasz i wyjeżdżasz z budowy. Gdy wejdziesz w zarejestrowaną lokalizację, aplikacja rozpoczyna 10-minutowe odliczanie bezpieczeństwa. Po potwierdzeniu rejestrowanie rozpoczyna się automatycznie i zapisuje do kalendarza per projekt.</p>
     <h3>Czy automatyczne rejestrowanie czasu jest dokładne?</h3>
