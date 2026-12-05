@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <script src="/assets/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/footer.css" />
+  <script src="/assets/footer.js?v=blg" defer></script>
+
+  <title>QuickBooks export for contractors | BAXILANCER</title>
+  <meta name="description" content="Export customers, invoices and receipts from BAXILANCER as files QuickBooks Online imports, with your sales tax. Built for US contractors." />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+
+  <link rel="canonical" href="https://www.baxilancer.ovh/quickbooks-export/" />
+
+  <!-- hreflang – all languages -->
+  <link rel="alternate" href="https://www.baxilancer.ovh/quickbooks-export/" hreflang="en" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/quickbooks-export/" hreflang="en-US" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/sk/quickbooks-export/" hreflang="sk" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/de/quickbooks-export/" hreflang="de" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/es/quickbooks-export/" hreflang="es" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/pl/quickbooks-export/" hreflang="pl" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/quickbooks-export/" hreflang="x-default" />
+
+  <!-- Favicon & app icons -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="/favicon-256x256.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="msapplication-TileImage" content="/favicon-192x192.png" />
+  <meta name="msapplication-TileColor" content="#3D642D" />
+  <meta name="theme-color" content="#3D642D" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="QuickBooks export for contractors | BAXILANCER" />
+  <meta property="og:description" content="Customers, invoices and receipts as files QuickBooks Online imports, sales tax included." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BAXILANCER" />
+  <meta property="og:url" content="https://www.baxilancer.ovh/quickbooks-export/" />
+  <meta property="og:image" content="https://www.baxilancer.ovh/logo.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="QuickBooks export for contractors | BAXILANCER" />
+  <meta name="twitter:description" content="Customers, invoices and receipts as files QuickBooks Online imports, sales tax included." />
+  <meta name="twitter:image" content="https://www.baxilancer.ovh/logo.png" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BAXILANCER",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "iOS, Android",
+    "description": "Automatic time tracking app for freelancers with GPS-based tracking, AI receipt scanning and project reports.",
+    "url": "https://www.baxilancer.ovh/",
+    "availableLanguage": ["en", "sk", "de", "es", "pl"],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "BAXILANCER",
+      "url": "https://www.baxilancer.ovh/"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "BAXILANCER",
+    "url": "https://www.baxilancer.ovh/",
+    "logo": "https://www.baxilancer.ovh/logo.png",
+    "email": "baxilancer@gmail.com",
+    "sameAs": ["https://instagram.com/baxilancer.app"]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does BAXILANCER work with QuickBooks?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It exports customers, invoices and receipts as files that QuickBooks Online imports. It is a file export, not a live connection."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the export cost extra?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. BAXILANCER is free on iOS and Android, including the QuickBooks export."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I charge sales tax on my invoices?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Save your tax name once, and mark individual projects as taxable or not. A project in another area can use a different rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will I get duplicates if I export twice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. By default only new customers, invoices and expenses are exported. You can reset that at any time."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary-green: #3D642D;
+      --primary-green-dark: #304F23;
+      --accent-yellow: #F6B600;
+      --bg-grey: #F2F3F3;
+      --border-grey: #D7D7D7;
+      --text-main: #111827;
+      --text-muted: #4B5563;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background: var(--bg-grey);
+    }
+
+    header {
+      background: #ffffff;
+      padding: 24px 20px 48px;
+      border-bottom: 1px solid var(--border-grey);
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      position: relative;
+      text-align: center;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .logo-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 12px;
+      background: var(--bg-grey);
+      object-fit: contain;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      font-size: 36px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary-green);
+    }
+
+    .logo-text span {
+      color: var(--accent-yellow);
+    }
+
+    .lang-switcher {
+      margin-left: auto;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .lang-link {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-grey);
+      font-size: 12px;
+      background: #ffffff;
+      color: var(--text-main);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .lang-link:hover {
+      border-color: var(--primary-green);
+      color: var(--primary-green);
+    }
+
+    .lang-link.active {
+      background: var(--primary-green);
+      color: #ffffff;
+      border-color: var(--primary-green);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--primary-green);
+      color: var(--primary-green);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 10px 0 10px;
+      color: var(--primary-green);
+    }
+
+    .subtitle {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.55;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: var(--primary-green);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      border: none;
+      box-shadow: 0 8px 16px rgba(61, 100, 45, 0.25);
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-green-dark);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 16px 60px;
+    }
+
+    h2 {
+      font-size: 26px;
+      margin-bottom: 16px;
+      color: var(--primary-green);
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 0 20px 22px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+      border: 1px solid var(--border-grey);
+    }
+
+    .card h3 {
+      margin: 0 -20px 14px;
+      padding: 10px 20px;
+      font-size: 16px;
+      font-weight: 700;
+      background: var(--accent-yellow);
+      color: var(--text-main);
+      border-radius: 16px 16px 0 0;
+      border-bottom: 1px solid var(--border-grey);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .text-link {
+      color: var(--primary-green);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 32px;
+      font-size: 14px;
+      color: #6b7280;
+      border-top: 1px solid var(--border-grey);
+      background: #ffffff;
+    }
+
+    footer a {
+      color: inherit;
+    }
+
+    footer a:hover {
+      color: var(--primary-green);
+    }
+
+    
+
+    
+      @media (min-width: 761px) { .grid.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+  <link rel="stylesheet" href="/assets/modern.css?v=1" />
+  <script src="/assets/modern.js?v=1" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="header-top">
+      <a class="brand" href="/">
+        <img src="/favicon-192x192.png" alt="BAXILANCER logo" class="logo-icon" width="72" height="72">
+        <div class="logo-text"><span>BAXI</span>LANCER</div>
+      </a>
+
+	      <div class="lang-switcher">
+	        <a href="/quickbooks-export/" class="lang-link active">🇬🇧 EN</a>
+	        <a href="/de/quickbooks-export/" class="lang-link">🇩🇪 DE</a>
+	        <a href="/es/quickbooks-export/" class="lang-link">🇪🇸 ES</a>
+	        <a href="/pl/quickbooks-export/" class="lang-link">🇵🇱 PL</a>
+	        <a href="/sk/quickbooks-export/" class="lang-link">🇸🇰 SK</a>
+	      </div>
+	    </div>
+
+    <div class="hero-copy" style="text-align:center; margin-top:8px;">
+      <div class="pill">QUICKBOOKS</div>
+      <h1>Your job tracking, ready for QuickBooks</h1>
+      <p class="subtitle">
+        Track time, snap receipts and finish the job. When it is time to bill, send customers, invoices and expenses to QuickBooks Online without retyping.
+      </p>
+      <div class="store-badges" style="display: flex; gap: 16px; justify-content: center; align-items: center; margin-top: 24px; flex-wrap: wrap;">
+  <a href="https://apps.apple.com/us/app/baxilancer/id6757809629" target="_blank" rel="noopener noreferrer">
+    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1711929600" alt="Download on the App Store" style="height: 44px; border-radius: 6px; transform: translateY(2px);">
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.tomakles.baxilancer" target="_blank" style="display: flex; align-items: center;" title="Get it on Google Play">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height: 64px;">
+  </a>
+</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <h2>Three files, three steps</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Customers</h3>
+        <p>
+          Your clients with e-mail, phone and billing address, one customer per client. Import them under Settings &gt; Import data.
+        </p>
+      </div>
+      <div class="card">
+        <h3>2. Invoices</h3>
+        <p>
+          One invoice per finished project, with the project total and your sales tax. Invoice numbers continue where you stopped.
+        </p>
+      </div>
+      <div class="card">
+        <h3>3. Expenses</h3>
+        <p>
+          Receipt items as a bank upload, matched to the QuickBooks account you choose, with the sales tax you actually paid. Banking &gt; Upload from file.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>What the app takes care of</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Sales tax, set once</h3>
+        <p>
+          Switch it on and save your tax name. A job in another area can carry its own rate. QuickBooks adds the tax on the invoice.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Receipts that match your card</h3>
+        <p>
+          Items include their share of the sales tax you paid, so a receipt adds up to the cent with your card statement.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Nothing entered twice</h3>
+        <p>
+          Only new work is exported by default. Export again next month and QuickBooks does not get duplicates.
+        </p>
+      </div>
+      <div class="card">
+        <h3>A check before you export</h3>
+        <p>
+          The app shows what is ready and what is still missing, such as a client e-mail or a project total.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Turn it on</h3>
+        <p>
+          In Export Reports, choose QuickBooks. Add a billing address to your clients once.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Check</h3>
+        <p>
+          See what is ready and what is still missing before you download anything.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Import</h3>
+        <p>
+          Download the files, open QuickBooks and use Import data.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Good to know</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>QuickBooks Online (US)</h3>
+        <p>
+          Made for US contractors and US dollars. You import the files yourself in QuickBooks. It is a file export, not a live sync.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Sales tax rates stay in QuickBooks</h3>
+        <p>
+          You create the rate in QuickBooks once and match the tax name when you import. QuickBooks calculates the final tax.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Hours are optional</h3>
+        <p>
+          A timesheet file is available if you use QuickBooks Time.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Not affiliated with Intuit</h3>
+        <p>
+          QuickBooks is a trademark of Intuit Inc. BAXILANCER is an independent app and is not endorsed by Intuit.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Does BAXILANCER work with QuickBooks?</h3>
+        <p>
+          Yes. It exports customers, invoices and receipts as files that QuickBooks Online imports. It is a file export, not a live connection.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3>Does the export cost extra?</h3>
+        <p>
+          No. BAXILANCER is free on iOS and Android, including the QuickBooks export.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I charge sales tax on my invoices?</h3>
+        <p>
+          Yes. Save your tax name once, and mark individual projects as taxable or not. A project in another area can use a different rate.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3>Will I get duplicates if I export twice?</h3>
+        <p>
+          No. By default only new customers, invoices and expenses are exported. You can reset that at any time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Pages to explore</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Project reports</h3>
+        <p>
+          Reports for invoicing and taxes.
+          <a class="text-link" href="/reports/">See reports</a>.
+        </p>
+      </div>
+      <div class="card">
+        <h3>AI receipt scanning</h3>
+        <p>
+          Link materials to projects and keep an audit trail.
+          <a class="text-link" href="/receipt-scanner/">See receipt scanning</a>.
+        </p>
+      </div>
+      <div class="card">
+        <h3>GPS time tracking</h3>
+        <p>
+          The foundation: reliable hours on every job site.
+          <a class="text-link" href="/gps-time-tracking/">See time tracking</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 BAXILANCER • <a href="/">Home</a> • <a href="/guides/">Guides</a> • <a href="/privacy/">Privacy</a> • Contact: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>
+</footer>
+
+</body>
+</html>

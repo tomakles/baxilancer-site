@@ -37,6 +37,12 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://www.baxilancer.ovh/quickbooks-export/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
   <!-- === EN: Blog === -->
   <url>
@@ -118,6 +124,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.baxilancer.ovh/de/quickbooks-export/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.baxilancer.ovh/de/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -177,6 +189,12 @@
     <loc>https://www.baxilancer.ovh/es/reports/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.baxilancer.ovh/es/quickbooks-export/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -242,6 +260,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.baxilancer.ovh/pl/quickbooks-export/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.baxilancer.ovh/pl/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -301,6 +325,12 @@
     <loc>https://www.baxilancer.ovh/sk/reports/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.baxilancer.ovh/sk/quickbooks-export/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
