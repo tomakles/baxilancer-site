@@ -10,6 +10,7 @@
     root.classList.add("m-js");
     progressBar();
     faqAccordion();
+    storeLinks();
     if (!reduceMotion) {
       reveal();
       spotlight();
@@ -140,6 +141,59 @@
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
           set(!item.classList.contains("is-open"));
+        }
+      });
+    });
+  }
+
+  // Store links say where the visitor came from: Google Play's acquisition report counts installs per utm_source (from the
+  // referrer parameter), and Analytics gets a store_click event per click (App Store too). The source is the page's utm_*
+  // parameters (kept for the whole visit, e.g. the Instagram bio link), else the referring site, else "website".
+  function storeLinks() {
+    var KEY = "bx-utm";
+    var clean = function (v) { return String(v || "").replace(/[^A-Za-z0-9._-]/g, "").slice(0, 60); };
+    var utm = null;
+    try {
+      var q = new URLSearchParams(window.location.search);
+      if (q.get("utm_source")) {
+        utm = { source: q.get("utm_source"), medium: q.get("utm_medium"), campaign: q.get("utm_campaign") };
+        sessionStorage.setItem(KEY, JSON.stringify(utm));
+      } else {
+        utm = JSON.parse(sessionStorage.getItem(KEY) || "null");
+      }
+    } catch (e) {
+      utm = null;
+    }
+    if (!utm || !clean(utm.source)) {
+      var ref = "";
+      try {
+        ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "";
+      } catch (e) {
+        ref = "";
+      }
+      utm = ref && ref !== window.location.hostname.replace(/^www\./, "")
+        ? { source: ref, medium: "referral", campaign: "" }
+        : { source: "website", medium: "web", campaign: "" };
+    }
+    var src = clean(utm.source) || "website";
+    var med = clean(utm.medium) || "web";
+    var camp = clean(utm.campaign);
+    var links = document.querySelectorAll('a[href*="play.google.com/store/apps/details"], a[href*="apps.apple.com/"]');
+    Array.prototype.forEach.call(links, function (a) {
+      var isPlay = a.href.indexOf("play.google.com") !== -1;
+      if (isPlay && a.href.indexOf("referrer=") === -1) {
+        var r = "utm_source=" + src + "&utm_medium=" + med + (camp ? "&utm_campaign=" + camp : "");
+        a.href += (a.href.indexOf("?") === -1 ? "?" : "&") + "referrer=" + encodeURIComponent(r);
+      }
+      a.addEventListener("click", function () {
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "store_click", {
+            store: isPlay ? "google_play" : "app_store",
+            traffic_source: src,
+            traffic_medium: med,
+            traffic_campaign: camp,
+            link_page: window.location.pathname
+          });
         }
       });
     });

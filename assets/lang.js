@@ -14,6 +14,21 @@
         "fbclid",
         "gclid",
       ];
+      // keep where the visitor came from for this visit (modern.js puts it on the store links) before the URL is cleaned
+      if (url.searchParams.get("utm_source")) {
+        try {
+          sessionStorage.setItem(
+            "bx-utm",
+            JSON.stringify({
+              source: url.searchParams.get("utm_source"),
+              medium: url.searchParams.get("utm_medium") || "",
+              campaign: url.searchParams.get("utm_campaign") || "",
+            }),
+          );
+        } catch {
+          /* storage blocked: the links fall back to the referring site */
+        }
+      }
       let changed = false;
       for (const p of seoParams) {
         if (url.searchParams.has(p)) {
