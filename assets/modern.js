@@ -146,6 +146,24 @@
     });
   }
 
+  // Anonymous counter (no cookies, no IP, no consent needed): one row per page view and per store click with the visit's
+  // source, so e-mail and social visits show up even when the visitor ignores the cookie banner. Insert-only table.
+  var BX_COUNT_URL = "https://yvtupqfrmhtrfjuuevjf.supabase.co/rest/v1/web_events";
+  var BX_COUNT_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl2dHVwcWZybWh0cmZqdXVldmpmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY4NTYzMDYsImV4cCI6MjA3MjQzMjMwNn0.8kdsZjuUN3IG1W0PvbdBhHpwHXw77TpPm4GKcfZ_ry4"; // public anon key (role anon, insert-only on this table)
+  function bxCount(row) {
+    try {
+      if (/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname)) return;
+      row.path = String(window.location.pathname || "/").slice(0, 200);
+      row.lang = String(document.documentElement.lang || "").slice(0, 5);
+      fetch(BX_COUNT_URL, {
+        method: "POST",
+        keepalive: true,
+        headers: { "apikey": BX_COUNT_KEY, "Authorization": "Bearer " + BX_COUNT_KEY, "Content-Type": "application/json", "Prefer": "return=minimal" },
+        body: JSON.stringify(row)
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
   // Store links say where the visitor came from: Google Play's acquisition report counts installs per utm_source (from the
   // referrer parameter), and Analytics gets a store_click event per click (App Store too). The source is the page's utm_*
   // parameters (kept for the whole visit, e.g. the Instagram bio link), else the referring site, else "website".
@@ -178,6 +196,7 @@
     var src = clean(utm.source) || "website";
     var med = clean(utm.medium) || "web";
     var camp = clean(utm.campaign);
+    bxCount({ event: "view", source: src, medium: med, campaign: camp });
     var links = document.querySelectorAll('a[href*="play.google.com/store/apps/details"], a[href*="apps.apple.com/"]');
     Array.prototype.forEach.call(links, function (a) {
       var isPlay = a.href.indexOf("play.google.com") !== -1;
@@ -186,6 +205,7 @@
         a.href += (a.href.indexOf("?") === -1 ? "?" : "&") + "referrer=" + encodeURIComponent(r);
       }
       a.addEventListener("click", function () {
+        bxCount({ event: "store_click", source: src, medium: med, campaign: camp, store: isPlay ? "android" : "ios" });
         if (typeof window.gtag === "function") {
           window.gtag("event", "store_click", {
             store: isPlay ? "google_play" : "app_store",
