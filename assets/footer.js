@@ -1,5 +1,5 @@
 (() => {
-  const GA_MEASUREMENT_ID = "G-Y7LM47GKKD";
+  const GA_MEASUREMENT_ID = "G-91YQFQX744"; // same property as the Firebase snippet on the home pages (baxilancer GA4)
   const ANALYTICS_CONSENT_KEY = "baxilancer_analytics_consent_v1"; // 'granted' | 'denied'
 
   const supported = {
@@ -183,8 +183,17 @@
     }
   };
 
+  // The home pages already load this property through the Firebase snippet; loading it here too would count each
+  // home page view twice, so there we only lift the opt-out.
+  const firebaseAnalyticsOnPage = () =>
+    [...document.scripts].some((s) => !s.src && s.textContent.includes("getAnalytics("));
+
   const enableGoogleAnalytics = () => {
     if (!GA_MEASUREMENT_ID) return;
+    if (firebaseAnalyticsOnPage()) {
+      window[`ga-disable-${GA_MEASUREMENT_ID}`] = false;
+      return;
+    }
 
     window[`ga-disable-${GA_MEASUREMENT_ID}`] = false;
     ensurePreconnect("https://www.googletagmanager.com");

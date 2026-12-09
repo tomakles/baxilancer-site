@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <script src="/assets/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/footer.css" />
+  <script src="/assets/footer.js?v=ga2" defer></script>
+
+  <title>Contractor Hourly Rate Calculator: What Did That Job Really Pay? | BAXILANCER</title>
+  <meta name="description" content="Free calculator for contractors and tradespeople: find the real hourly rate of a flat-rate job, and the hourly rate you need to charge to hit your income goal." />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+  <link rel="canonical" href="https://www.baxilancer.ovh/tools/contractor-hourly-rate-calculator/" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#3D642D" />
+
+  <meta property="og:title" content="Contractor Hourly Rate Calculator | BAXILANCER" />
+  <meta property="og:description" content="What did that flat-rate job really pay per hour? And what should you charge? Free calculator for contractors and trades." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BAXILANCER" />
+  <meta property="og:url" content="https://www.baxilancer.ovh/tools/contractor-hourly-rate-calculator/" />
+  <meta property="og:image" content="https://www.baxilancer.ovh/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Contractor Hourly Rate Calculator",
+        "url": "https://www.baxilancer.ovh/tools/contractor-hourly-rate-calculator/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (web browser)",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@type": "Organization", "name": "BAXILANCER", "url": "https://www.baxilancer.ovh/" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I calculate the real hourly rate of a flat-rate job?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Take the price you charged, subtract what you spent on materials and other job costs, and divide by every hour the job took, including return visits and the time you spent on site beyond the estimate." }
+          },
+          {
+            "@type": "Question",
+            "name": "How much should a contractor charge per hour?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Add the income you want to take home to your yearly business costs (insurance, vehicle, tools, phone, software), then divide by the hours you can actually bill in a year. Most solo tradespeople bill far fewer hours than they work, because of driving, quoting, shopping for parts and paperwork." }
+          },
+          {
+            "@type": "Question",
+            "name": "How many billable hours does a solo contractor have in a year?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It varies, but billing 25 to 32 hours in a 45 to 50 hour week is common for one-person businesses. Track your real hours for a month to find your own number." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary-green: #3D642D;
+      --primary-green-dark: #304F23;
+      --accent-yellow: #F6B600;
+      --bg-grey: #F2F3F3;
+      --border-grey: #D7D7D7;
+      --text-main: #111827;
+      --text-muted: #4B5563;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--text-main); background: var(--bg-grey); line-height: 1.55; }
+    header { background: #fff; padding: 24px 20px 40px; border-bottom: 1px solid var(--border-grey); }
+    .header-inner { max-width: 960px; margin: 0 auto; text-align: center; }
+    .brand { display: inline-flex; align-items: center; gap: 20px; text-decoration: none; color: inherit; }
+    .logo-icon { width: 64px; height: 64px; border-radius: 12px; background: var(--bg-grey); object-fit: contain; }
+    .logo-text { font-weight: 800; font-size: 32px; letter-spacing: 0.08em; color: var(--primary-green); }
+    .logo-text span { color: var(--accent-yellow); }
+    .pill { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--bg-grey); color: var(--primary-green); font-size: 13px; font-weight: 700; letter-spacing: 0.04em; margin-top: 24px; }
+    h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; margin: 12px 0 8px; }
+    .subtitle { color: var(--text-muted); font-size: 18px; max-width: 680px; margin: 0 auto; }
+    main { max-width: 960px; margin: 0 auto; padding: 32px 20px 56px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .card { background: #fff; border: 1px solid var(--border-grey); border-radius: 20px; padding: 24px; }
+    .card h2 { margin: 0 0 4px; font-size: 22px; }
+    .card .hint { color: var(--text-muted); margin: 0 0 16px; font-size: 15px; }
+    label { display: block; font-weight: 600; font-size: 14px; margin: 14px 0 6px; }
+    label small { font-weight: 400; color: var(--text-muted); }
+    .field { display: flex; align-items: center; border: 1px solid var(--border-grey); border-radius: 12px; background: #fff; overflow: hidden; }
+    .field span { padding: 0 12px; color: var(--text-muted); font-size: 15px; }
+    .field input { flex: 1; border: 0; padding: 12px 12px 12px 0; font-size: 17px; min-width: 0; background: transparent; }
+    .field input:focus { outline: none; }
+    .field:focus-within { border-color: var(--primary-green); box-shadow: 0 0 0 3px rgba(61,100,45,0.15); }
+    .result { margin-top: 20px; padding: 16px; border-radius: 14px; background: #f3f7f1; }
+    .result .big { font-size: 34px; font-weight: 800; color: var(--primary-green); line-height: 1.1; }
+    .result p { margin: 6px 0 0; color: var(--text-muted); font-size: 15px; }
+    .section { margin-top: 40px; }
+    .section h2 { font-size: 24px; margin-bottom: 8px; }
+    .section p, .section li { color: var(--text-muted); font-size: 17px; }
+    .cta { text-align: center; }
+    .store-badges { display: flex; gap: 16px; justify-content: center; align-items: center; margin-top: 16px; flex-wrap: wrap; }
+    footer { text-align: center; padding: 24px; color: var(--text-muted); font-size: 14px; }
+    footer a { color: var(--text-muted); }
+    footer a:hover { color: var(--primary-green); }
+  </style>
+  <link rel="stylesheet" href="/assets/modern.css?v=1" />
+  <script src="/assets/modern.js?v=1" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <img src="/favicon-192x192.png" alt="BAXILANCER logo" class="logo-icon" width="64" height="64">
+      <div class="logo-text"><span>BAXI</span>LANCER</div>
+    </a>
+    <div><span class="pill">FREE TOOL FOR CONTRACTORS &amp; TRADES</span></div>
+    <h1>Contractor Hourly Rate Calculator</h1>
+    <p class="subtitle">What did that flat-rate job really pay you per hour? And what do you need to charge to hit your income goal? Two quick calculators, no sign-up.</p>
+  </div>
+</header>
+
+<main>
+  <div class="grid">
+    <section class="card" aria-labelledby="real-rate">
+      <h2 id="real-rate">1. What did that job really pay?</h2>
+      <p class="hint">For a flat-rate or fixed-price job.</p>
+
+      <label for="price">Price you charged</label>
+      <div class="field"><span>$</span><input id="price" type="number" inputmode="decimal" min="0" step="any" value="2400"></div>
+
+      <label for="materials">Materials and other job costs <small>(parts, rentals, dump fees)</small></label>
+      <div class="field"><span>$</span><input id="materials" type="number" inputmode="decimal" min="0" step="any" value="650"></div>
+
+      <label for="hours">Hours the job actually took <small>(every visit, all days)</small></label>
+      <div class="field"><span>h</span><input id="hours" type="number" inputmode="decimal" min="0" step="any" value="38"></div>
+
+      <label for="quoted">Hours you estimated when you quoted <small>(optional)</small></label>
+      <div class="field"><span>h</span><input id="quoted" type="number" inputmode="decimal" min="0" step="any" value="24"></div>
+
+      <div class="result" aria-live="polite">
+        <div class="big" id="real-out">$0/h</div>
+        <p id="real-note"></p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="target-rate">
+      <h2 id="target-rate">2. What should you charge per hour?</h2>
+      <p class="hint">Work it out from the income you want.</p>
+
+      <label for="income">Income you want to take home per year <small>(before tax)</small></label>
+      <div class="field"><span>$</span><input id="income" type="number" inputmode="decimal" min="0" step="any" value="70000"></div>
+
+      <label for="costs">Yearly business costs <small>(insurance, truck, tools, phone, software)</small></label>
+      <div class="field"><span>$</span><input id="costs" type="number" inputmode="decimal" min="0" step="any" value="18000"></div>
+
+      <label for="billable">Billable hours per week <small>(hours a client actually pays for)</small></label>
+      <div class="field"><span>h</span><input id="billable" type="number" inputmode="decimal" min="0" step="any" value="28"></div>
+
+      <label for="weeks">Weeks you work per year <small>(minus vacation, holidays, sick days)</small></label>
+      <div class="field"><span>wk</span><input id="weeks" type="number" inputmode="decimal" min="0" step="any" value="46"></div>
+
+      <div class="result" aria-live="polite">
+        <div class="big" id="target-out">$0/h</div>
+        <p id="target-note"></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="section">
+    <h2>Why your real hourly rate is lower than you think</h2>
+    <p>A flat-rate quote is a bet on how long the job will take. When it runs long (one more trip for parts, a second coat, a client who asks for "one more thing while you're here"), the price stays the same and your hourly rate drops. Most people only find out at tax time, if ever.</p>
+    <p>The fix is simple: write down the real hours of every job for a month. Then compare them with your estimates. You'll see which kinds of jobs you underquote, and by how much.</p>
+  </section>
+
+  <section class="section">
+    <h2>How to use the numbers</h2>
+    <ul>
+      <li><strong>Real rate below your target rate?</strong> Quote that kind of job higher, or bill it hourly.</li>
+      <li><strong>Hours always over the estimate?</strong> Add a buffer to your quotes for that job type.</li>
+      <li><strong>Fewer billable hours than you thought?</strong> Driving, quoting and buying parts eat the week. Your hourly rate has to cover them.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Questions</h2>
+    <p><strong>How do I calculate the real hourly rate of a flat-rate job?</strong><br>Price minus materials and job costs, divided by every hour the job took.</p>
+    <p><strong>How much should a contractor charge per hour?</strong><br>Income goal plus yearly business costs, divided by the hours you can actually bill in a year.</p>
+    <p><strong>How many billable hours does a solo contractor have?</strong><br>Billing 25 to 32 hours in a 45 to 50 hour week is common for one-person businesses. Track a month of real hours to find yours.</p>
+  </section>
+
+  <section class="section card cta">
+    <h2 style="margin-top:0;">Stop guessing your hours</h2>
+    <p>Baxilancer is a GPS time clock for contractors: save a job address, and the timer runs while you're on site. Every job shows its real hours, materials from your scanned receipts and your real hourly rate.</p>
+    <div class="store-badges">
+      <a href="https://apps.apple.com/us/app/baxilancer/id6757809629" target="_blank" rel="noopener noreferrer">
+        <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1711929600" alt="Download on the App Store" style="height: 44px; border-radius: 6px; transform: translateY(2px);">
+      </a>
+      <a href="https://play.google.com/store/apps/details?id=com.tomakles.baxilancer" target="_blank" rel="noopener" style="display: flex; align-items: center;" title="Get it on Google Play">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height: 64px;">
+      </a>
+    </div>
+    <p style="font-size:15px;">More: <a href="/gps-time-tracking-for-contractors/">GPS time tracking for contractors</a> • <a href="/guides/">Trade guides</a></p>
+  </section>
+</main>
+
+<footer>
+  © 2026 BAXILANCER • <a href="/">Home</a> • <a href="/guides/">Guides</a> • <a href="/privacy/">Privacy</a> • Contact: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>
+</footer>
+
+<script>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var num = function (id) { var v = parseFloat($(id).value); return isFinite(v) && v > 0 ? v : 0; };
+    var money = function (v) { return "$" + (Math.round(v * 100) / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+
+    function real() {
+      var price = num("price"), mat = num("materials"), hours = num("hours"), quoted = num("quoted");
+      if (!hours) { $("real-out").textContent = "–"; $("real-note").textContent = "Enter the hours the job took."; return; }
+      var rate = (price - mat) / hours;
+      $("real-out").textContent = money(rate) + "/h";
+      var note = "That's " + money(price - mat) + " for your labor over " + hours + " hours.";
+      if (quoted && hours > quoted) {
+        var planned = (price - mat) / quoted;
+        note += " At your estimate of " + quoted + " hours it would have been " + money(planned) + "/h, so the extra " +
+          (Math.round((hours - quoted) * 10) / 10) + " hours cost you " + money(planned - rate) + " on every hour.";
+      }
+      $("real-note").textContent = note;
+    }
+
+    function target() {
+      var inc = num("income"), costs = num("costs"), bill = num("billable"), weeks = num("weeks");
+      var hours = bill * weeks;
+      if (!hours) { $("target-out").textContent = "–"; $("target-note").textContent = "Enter billable hours and weeks."; return; }
+      var rate = (inc + costs) / hours;
+      $("target-out").textContent = money(rate) + "/h";
+      $("target-note").textContent = "You need " + money(inc + costs) + " a year from about " + Math.round(hours).toLocaleString("en-US") +
+        " billable hours. Each unbilled hour a week costs you about " + money(rate * weeks) + " a year.";
+    }
+
+    ["price", "materials", "hours", "quoted"].forEach(function (id) { $(id).addEventListener("input", real); });
+    ["income", "costs", "billable", "weeks"].forEach(function (id) { $(id).addEventListener("input", target); });
+    real(); target();
+  })();
+</script>
+</body>
+</html>
