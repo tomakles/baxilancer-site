@@ -7,8 +7,8 @@
   <link rel="stylesheet" href="/assets/footer.css" />
   <script src="/assets/footer.js?v=ga2" defer></script>
 
-  <title>Time tracking app for electricians: GPS, receipts, billing | BAXILANCER</title>
-  <meta name="description" content="A practical guide for electricians: how to track work hours and receipts per job, why GPS time tracking helps, and how to create cleaner billing history." />
+  <title>Time Tracking App for Electricians: Free GPS Time Clock | BAXILANCER</title>
+  <meta name="description" content="A free GPS time clock for solo electricians: the timer runs while you are at a job, wire and parts receipts land on the right job, and hours become invoices." />
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
   <link rel="canonical" href="https://www.baxilancer.ovh/guides/time-tracking-for-electricians/" />
 
@@ -34,8 +34,8 @@
   <meta name="theme-color" content="#3D642D" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Time tracking app for electricians: GPS, receipts, billing | BAXILANCER" />
-  <meta property="og:description" content="A practical guide for electricians: track work hours and receipts per job, use GPS tracking, and keep clean billing history." />
+  <meta property="og:title" content="Time Tracking App for Electricians: Free GPS Time Clock | BAXILANCER" />
+  <meta property="og:description" content="Solo electricians: log time on site per job by GPS, put every receipt on the right job, and invoice from real numbers." />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="BAXILANCER" />
   <meta property="og:url" content="https://www.baxilancer.ovh/guides/time-tracking-for-electricians/" />
@@ -43,8 +43,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Time tracking app for electricians: GPS, receipts, billing | BAXILANCER" />
-  <meta name="twitter:description" content="A practical guide for electricians: track work hours and receipts per job, use GPS tracking, and keep clean billing history." />
+  <meta name="twitter:title" content="Time Tracking App for Electricians: Free GPS Time Clock | BAXILANCER" />
+  <meta name="twitter:description" content="Solo electricians: log time on site per job by GPS, put every receipt on the right job, and invoice from real numbers." />
   <meta name="twitter:image" content="https://www.baxilancer.ovh/logo.png" />
 
   <!-- Structured data -->
@@ -52,9 +52,9 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Time tracking app for electricians: GPS, receipts, billing",
+    "headline": "Time Tracking App for Electricians: Free GPS Time Clock",
     "datePublished": "2026-04-06",
-    "dateModified": "2026-04-20",
+    "dateModified": "2026-12-09",
     "author": {
       "@type": "Organization",
       "name": "BAXILANCER",
@@ -73,6 +73,24 @@
       "@type": "WebPage",
       "@id": "https://www.baxilancer.ovh/guides/time-tracking-for-electricians/"
     }
+  }
+  </script>
+
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question", "name": "Is there a free time tracking app for electricians?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Yes. Baxilancer is free on iPhone and Android. It logs time on site per job with GPS, scans receipts per job and creates PDF invoices and QuickBooks-ready export files."}},
+      {"@type": "Question", "name": "Does the GPS track my driving or my location all day?",
+       "acceptedAnswer": {"@type": "Answer", "text": "No. Location is only used to start and stop the timer at the job addresses you save. Driving time between jobs is not tracked, and the location data is never sold."}},
+      {"@type": "Question", "name": "What if I forget to start the timer on a service call?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Add the address as a job, and the timer starts when you arrive. If you already left, you can add or edit the entry by hand in the calendar."}},
+      {"@type": "Question", "name": "Can I get my hours into QuickBooks?",
+       "acceptedAnswer": {"@type": "Answer", "text": "Baxilancer exports files that are ready to import into QuickBooks Online: customers, invoices and receipt expenses. It is an export, not a live connection."}}
+    ]
   }
   </script>
 
@@ -219,7 +237,7 @@
       line-height: 1.7;
     }
 
-    article ul {
+    article ul, article ol {
       margin: 0 0 14px;
       color: var(--text-muted);
       line-height: 1.7;
@@ -282,8 +300,8 @@
     </div>
 
     <div class="title">
-      <h1>Time tracking app for electricians: GPS, receipts, billing</h1>
-      <div class="meta">Updated: 2026-04-20 • Read time: ~5 min</div>
+      <h1>Time Tracking App for Electricians: A Free GPS Time Clock</h1>
+      <div class="meta">Updated: 2026-12-09 • Read time: ~6 min</div>
     </div>
   </div>
 </header>
@@ -291,45 +309,86 @@
 <main>
   <article>
     <p>
-      If you are looking for a <strong>time tracking app for electricians</strong>, the biggest problem usually is not “tracking time”.
-      It is tracking time <em>per job</em> reliably — especially when you move between sites, do small fixes, or buy materials in between.
-      The goal is simple: fewer forgotten hours, fewer missing expenses, and cleaner billing history.
+      A service electrician's day is a string of small jobs: a dead outlet, a panel upgrade quote, a GFCI that keeps tripping, then back to the bigger job across town.
+      Each one is short, so each one is easy to forget, and the supply-house runs for wire, breakers and boxes pile up in the truck.
+      This guide shows a simple system for solo electricians: <strong>time on site logged per job by GPS</strong>, every receipt on the right job,
+      and invoices made from those numbers.
     </p>
 
-    <h2>What electricians should track (per project)</h2>
-    <p>A good workflow is project-based: one job = one timeline + one expense trail.</p>
+    <h2>Why electricians lose billable time</h2>
     <ul>
-      <li><strong>Work hours</strong>: on-site time per client/job.</li>
-      <li><strong>Travel time</strong> (optional): if you bill or analyze it separately.</li>
-      <li><strong>Materials and parts</strong>: receipts, invoices, and small purchases.</li>
-      <li><strong>Notes</strong>: what was done, who requested it, and when.</li>
+      <li><strong>Many short calls.</strong> Five 40-minute service calls are five start and stop times to remember.</li>
+      <li><strong>Troubleshooting that runs long.</strong> Finding the fault takes longer than fixing it, and that time is the part people round down.</li>
+      <li><strong>Rough-in and trim-out visits.</strong> The same job spread over weeks is hard to add up from memory.</li>
+      <li><strong>Small parts.</strong> Wire nuts, connectors, breakers, boxes and fasteners are cheap one at a time and expensive over a month.</li>
+    </ul>
+    <p>
+      If you lose 20 minutes a day at $95 an hour, that is over $30 a day, or more than $650 a month on a five-day week.
+    </p>
+
+    <h2>How GPS time tracking works for an electrician</h2>
+    <p>With <a href="/gps-time-tracking-for-contractors/">GPS time tracking</a> in Baxilancer the routine is short:</p>
+    <ol>
+      <li><strong>Save the job address once</strong> (the customer's house, the building or the site).</li>
+      <li><strong>Tap "Start work" in the morning.</strong></li>
+      <li><strong>Drive to the job.</strong> The timer starts when you arrive and stops when you leave. Breaks take one tap.</li>
+      <li><strong>Check the calendar</strong> at the end of the day. Every entry can be edited by hand if something needs fixing.</li>
+    </ol>
+    <p>
+      Location is used only to start and stop the timer at the job sites you save. Driving time between jobs is not tracked, and the data is never sold.
+      The app works without signal in a basement, attic or mechanical room and syncs later.
+    </p>
+
+    <h2>Service calls and multi-visit jobs</h2>
+    <p>
+      For a service call, add the address as a new job before you drive there, and the timer picks it up on arrival.
+      For a remodel or new construction job, every visit lands on the same job, so rough-in, trim-out and the final add up on their own.
+      If you only remember after you leave, add the entry by hand in the calendar.
+    </p>
+
+    <h2>Receipts and parts: put every purchase on the job</h2>
+    <p>
+      Take a photo of the supply-house receipt in the truck. The <a href="/receipt-scanner/">receipt scanner</a> reads the line items with AI,
+      and you assign the materials to the job. The parts then show up on that job's total and on the invoice, and you have the record at tax time.
+    </p>
+
+    <h2>Know what each job really paid</h2>
+    <p>
+      With labor and materials on the same job, Baxilancer shows labor, materials, profit and your <strong>real hourly rate per job</strong>.
+      That is how you spot the flat-rate service calls that look fine on paper but pay less than your shop rate.
+      Try the numbers with the <a href="/tools/contractor-hourly-rate-calculator/">contractor hourly rate calculator</a>.
+    </p>
+
+    <h2>From hours to invoices and QuickBooks</h2>
+    <ul>
+      <li><strong>PDF invoices</strong> from tracked hours and materials, sent from your phone.</li>
+      <li><strong>Timesheets and reports</strong> as PDF, CSV or Excel. See <a href="/reports/">project reports</a>.</li>
+      <li><strong>QuickBooks Online:</strong> <a href="/quickbooks-export/">export files ready to import</a> (customers, invoices, expenses).</li>
     </ul>
 
-    <h2>Why GPS time tracking helps with on-site work</h2>
-    <p>
-      Manual timers fail when your day is busy. GPS-based tracking supports the “arrive → work → leave” rhythm of on-site jobs.
-      You set the job address and track time when you are at the location.
-    </p>
-    <p>
-      Learn more about the feature here:
-      <a href="/gps-time-tracking/">GPS time tracking for on-site work</a>.
-    </p>
+    <h2>What to look for in a time clock app for electricians</h2>
+    <ul>
+      <li>Starts and stops by itself at the job address, so you don't have to remember to clock in.</li>
+      <li>Hours, parts and invoices tied to the same job.</li>
+      <li>Simple enough for one person. Many apps are built for dispatchers and crews and priced per user.</li>
+      <li>Works offline, because job sites often have no signal.</li>
+      <li>Clear about location: only at the job sites you save.</li>
+    </ul>
 
-    <h2>Receipts: the hidden money leak</h2>
-    <p>
-      Electricians often have many small receipts: connectors, fuses, cable, fasteners, transport. If they are not captured and linked
-      to the right job, they disappear at tax time — or you end up underbilling.
-    </p>
-    <p>
-      A receipt scanner app helps you store the receipt immediately and connect it to the project:
-      <a href="/receipt-scanner/">AI receipt scanning for project expenses</a>.
-    </p>
+    <h2>FAQ</h2>
+    <h3>Is there a free time tracking app for electricians?</h3>
+    <p>Yes. Baxilancer is free on iPhone and Android, with GPS time tracking, receipt scanning, PDF invoices and QuickBooks-ready exports.</p>
+    <h3>Does the GPS track my driving or my location all day?</h3>
+    <p>No. It only starts and stops the timer at the job addresses you save. Driving between jobs is not tracked.</p>
+    <h3>Is it for crews?</h3>
+    <p>It is built for electricians who work on their own. Each person tracks their own hours on their own phone.</p>
+    <h3>Can I get my hours into QuickBooks?</h3>
+    <p>Yes, as export files ready to import into QuickBooks Online. It is an export, not a live connection.</p>
 
-    <h2>Reports that make invoicing easier</h2>
     <p>
-      Your ideal output is a project summary: hours + expenses in one place. This is what customers understand and what accounting needs.
-      Read more:
-      <a href="/reports/">Project reports for invoicing and taxes</a>.
+      More trade guides: <a href="/guides/time-tracking-for-plumbers/">plumbers</a> •
+      <a href="/guides/time-tracking-for-hvac-technicians/">HVAC technicians</a> •
+      <a href="/guides/">all guides</a>.
     </p>
 
     <div class="callout" style="display: flex; flex-direction: column; align-items: center; gap: 16px;">
