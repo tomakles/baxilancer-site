@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <script src="/assets/lang.js" defer></script>
   <link rel="stylesheet" href="/assets/footer.css" />
-  <script src="/assets/footer.js?v=inv5" defer></script>
+  <script src="/assets/footer.js?v=tools1" defer></script>
 
   <title>Faktúra zdarma online: generátor PDF faktúr pre živnostníkov | BAXILANCER</title>
   <meta name="description" content="Bezplatný online generátor faktúr pre živnostníkov a remeselníkov. Vyplňte prácu, materiál a DPH a stiahnite PDF faktúru. Bez registrácie, nič sa neukladá na server." />
@@ -19,39 +19,31 @@
   <link rel="alternate" href="https://www.baxilancer.ovh/sk/tools/invoice-generator/" hreflang="sk" />
   <link rel="alternate" href="https://www.baxilancer.ovh/tools/invoice-generator/" hreflang="x-default" />
 
-  <!-- Favicon & app icons -->
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" href="/favicon.png" />
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
-  <link rel="icon" type="image/png" sizes="256x256" href="/favicon-256x256.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta name="theme-color" content="#3D642D" />
 
-  <!-- Open Graph -->
   <meta property="og:title" content="Faktúra zdarma online: generátor PDF faktúr pre živnostníkov | BAXILANCER" />
   <meta property="og:description" content="Bezplatný online generátor faktúr pre živnostníkov a remeselníkov. Vyplňte prácu, materiál a DPH a stiahnite PDF faktúru. Bez registrácie, nič sa neukladá na server." />
-  <meta property="og:type" content="article" />
+  <meta property="og:type" content="website" />
   <meta property="og:site_name" content="BAXILANCER" />
   <meta property="og:url" content="https://www.baxilancer.ovh/sk/tools/invoice-generator/" />
   <meta property="og:image" content="https://www.baxilancer.ovh/logo.png" />
-
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Faktúra zdarma online: generátor PDF faktúr pre živnostníkov | BAXILANCER" />
   <meta name="twitter:description" content="Bezplatný online generátor faktúr pre živnostníkov a remeselníkov. Vyplňte prácu, materiál a DPH a stiahnite PDF faktúru. Bez registrácie, nič sa neukladá na server." />
   <meta name="twitter:image" content="https://www.baxilancer.ovh/logo.png" />
 
-  <!-- Structured data -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "headline": "Faktúra zdarma",
+  "@type": "WebApplication",
+  "name": "Faktúra zdarma",
   "inLanguage": "sk-SK",
+  "url": "https://www.baxilancer.ovh/sk/tools/invoice-generator/",
   "datePublished": "2026-12-09",
   "dateModified": "2026-12-09",
   "publisher": {
@@ -63,9 +55,13 @@
       "url": "https://www.baxilancer.ovh/logo.png"
     }
   },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://www.baxilancer.ovh/sk/tools/invoice-generator/"
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
   }
 }
   </script>
@@ -286,6 +282,12 @@
       color: var(--primary-green);
     }
   </style>
+  <style>
+    .tool-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .tool-tabs a{padding:8px 14px;border-radius:999px;border:1px solid var(--border-grey);background:#fff;color:var(--text-main);text-decoration:none;font-weight:700;font-size:14px}
+    .tool-tabs a:hover{border-color:var(--primary-green);color:var(--primary-green)}
+    .tool-tabs a.on{background:var(--primary-green);border-color:var(--primary-green);color:#fff}
+  </style>
   <link rel="stylesheet" href="/assets/modern.css?v=1" />
   <script src="/assets/modern.js?v=3" defer></script>
 </head>
@@ -310,6 +312,7 @@
     <div class="title">
       <h1>Faktúra zdarma</h1>
       <div class="meta">Aktualizované: 9. 12. 2026 • Funguje v mobile aj v počítači</div>
+      <nav class="tool-tabs" aria-label="tools"><a href="/sk/tools/invoice-generator/" class="on" aria-current="page">🧾 Faktúra</a><a href="/sk/tools/estimate-generator/">📝 Cenová ponuka</a><a href="/sk/tools/time-card-calculator/">⏱ Kalkulačka hodín</a><a href="/sk/tools/">Všetky nástroje</a></nav>
     </div>
   </div>
 </header>
@@ -426,9 +429,9 @@
   <script src="/assets/vendor/roboto-latin-ext.js" defer></script>
   <script>
   (function(){
-    const C={"lang": "sk", "locale": "sk-SK", "cur": "EUR", "paper": "a4", "datefmt": "d.m.y", "home": "/sk/", "L": {"itemPh": "Práca, materiál, výjazd...", "row1": "Práca (hodiny)", "row2": "Materiál", "remove": "Odstrániť riadok", "loading": "Ešte sa načítava, skúste to o sekundu znova.", "pdfTitle": "FAKTÚRA", "yourBiz": "Vaše meno", "billTo": "ODBERATEĽ", "site": "MIESTO VÝKONU", "created": "Vytvorené v aplikácii Baxilancer · baxilancer.ovh", "file": "Faktura", "num": "Číslo faktúry", "date": "Dátum vystavenia", "due": "Dátum splatnosti", "cDesc": "Popis", "cQty": "Množstvo / hod.", "cRate": "Cena za jednotku", "cAmt": "Spolu", "sub": "Medzisúčet", "tax": "DPH", "total": "Na úhradu"}}, L=C.L;
+    const C={"lang": "sk", "kind": "invoice", "locale": "sk-SK", "cur": "EUR", "paper": "a4", "datefmt": "d.m.y", "home": "/sk/", "numPrefix": "", "invoiceUrl": "/sk/tools/invoice-generator/", "L": {"itemPh": "Práca, materiál, výjazd...", "row1": "Práca (hodiny)", "row2": "Materiál", "remove": "Odstrániť riadok", "loading": "Ešte sa načítava, skúste to o sekundu znova.", "pdfTitle": "FAKTÚRA", "yourBiz": "Vaše meno", "billTo": "ODBERATEĽ", "site": "MIESTO VÝKONU", "created": "Vytvorené v aplikácii Baxilancer · baxilancer.ovh", "file": "Faktura", "num": "Číslo faktúry", "date": "Dátum vystavenia", "due": "Dátum splatnosti", "cDesc": "Popis", "cQty": "Množstvo / hod.", "cRate": "Cena za jednotku", "cAmt": "Spolu", "sub": "Medzisúčet", "tax": "DPH", "total": "Na úhradu"}}, L=C.L;
     const f=document.getElementById('inv'), rows=document.getElementById('rows'), E=f.elements;
-    const KEEP=['fromName','fromAddr','fromContact','tax','notes'], LS='bx_invgen_v1', LSC=LS+'_cur_'+C.lang;
+    const KEEP=C.kind==='invoice'?['fromName','fromAddr','fromContact','tax','notes']:['fromName','fromAddr','fromContact','tax'], LS='bx_invgen_v1', LSC=LS+'_cur_'+C.lang, LSN=C.kind==='invoice'?LS+'_n':LS+'_est_n';
     const cur=()=>E.cur.value||C.cur;
     const money=n=>{try{return new Intl.NumberFormat(C.locale,{style:'currency',currency:cur()}).format(Math.round(n*100)/100)}catch(e){return (Math.round(n*100)/100).toFixed(2)+' '+cur()}};
     const pm=n=>money(n).replace(/[  ]/g,' ');
@@ -455,12 +458,19 @@
       ['toName','toAddr','job'].forEach(k=>E[k].value=''); rows.innerHTML='';
       addRow({d:L.row1}); addRow({d:L.row2}); addRow();
       E.date.value=today(0); E.due.value=today(14);
-      const n=(parseInt(localStorage.getItem(LS+'_n')||'0',10)||0)+1; E.num.value=new Date().getFullYear()+'-'+String(n).padStart(3,'0');
+      const n=(parseInt(localStorage.getItem(LSN)||'0',10)||0)+1; E.num.value=C.numPrefix+new Date().getFullYear()+'-'+String(n).padStart(3,'0');
       calc();
     }
     try{const s=JSON.parse(localStorage.getItem(LS)||'{}'); KEEP.forEach(k=>{if(s[k]!=null)E[k].value=s[k]})}catch(e){}
     try{const c=localStorage.getItem(LSC); if(c&&[...E.cur.options].some(o=>o.value===c))E.cur.value=c}catch(e){}
     fresh();
+    const IMP='bx_est_to_inv';
+    if(C.kind==='invoice'){try{const d=JSON.parse(localStorage.getItem(IMP)||'null'); if(d){localStorage.removeItem(IMP);
+      ['toName','toAddr','job','tax','notes'].forEach(k=>{if(d[k]!=null)E[k].value=d[k]}); if(d.cur&&[...E.cur.options].some(o=>o.value===d.cur))E.cur.value=d.cur;
+      if(d.items&&d.items.length){rows.innerHTML=''; d.items.forEach(i=>addRow({d:i.d,q:i.q||'',r:i.r||''}))} calc();}}catch(e){}}
+    const ti=document.getElementById('toinv'); if(ti)ti.onclick=()=>{calc();
+      try{localStorage.setItem(IMP,JSON.stringify({toName:E.toName.value,toAddr:E.toAddr.value,job:E.job.value,tax:E.tax.value,notes:'',cur:E.cur.value,items:items()}))}catch(e){}
+      location.href=C.invoiceUrl;};
     f.addEventListener('input',calc); f.addEventListener('change',calc);
     document.getElementById('add').onclick=()=>{addRow(); rows.lastChild.querySelector('.d').focus()};
     document.getElementById('clear').onclick=fresh;
@@ -494,11 +504,11 @@
       B(true); doc.setFontSize(12); col(G); T(L.total,W-230,y+4); T(pm(t.tot),W-M,y+4,{align:'right'});
       y+=34; B(false); if(E.notes.value){doc.setFontSize(9.5);col(ink);T(doc.splitTextToSize(E.notes.value,W-2*M),M,y)}
       const n=doc.getNumberOfPages(); doc.setPage(n); doc.setFontSize(7.5); B(false); col(grey);
-      doc.textWithLink(L.created,M,H-22,{url:'https://www.baxilancer.ovh'+C.home+'?utm_source=invoice_generator&utm_medium=pdf&utm_campaign=created_with'});
+      doc.textWithLink(L.created,M,H-22,{url:'https://www.baxilancer.ovh'+C.home+'?utm_source='+C.kind+'_generator&utm_medium=pdf&utm_campaign=created_with'});
       doc.save(L.file+'-'+(E.num.value||'1').replace(/[^\w-]+/g,'_')+'.pdf');
-      try{const k=LS+'_n';localStorage.setItem(k,String((parseInt(localStorage.getItem(k)||'0',10)||0)+1))}catch(e){}
+      try{const k=LSN;localStorage.setItem(k,String((parseInt(localStorage.getItem(k)||'0',10)||0)+1))}catch(e){}
       const a=document.getElementById('after'); a.style.display='flex'; a.scrollIntoView({behavior:'smooth',block:'center'});
-      if(window.bxCount)window.bxCount({event:'invoice_pdf',source:'invoice_generator',medium:'web',campaign:C.lang});
+      if(window.bxCount)window.bxCount(C.kind==='invoice'?{event:'invoice_pdf',source:'invoice_generator',medium:'web',campaign:C.lang}:{event:'tool_pdf',source:'estimate_generator',medium:'web',campaign:C.lang});
     };
   })();
   </script>

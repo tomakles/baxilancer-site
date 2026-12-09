@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/assets/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/footer.css" />
+  <script src="/assets/footer.js?v=tools1" defer></script>
+
+  <title>Calculadora de horas trabajadas gratis: registro semanal con descansos y horas extra en PDF | BAXILANCER</title>
+  <meta name="description" content="Calculadora de horas trabajadas gratis: introduce entrada, salida y descanso de cada día, obtén el total de horas, horas extra y el importe de la semana y descarga el registro en PDF. Sin registro." />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+  <link rel="canonical" href="https://www.baxilancer.ovh/es/tools/time-card-calculator/" />
+
+  <link rel="alternate" href="https://www.baxilancer.ovh/tools/time-card-calculator/" hreflang="en" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/de/tools/time-card-calculator/" hreflang="de" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/es/tools/time-card-calculator/" hreflang="es" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/pl/tools/time-card-calculator/" hreflang="pl" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/sk/tools/time-card-calculator/" hreflang="sk" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/tools/time-card-calculator/" hreflang="x-default" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#3D642D" />
+
+  <meta property="og:title" content="Calculadora de horas trabajadas gratis: registro semanal con descansos y horas extra en PDF | BAXILANCER" />
+  <meta property="og:description" content="Calculadora de horas trabajadas gratis: introduce entrada, salida y descanso de cada día, obtén el total de horas, horas extra y el importe de la semana y descarga el registro en PDF. Sin registro." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BAXILANCER" />
+  <meta property="og:url" content="https://www.baxilancer.ovh/es/tools/time-card-calculator/" />
+  <meta property="og:image" content="https://www.baxilancer.ovh/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Calculadora de horas trabajadas gratis: registro semanal con descansos y horas extra en PDF | BAXILANCER" />
+  <meta name="twitter:description" content="Calculadora de horas trabajadas gratis: introduce entrada, salida y descanso de cada día, obtén el total de horas, horas extra y el importe de la semana y descarga el registro en PDF. Sin registro." />
+  <meta name="twitter:image" content="https://www.baxilancer.ovh/logo.png" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculadora de horas trabajadas",
+  "inLanguage": "es-ES",
+  "url": "https://www.baxilancer.ovh/es/tools/time-card-calculator/",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "BAXILANCER",
+    "url": "https://www.baxilancer.ovh/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.baxilancer.ovh/logo.png"
+    }
+  },
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any (web browser)",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cómo paso minutos a horas decimales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide los minutos entre 60: 15 minutos = 0,25, 30 = 0,5, 45 = 0,75. La calculadora muestra ambos, 7:45 y 7,75."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Sirve para turnos de noche?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Si la salida es anterior a la entrada, se cuenta en el día siguiente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Se envían mis datos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Todo se calcula en tu navegador y la semana se guarda solo en este dispositivo."
+      }
+    }
+  ]
+}
+  </script>
+
+  <style>
+    :root {
+      --primary-green: #3D642D;
+      --primary-green-dark: #304F23;
+      --accent-yellow: #F6B600;
+      --bg-grey: #F2F3F3;
+      --border-grey: #D7D7D7;
+      --text-main: #111827;
+      --text-muted: #4B5563;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background: var(--bg-grey);
+    }
+
+    header {
+      background: #ffffff;
+      padding: 24px 20px 48px;
+      border-bottom: 1px solid var(--border-grey);
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      position: relative;
+      text-align: center;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+.brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .logo-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 12px;
+      background: var(--bg-grey);
+      object-fit: contain;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      font-size: 36px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary-green);
+    }
+
+    .logo-text span {
+      color: var(--accent-yellow);
+    }
+
+    .nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav a {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-grey);
+      font-size: 12px;
+      background: #ffffff;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .nav a:hover {
+      border-color: var(--primary-green);
+      color: var(--primary-green);
+    }
+
+    .title {
+      margin-top: 16px;
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 10px 0 10px;
+      color: var(--primary-green);
+    }
+
+    .meta {
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 16px 60px;
+    }
+
+    article {
+      background: #ffffff;
+      border: 1px solid var(--border-grey);
+      border-radius: 16px;
+      padding: 22px 20px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+    }
+
+    article h2 {
+      margin: 18px 0 10px;
+      font-size: 22px;
+      color: var(--primary-green-dark);
+    }
+
+    article p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    article ul, article ol {
+      margin: 0 0 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .callout {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-grey);
+      background: #fafafa;
+    }
+
+    .callout a {
+      color: var(--primary-green);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .callout a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 32px;
+      font-size: 14px;
+      color: #6b7280;
+      border-top: 1px solid var(--border-grey);
+      background: #ffffff;
+    }
+
+    footer a {
+      color: inherit;
+    }
+
+    footer a:hover {
+      color: var(--primary-green);
+    }
+  </style>
+  <style>
+    .tool-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .tool-tabs a{padding:8px 14px;border-radius:999px;border:1px solid var(--border-grey);background:#fff;color:var(--text-main);text-decoration:none;font-weight:700;font-size:14px}
+    .tool-tabs a:hover{border-color:var(--primary-green);color:var(--primary-green)}
+    .tool-tabs a.on{background:var(--primary-green);border-color:var(--primary-green);color:#fff}
+  </style>
+  <link rel="stylesheet" href="/assets/modern.css?v=1" />
+  <script src="/assets/modern.js?v=3" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="top">
+      <a class="brand" href="/es/">
+        <img src="/favicon-192x192.png" alt="BAXILANCER logo" class="logo-icon" width="72" height="72">
+        <div class="logo-text"><span>BAXI</span>LANCER</div>
+      </a>
+
+      <div class="nav">
+        <a href="/es/gps-time-tracking/">Control horario GPS</a>
+        <a href="/es/receipt-scanner/">Escáner de tickets</a>
+        <a href="/es/reports/">Informes</a>
+        <a href="/es/guides/">Todas las guías</a>
+      </div>
+    </div>
+
+    <div class="title">
+      <h1>Calculadora de horas trabajadas</h1>
+      <div class="meta">Actualizado: 09/12/2026 • Funciona en el móvil y en el ordenador</div>
+      <nav class="tool-tabs" aria-label="tools"><a href="/es/tools/invoice-generator/">🧾 Factura</a><a href="/es/tools/estimate-generator/">📝 Presupuesto</a><a href="/es/tools/time-card-calculator/" class="on" aria-current="page">⏱ Calculadora de horas</a><a href="/es/tools/">Todas las herramientas</a></nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <article>
+    <p>
+      Introduce a qué hora empezaste y terminaste cada día y cuánto duró el descanso. La calculadora suma la semana, separa las horas extra, calcula el importe y te da un registro de horas en PDF.
+    </p>
+
+    <form id="tc" class="ig" autocomplete="on" onsubmit="return false">
+      <div class="tc-top">
+        <label>Nombre<input name="name" placeholder="Tu nombre o el del trabajador" /></label>
+        <label>Semana desde<input name="week" type="date" /></label>
+      </div>
+      <div class="tc-scroll">
+      <table class="ig-items tc-table">
+        <thead><tr><th>Día</th><th>Entrada</th><th>Salida</th><th>Descanso (min)</th><th>Horas</th></tr></thead>
+        <tbody id="days"></tbody>
+      </table>
+      </div>
+      <div class="ig-actions" style="margin:8px 0 14px">
+        <button type="button" id="copy" class="ig-btn ig-light">Copiar el primer día a los laborables</button>
+        <button type="button" id="clear" class="ig-btn ig-light">Borrar semana</button>
+      </div>
+      <div class="tc-top tc-pay">
+        <label>Precio por hora (EUR)<input name="rate" inputmode="decimal" /></label>
+        <label>Horas extra a partir de (h/semana)<input name="ot" inputmode="decimal" placeholder="–" /></label>
+        <label>Recargo horas extra ×<input name="otx" inputmode="decimal" /></label>
+      </div>
+      <div class="ig-totals">
+        <div><span>Normales</span><b id="tReg"></b></div>
+        <div><span>Extra</span><b id="tOt"></b></div>
+        <div class="ig-total"><span>Total de horas</span><b id="tTot"></b></div>
+        <div class="ig-total"><span>Importe total</span><b id="tPay"></b></div>
+      </div>
+      <div class="ig-actions" style="margin-top:16px">
+        <button type="button" id="pdf" class="ig-btn">⬇ Descargar registro PDF</button>
+      </div>
+    </form>
+
+    <div id="after" class="callout" style="display:none;flex-direction:column;align-items:center;gap:12px;text-align:center;">
+      <p style="margin:0;font-weight:bold;">Registro descargado. ¿Cansado de apuntar horas?</p>
+      <p style="margin:0;">Baxilancer, una app gratuita para profesionales de oficios, inicia el contador al llegar a la obra y lo para al salir, por GPS. La semana se suma sola.</p>
+      <div style="display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;">
+        <a href="https://apps.apple.com/us/app/baxilancer/id6757809629" target="_blank" rel="noopener noreferrer"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1711929600" alt="Download on the App Store" style="height:44px;border-radius:6px;transform:translateY(2px);"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.tomakles.baxilancer" target="_blank" style="display:flex;align-items:center;" title="Get it on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:64px;"></a>
+      </div>
+    </div>
+
+    <h2>Cómo rellenar un registro de horas</h2>
+    <ul>
+      <li>Apunta las horas el mismo día, no el viernes de memoria; las horas olvidadas son dinero perdido.</li>
+      <li>La comida no pagada va en la columna de descanso.</li>
+      <li>Un turno que pasa de medianoche no es problema: pon la hora de salida y se cuenta en el día siguiente.</li>
+      <li>Deja las horas extra vacías si no las cobras; si no, indica a partir de cuántas horas semanales cuentan.</li>
+      <li>Las horas en decimal (7,75) son las que se multiplican por la tarifa; 7:45 son 7 horas y 45 minutos.</li>
+    </ul>
+    <h2>Horas sin apuntar: la app Baxilancer</h2>
+    <p>
+      Guarda la dirección de cada obra una vez. El contador arranca al llegar y se para al irte; las horas van a la obra correcta y al final de la semana tienes las horas y la factura listas.
+    </p>
+
+    <h2>FAQ</h2>
+    <h3>¿Cómo paso minutos a horas decimales?</h3>
+    <p>Divide los minutos entre 60: 15 minutos = 0,25, 30 = 0,5, 45 = 0,75. La calculadora muestra ambos, 7:45 y 7,75.</p>
+    <h3>¿Sirve para turnos de noche?</h3>
+    <p>Sí. Si la salida es anterior a la entrada, se cuenta en el día siguiente.</p>
+    <h3>¿Se envían mis datos?</h3>
+    <p>No. Todo se calcula en tu navegador y la semana se guarda solo en este dispositivo.</p>
+  </article>
+
+  <style>
+    .ig fieldset{border:1px solid var(--border-grey);border-radius:12px;padding:12px;margin:0;display:flex;flex-direction:column;gap:8px}
+    .ig legend{font-weight:700;color:var(--primary-green-dark);padding:0 4px}
+    .ig input,.ig textarea,.ig select{font:inherit;padding:8px 10px;border:1px solid var(--border-grey);border-radius:8px;width:100%;background:#fff}
+    .ig-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+    .ig-row4{display:grid;grid-template-columns:repeat(3,1fr) 110px;gap:12px;margin-bottom:14px}
+    .ig-row4 label,.ig-block{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--text-muted)}
+    .ig-block{margin:14px 0}
+    .ig-items{width:100%;border-collapse:collapse;margin-bottom:8px}
+    .ig-items th{background:var(--primary-green);color:#fff;font-size:13px;text-align:left;padding:8px}
+    .ig-items td{padding:4px;border-bottom:1px solid var(--border-grey)}
+    .ig-items td:nth-child(2),.ig-items td:nth-child(3){width:110px}
+    .ig-items td:nth-child(4){width:120px;text-align:right;font-weight:600}
+    .ig-items td:nth-child(5){width:36px}
+    .ig-del{border:0;background:none;font-size:18px;cursor:pointer;color:#9ca3af}
+    .ig-totals{margin-left:auto;max-width:340px;display:flex;flex-direction:column;gap:6px;margin-top:10px}
+    .ig-totals div{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .ig-total{font-size:18px;color:var(--primary-green-dark);border-top:2px solid var(--primary-green);padding-top:6px}
+    .ig-btn{font:inherit;font-weight:700;padding:12px 18px;border-radius:999px;border:0;background:var(--primary-green);color:#fff;cursor:pointer}
+    .ig-light{background:#fff;color:var(--primary-green);border:1px solid var(--border-grey);padding:8px 14px}
+    .ig-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    @media (max-width:640px){.ig-grid{grid-template-columns:1fr}.ig-row4{grid-template-columns:1fr 1fr}.ig-items td:nth-child(2),.ig-items td:nth-child(3),.ig-items td:nth-child(4){width:70px}}
+  </style>
+  <style>
+    .tc-top{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin:16px 0}
+    .tc-pay{grid-template-columns:repeat(3,1fr)}
+    .tc-top label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--text-muted)}
+    .tc-scroll{overflow-x:auto}
+    .tc-table td.tc-d{white-space:nowrap} .tc-table td.tc-d span{color:var(--text-muted);font-size:13px}
+    .tc-table td:nth-child(2),.tc-table td:nth-child(3){width:130px} .tc-table td:nth-child(4){width:110px}
+    .tc-table td.tc-h{width:80px;text-align:right;font-weight:700}
+    @media (max-width:640px){.tc-top,.tc-pay{grid-template-columns:1fr}.tc-table input{padding:6px 4px}}
+  </style>
+  <script src="/assets/vendor/jspdf-4.2.1.umd.min.js" defer></script>
+  <script src="/assets/vendor/roboto-latin-ext.js" defer></script>
+  <script>
+  (function(){
+    const C={"lang": "es", "locale": "es-ES", "cur": "EUR", "paper": "a4", "home": "/es/", "firstDay": 1, "otDefault": "", "L": {"pdfTitle": "REGISTRO DE HORAS", "file": "Registro-horas", "weekOf": "Semana", "day": "Día", "start": "Entrada", "end": "Salida", "brk": "Descanso (min)", "hours": "Horas", "regular": "Normales", "overtime": "Extra", "total": "Total de horas", "rate": "Precio por hora", "pay": "Importe total", "loading": "Todavía se está cargando, inténtalo en un segundo.", "created": "Creado con Baxilancer · baxilancer.ovh", "sign1": "Firma", "sign2": "Aprobado por"}}, L=C.L, f=document.getElementById('tc'), E=f.elements, body=document.getElementById('days'), LS='bx_timecard_v1';
+    const pad=n=>String(n).padStart(2,'0');
+    const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+    const dec=(n,dp)=>n.toLocaleString(C.locale,{minimumFractionDigits:dp,maximumFractionDigits:dp});
+    const num=v=>{const x=parseFloat(String(v).replace(/\s/g,'').replace(',','.'));return isFinite(x)?x:0};
+    const money=n=>{try{return new Intl.NumberFormat(C.locale,{style:'currency',currency:C.cur}).format(Math.round(n*100)/100)}catch(e){return dec(n,2)}};
+    const hm=m=>Math.floor(m/60)+':'+pad(Math.round(m%60));
+    const tmin=v=>{if(!v)return null;const [h,m]=v.split(':').map(Number);return h*60+m};
+    function weekStart(d){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate());const back=(x.getDay()-C.firstDay+7)%7;x.setDate(x.getDate()-back);return x}
+    function days(){const s=E.week.value?new Date(E.week.value+'T12:00:00'):weekStart(new Date());return [...Array(7)].map((_,i)=>{const d=new Date(s);d.setDate(s.getDate()+i);return d})}
+    const dlabel=d=>d.toLocaleDateString(C.locale,{weekday:'short'}), dshort=d=>d.toLocaleDateString(C.locale,{day:'numeric',month:'numeric'});
+    function build(saved){
+      body.innerHTML='';
+      days().forEach((d,i)=>{const tr=document.createElement('tr'); const s=(saved&&saved[i])||{};
+        tr.innerHTML='<td class="tc-d"><b></b> <span></span></td><td><input type="time" class="s"></td><td><input type="time" class="e"></td><td><input class="b" inputmode="numeric"></td><td class="tc-h">0:00</td>';
+        tr.querySelector('b').textContent=dlabel(d); tr.querySelector('span').textContent=dshort(d);
+        tr.querySelector('.s').value=s.s||''; tr.querySelector('.e').value=s.e||''; tr.querySelector('.b').value=s.b||'';
+        body.appendChild(tr)});
+    }
+    function rowsData(){return [...body.querySelectorAll('tr')].map(tr=>({s:tr.querySelector('.s').value,e:tr.querySelector('.e').value,b:tr.querySelector('.b').value}))}
+    function mins(r){const a=tmin(r.s),b=tmin(r.e); if(a==null||b==null)return 0; let m=b-a; if(m<0)m+=1440; return Math.max(0,m-num(r.b))}
+    function calc(){
+      const rs=rowsData(); let tot=0;
+      [...body.querySelectorAll('tr')].forEach((tr,i)=>{const m=mins(rs[i]); tot+=m; tr.querySelector('.tc-h').textContent=m?hm(m):'–'});
+      const ot=E.ot.value===''?Infinity:num(E.ot.value)*60, reg=Math.min(tot,ot), over=Math.max(0,tot-ot), rate=num(E.rate.value), x=num(E.otx.value)||1;
+      const pay=reg/60*rate+over/60*rate*x;
+      document.getElementById('tTot').textContent=hm(tot)+'  ('+dec(tot/60,2)+' h)';
+      document.getElementById('tReg').textContent=hm(reg)+'  ('+dec(reg/60,2)+' h)';
+      document.getElementById('tOt').textContent=hm(over)+'  ('+dec(over/60,2)+' h)';
+      document.getElementById('tPay').textContent=rate?money(pay):'–';
+      try{localStorage.setItem(LS,JSON.stringify({name:E.name.value,rate:E.rate.value,ot:E.ot.value,otx:E.otx.value,week:E.week.value,rows:rs}))}catch(e){}
+      return {tot,reg,over,rate,x,pay,rs};
+    }
+    let st={}; try{st=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){}
+    E.name.value=st.name||''; E.rate.value=st.rate||''; E.ot.value=st.ot!=null?st.ot:C.otDefault; E.otx.value=st.otx||'1.5';
+    E.week.value=st.week||iso(weekStart(new Date()));
+    build(st.week===E.week.value?st.rows:null); calc();
+    f.addEventListener('input',calc);
+    E.week.addEventListener('change',()=>{build(rowsData());calc()});
+    document.getElementById('copy').onclick=()=>{const t=[...body.querySelectorAll('tr')], si=Math.max(0,t.findIndex(r=>r.querySelector('.s').value)), src=t[si]; t.forEach((tr,i)=>{const d=days()[i].getDay(); if(i!==si&&d!==0&&d!==6)['.s','.e','.b'].forEach(c=>tr.querySelector(c).value=src.querySelector(c).value)}); calc()};
+    document.getElementById('clear').onclick=()=>{body.querySelectorAll('input').forEach(i=>i.value=''); calc()};
+    document.getElementById('pdf').onclick=function(){
+      if(!window.jspdf||!window.BX_ROBOTO){alert(L.loading);return}
+      const r=calc(), ds=days(), {jsPDF}=window.jspdf, doc=new jsPDF({unit:'pt',format:C.paper}), W=doc.internal.pageSize.getWidth(), H=doc.internal.pageSize.getHeight(), M=48;
+      doc.addFileToVFS('Roboto.ttf',window.BX_ROBOTO); doc.addFont('Roboto.ttf','Roboto','normal'); doc.setFont('Roboto','normal');
+      const G=[61,100,45], grey=[107,114,128], ink=[17,24,39]; let bold=false;
+      const col=c=>{doc.setTextColor(...c);doc.setDrawColor(...c)}, T=(s,x,y,o)=>{o=Object.assign({},o||{}); if(bold){o.renderingMode='fillThenStroke';doc.setLineWidth(0.35)} doc.text(s,x,y,o)};
+      const fd=d=>d.toLocaleDateString(C.locale,{day:'numeric',month:'numeric',year:'numeric'});
+      col(G); bold=true; doc.setFontSize(24); T(L.pdfTitle,M,66);
+      bold=false; col(ink); doc.setFontSize(11); T(E.name.value||'',M,90);
+      col(grey); doc.setFontSize(9.5); T(L.weekOf+': '+fd(ds[0])+' – '+fd(ds[6]),M,106);
+      let y=130; const cx=[M,M+150,M+235,M+320,W-M];
+      doc.setFillColor(...G); doc.rect(M,y,W-2*M,20,'F'); col([255,255,255]); bold=true; doc.setFontSize(9);
+      T(L.day,cx[0]+6,y+13); T(L.start,cx[1]+6,y+13); T(L.end,cx[2]+6,y+13); T(L.brk,cx[3]+6,y+13); T(L.hours,cx[4]-6,y+13,{align:'right'});
+      y+=20; bold=false; doc.setFontSize(10);
+      ds.forEach((d,i)=>{const rw=r.rs[i], m=mins(rw); col(ink);
+        T(dlabel(d)+'  '+fd(d),cx[0]+6,y+14); T(rw.s||'',cx[1]+6,y+14); T(rw.e||'',cx[2]+6,y+14); T(rw.b?String(rw.b):'',cx[3]+6,y+14); T(m?hm(m)+'  ('+dec(m/60,2)+')':'–',cx[4]-6,y+14,{align:'right'});
+        y+=22; doc.setDrawColor(215,215,215); doc.setLineWidth(0.5); doc.line(M,y,W-M,y)});
+      y+=22; col(ink); doc.setFontSize(10);
+      const line=(a,b)=>{T(a,W-260,y);T(b,W-M,y,{align:'right'});y+=16};
+      line(L.regular, hm(r.reg)+'  ('+dec(r.reg/60,2)+' h)'); if(r.over>0)line(L.overtime, hm(r.over)+'  ('+dec(r.over/60,2)+' h)');
+      bold=true; col(G); doc.setFontSize(12); line(L.total, hm(r.tot)+'  ('+dec(r.tot/60,2)+' h)');
+      if(r.rate){bold=false; col(ink); doc.setFontSize(10); line(L.rate, money(r.rate)+(r.over>0?'  (× '+dec(r.x,1)+')':'')); bold=true; col(G); doc.setFontSize(12); line(L.pay, money(r.pay).replace(/[  ]/g,' '))}
+      bold=false; y+=40; col(grey); doc.setFontSize(9); doc.setDrawColor(150,150,150); doc.line(M,y,M+180,y); doc.line(W-M-180,y,W-M,y);
+      T(L.sign1,M,y+12); T(L.sign2,W-M-180,y+12);
+      doc.setFontSize(7.5); doc.textWithLink(L.created,M,H-22,{url:'https://www.baxilancer.ovh'+C.home+'?utm_source=timecard_calculator&utm_medium=pdf&utm_campaign=created_with'});
+      doc.save(L.file+'-'+iso(ds[0])+'.pdf');
+      const a=document.getElementById('after'); a.style.display='flex'; a.scrollIntoView({behavior:'smooth',block:'center'});
+      if(window.bxCount)window.bxCount({event:'tool_pdf',source:'timecard_calculator',medium:'web',campaign:C.lang});
+    };
+  })();
+  </script>
+</main>
+
+<footer>
+  © 2026 BAXILANCER • <a href="/es/">Inicio</a> • <a href="/es/guides/">Guías</a> • <a href="/es/privacy/">Privacidad</a> • Contacto: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>
+</footer>
+
+</body>
+</html>
