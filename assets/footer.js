@@ -405,8 +405,11 @@
     const langOrder = ["en", "de", "es", "pl", "sk"];
 
     const makeHref = (langKey) => {
+      // A page that lists its translations but not this language has none: go to that language's home, not a 404.
+      const hasList = Object.keys(hreflangPaths).length > 0;
       const path =
-        hreflangPaths[langKey] || buildPathForLang(langKey, basePath);
+        hreflangPaths[langKey] ||
+        (hasList ? buildPathForLang(langKey, "/") : buildPathForLang(langKey, basePath));
       return `${path}${suffix}`;
     };
 
