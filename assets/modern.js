@@ -164,6 +164,8 @@
     } catch (e) {}
   }
 
+  window.bxCount = bxCount;
+
   // Store links say where the visitor came from: Google Play's acquisition report counts installs per utm_source (from the
   // referrer parameter), and Analytics gets a store_click event per click (App Store too). The source is the page's utm_*
   // parameters (kept for the whole visit, e.g. the Instagram bio link), else the referring site, else "website".
