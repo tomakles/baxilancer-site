@@ -330,7 +330,7 @@
     { key: "reports", href: `${homePath}reports/` },
     { key: "quickbooks", href: `${homePath}quickbooks-export/` },
     { key: "guides", href: `${homePath}guides/` },
-    { key: "invoice", href: "/tools/invoice-generator/" },
+    { key: "invoice", href: `${homePath}tools/invoice-generator/` },
     { key: "blog", href: `${homePath}blog/` },
     { key: "terms", href: `${homePath}terms/` },
     { key: "privacy", href: privacyHref },
