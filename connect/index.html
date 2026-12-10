@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect Baxilancer | BAXILANCER</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <meta name="theme-color" content="#3D642D" />
+  <style>
+    :root { --green: #3D642D; --green-dark: #304F23; --ink: #1d2a17; --muted: #5f6b58; --line: rgba(0,0,0,.08); }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink);
+      background: radial-gradient(1200px 600px at 20% -10%, #e8f1e2, transparent), #f5f7f2; }
+    .card { width: 100%; max-width: 420px; background: rgba(255,255,255,.85); backdrop-filter: blur(20px);
+      border-radius: 28px; padding: 28px; box-shadow: 0 10px 40px rgba(29,42,23,.10); }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .02em; margin-bottom: 18px; }
+    .brand img { width: 36px; height: 36px; border-radius: 10px; }
+    h1 { font-size: 22px; line-height: 1.25; margin: 0 0 8px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    ul { margin: 0 0 18px; padding-left: 20px; }
+    li { margin: 4px 0; }
+    label { display: block; font-size: 14px; font-weight: 600; margin: 12px 0 6px; }
+    input { width: 100%; padding: 13px 16px; border-radius: 999px; border: 1px solid var(--line); font-size: 16px; background: #fff; }
+    input:focus { outline: 2px solid var(--green); outline-offset: 1px; }
+    .row { display: flex; gap: 10px; margin-top: 18px; }
+    button { flex: 1; padding: 14px 18px; border-radius: 999px; border: 0; font-size: 16px; font-weight: 600; cursor: pointer; }
+    .primary { background: var(--green); color: #fff; }
+    .primary:hover { background: var(--green-dark); }
+    .secondary { background: #e9eee5; color: var(--ink); }
+    button[disabled] { opacity: .55; cursor: default; }
+    .err { color: #a3261b; font-size: 14px; margin-top: 12px; min-height: 1em; }
+    .small { font-size: 13px; color: var(--muted); margin-top: 16px; }
+    .small a { color: var(--green); }
+    .who { font-size: 14px; background: #eef3ea; border-radius: 16px; padding: 10px 14px; margin-bottom: 16px; }
+    .hidden { display: none; }
+    #captcha { margin-top: 14px; min-height: 78px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand"><img src="/favicon-192x192.png" alt="" /> BAXILANCER</div>
+
+    <section id="loading"><p>Loading…</p></section>
+
+    <section id="signin" class="hidden">
+      <h1>Sign in to connect</h1>
+      <p><b id="signin-client">An AI assistant</b> wants to read your Baxilancer data. Sign in with your Baxilancer account first.</p>
+      <form id="signin-form" autocomplete="on">
+        <label for="email">E-mail</label>
+        <input id="email" type="email" autocomplete="username" required />
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required />
+        <div id="captcha"></div>
+        <div class="row"><button class="primary" type="submit" id="signin-btn">Sign in</button></div>
+      </form>
+      <div class="err" id="signin-err"></div>
+      <p class="small">No account yet? Get the app first: <a href="/">baxilancer.ovh</a></p>
+    </section>
+
+    <section id="consent" class="hidden">
+      <h1><span id="client-name">An AI assistant</span> wants to read your Baxilancer data</h1>
+      <div class="who">Signed in as <b id="user-email"></b> · <a href="#" id="switch">not you?</a></div>
+      <p>If you allow it, it can read:</p>
+      <ul>
+        <li>your jobs, their prices, labor fees and materials</li>
+        <li>your hours (not your GPS locations)</li>
+        <li>your receipts, invoices and clients</li>
+      </ul>
+      <p>It can't change or delete anything. It reads your data only when you ask it something. You can disconnect at any time in the assistant's connector settings.</p>
+      <p class="small" id="redirect-host"></p>
+      <div class="row">
+        <button class="secondary" id="deny">Deny</button>
+        <button class="primary" id="allow">Allow</button>
+      </div>
+      <div class="err" id="consent-err"></div>
+    </section>
+
+    <section id="problem" class="hidden">
+      <h1>Something went wrong</h1>
+      <p id="problem-text"></p>
+      <p class="small">Start the connection again from your AI assistant. If it keeps failing, write to <a href="mailto:hello@baxilancer.ovh">hello@baxilancer.ovh</a>.</p>
+    </section>
+  </main>
+
+  <script type="module">
+    import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.84.0';
+
+    const SUPABASE_URL = 'https://yvtupqfrmhtrfjuuevjf.supabase.co';
+    const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl2dHVwcWZybWh0cmZqdXVldmpmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY4NTYzMDYsImV4cCI6MjA3MjQzMjMwNn0.8kdsZjuUN3IG1W0PvbdBhHpwHXw77TpPm4GKcfZ_ry4';
+    const HCAPTCHA_SITE_KEY = 'ab7c7e62-17fe-438e-bbe8-323e5d665144';
+
+    const $ = (id) => document.getElementById(id);
+    const show = (id) => ['loading', 'signin', 'consent', 'problem'].forEach((s) => $(s).classList.toggle('hidden', s !== id));
+    const problem = (text) => { $('problem-text').textContent = text; show('problem'); };
+
+    const authorizationId = new URLSearchParams(location.search).get('authorization_id');
+    // this page keeps its own session, separate from the app; it never signs the user out anywhere else
+    const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
+      auth: { persistSession: true, storageKey: 'baxilancer-connect', detectSessionInUrl: false, autoRefreshToken: true },
+    });
+
+    function safeRedirect(url) {
+      try {
+        const u = new URL(url);
+        if (u.protocol !== 'https:' && u.protocol !== 'http:' && !u.protocol.endsWith(':')) throw new Error();
+        location.assign(u.toString());
+      } catch {
+        problem('The assistant sent an invalid return address.');
+      }
+    }
+
+    let captchaToken = null;
+    let captchaWidget = null;
+    function loadCaptcha() {
+      if (captchaWidget !== null || !HCAPTCHA_SITE_KEY) return;
+      window.onHcaptchaLoad = () => {
+        captchaWidget = window.hcaptcha.render('captcha', {
+          sitekey: HCAPTCHA_SITE_KEY,
+          callback: (t) => { captchaToken = t; },
+          'expired-callback': () => { captchaToken = null; },
+        });
+      };
+      const s = document.createElement('script');
+      s.src = 'https://js.hcaptcha.com/1/api.js?onload=onHcaptchaLoad&render=explicit';
+      s.async = true;
+      document.head.appendChild(s);
+    }
+
+    async function showConsent() {
+      const { data, error } = await supabase.auth.oauth.getAuthorizationDetails(authorizationId);
+      if (error) {
+        problem(error.message?.includes('expired') ? 'This connection request has expired.' : 'This connection request is no longer valid.');
+        return;
+      }
+      const already = data?.redirect_url || (!data?.authorization_id && data?.redirect_uri);
+      if (already) { safeRedirect(already); return; }
+      const name = data?.client?.name || 'An AI assistant';
+      $('client-name').textContent = name;
+      $('user-email').textContent = data?.user?.email || '';
+      try {
+        $('redirect-host').textContent = data?.redirect_uri ? `After you choose, you go back to ${new URL(data.redirect_uri).host}.` : '';
+      } catch { /* unusual redirect address: no hint */ }
+      show('consent');
+    }
+
+    async function decide(approve) {
+      $('allow').disabled = $('deny').disabled = true;
+      $('consent-err').textContent = '';
+      const call = approve ? supabase.auth.oauth.approveAuthorization : supabase.auth.oauth.denyAuthorization;
+      const { data, error } = await call.call(supabase.auth.oauth, authorizationId, { skipBrowserRedirect: true });
+      if (error || !data?.redirect_url) {
+        $('consent-err').textContent = 'That did not work. Please try again.';
+        $('allow').disabled = $('deny').disabled = false;
+        return;
+      }
+      safeRedirect(data.redirect_url);
+    }
+
+    $('allow').addEventListener('click', () => decide(true));
+    $('deny').addEventListener('click', () => decide(false));
+    $('switch').addEventListener('click', async (e) => {
+      e.preventDefault();
+      await supabase.auth.signOut({ scope: 'local' });
+      show('signin');
+      loadCaptcha();
+    });
+
+    $('signin-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      $('signin-err').textContent = '';
+      if (HCAPTCHA_SITE_KEY && !captchaToken) { $('signin-err').textContent = 'Please complete the check above the button.'; return; }
+      $('signin-btn').disabled = true;
+      const { error } = await supabase.auth.signInWithPassword({
+        email: $('email').value.trim(),
+        password: $('password').value,
+        options: captchaToken ? { captchaToken } : undefined,
+      });
+      $('signin-btn').disabled = false;
+      if (captchaWidget !== null) { window.hcaptcha.reset(captchaWidget); captchaToken = null; }
+      if (error) { $('signin-err').textContent = 'Wrong e-mail or password.'; return; }
+      $('password').value = '';
+      showConsent();
+    });
+
+    (async () => {
+      if (!authorizationId) { problem('Open this page from your AI assistant (for example Claude: Settings → Connectors → Baxilancer → Connect).'); return; }
+      const { data } = await supabase.auth.getSession();
+      if (data?.session) { showConsent(); return; }
+      show('signin');
+      loadCaptcha();
+    })();
+  </script>
+</body>
+</html>
