@@ -334,7 +334,7 @@
     { key: "receipts", href: `${homePath}receipt-scanner/` },
     { key: "reports", href: `${homePath}reports/` },
     { key: "quickbooks", href: `${homePath}quickbooks-export/` },
-    { key: "claude", href: "/claude/" }, // English only for now
+    { key: "claude", href: `${homePath}claude/` },
     { key: "guides", href: `${homePath}guides/` },
     { key: "tools", href: `${homePath}tools/` },
     { key: "blog", href: `${homePath}blog/` },

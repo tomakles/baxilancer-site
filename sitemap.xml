@@ -39,7 +39,7 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/claude/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -124,6 +124,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.baxilancer.ovh/de/claude/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.baxilancer.ovh/de/reports/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -189,6 +195,12 @@
     <loc>https://www.baxilancer.ovh/es/receipt-scanner/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.baxilancer.ovh/es/claude/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -260,6 +272,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.baxilancer.ovh/pl/claude/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.baxilancer.ovh/pl/reports/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -325,6 +343,12 @@
     <loc>https://www.baxilancer.ovh/sk/receipt-scanner/</loc>
     <lastmod>2026-04-20</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.baxilancer.ovh/sk/claude/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
