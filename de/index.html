@@ -530,6 +530,40 @@
   </style>
   <link rel="stylesheet" href="/assets/modern.css?v=1" />
   <script src="/assets/modern.js?v=3" defer></script>
+<style>
+/* hero: demo video in a phone + slowly drifting app screens behind (preview 2026-12-16) */
+header .hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+header .hb{position:absolute;width:300px;border-radius:34px;opacity:.13;filter:blur(1.5px) saturate(1.1);box-shadow:0 30px 60px -20px rgba(0,0,0,.4);will-change:transform}
+header .hb1{left:-60px;top:40px;transform:rotate(-12deg);animation:hb-drift1 26s ease-in-out infinite alternate}
+header .hb2{right:-40px;top:-80px;transform:rotate(10deg);animation:hb-drift2 30s ease-in-out infinite alternate}
+header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s ease-in-out infinite alternate}
+@keyframes hb-drift1{to{transform:rotate(-6deg) translate(40px,60px) scale(1.12)}}
+@keyframes hb-drift2{to{transform:rotate(4deg) translate(-50px,70px) scale(1.1)}}
+@keyframes hb-drift3{to{transform:rotate(3deg) translate(-30px,-50px) scale(1.15)}}
+.hero-split{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:center;max-width:1080px;margin:8px auto 0}
+.hero-split .hero-copy{text-align:center}
+.hero-phone{margin:0 auto;width:min(230px,56vw);text-align:center}
+.hero-phone video{display:block;width:100%;height:auto;border-radius:34px;border:9px solid #111;background:#111;box-shadow:0 40px 70px -25px rgba(48,79,35,.55),0 0 0 1px rgba(255,255,255,.4) inset}
+.hero-phone figcaption{font-size:12px;color:#5b6b55;margin-top:10px}
+@media (min-width:900px){
+  .hero-split{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px}
+  .hero-split .hero-copy{text-align:left}
+  .hero-split .hero-copy h1{margin-left:0}
+  .hero-split .store-badges{justify-content:flex-start!important}
+  .hero-phone{width:280px}
+  header .hb{width:380px;opacity:.16}
+}
+@media (max-width:899px){ /* phone first on small screens: put the video right under the headline */
+  .hero-split .hero-copy{display:contents}
+  .hero-split{grid-template-areas:"pill" "h1" "phone" "badges" "note" "sub"}
+  .hero-split .pill{grid-area:pill;justify-self:center}.hero-split h1{grid-area:h1}.hero-phone{grid-area:phone}
+  .hero-split .store-badges{grid-area:badges}.hero-split .free-note{grid-area:note;justify-self:center}.hero-split .subtitle{grid-area:sub;text-align:center}
+}
+.hero-qr{display:none}
+@media (min-width:900px) and (hover:hover){.hero-qr{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:13px;line-height:1.35;color:#4b5a45;text-align:left}
+  .hero-qr img{background:#fff;padding:6px;border-radius:12px;border:1px solid rgba(61,100,45,.2)}}
+@media (prefers-reduced-motion:reduce){header .hb{animation:none}}
+</style>
 </head>
 <body>
 
@@ -550,7 +584,13 @@
       </div>
     </div>
 
-    <div class="hero-copy" style="text-align:center; margin-top:8px;">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="/videos/bg-calendar-de.jpg" alt="" class="hb hb1" loading="lazy">
+      <img src="/videos/bg-receipt-de.jpg" alt="" class="hb hb2" loading="lazy">
+      <img src="/videos/bg-job-de.jpg" alt="" class="hb hb3" loading="lazy">
+    </div>
+    <div class="hero-split">
+      <div class="hero-copy">
       <div class="pill">Für Freelancer & Solo‑Selbstständige</div>
       <h1>Schluss mit dem Chaos bei der Zeiterfassung.</h1>
       <p class="subtitle">
@@ -564,7 +604,13 @@
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height: 64px;">
   </a>
 </div>
+      <div class="hero-qr"><img src="/videos/qr-get.svg" alt="QR-Code: App herunterladen" width="92" height="92"><span>Am Computer?<br>Mit dem Handy scannen<br>und installieren.</span></div>
       <p class="free-note">Die ersten 100 Nutzer: 12 Monate gratis</p>
+    </div>
+      <figure class="hero-phone">
+        <video src="/videos/app-demo-de.mp4" poster="/videos/app-demo-poster-de.jpg" autoplay muted loop playsinline preload="metadata" width="540" height="1174" aria-label="Echte App, Demo-Konto: Stunden, Gewinn pro Auftrag, Belege"></video>
+        <figcaption>Echte App, Demo-Konto: Stunden, Gewinn pro Auftrag, Belege</figcaption>
+      </figure>
     </div>
   </div>
 </header>
