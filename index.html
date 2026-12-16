@@ -601,9 +601,8 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
 .hero-split{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:center;max-width:1080px;margin:8px auto 0}
 .hero-split .hero-copy{text-align:center}
 .hero-phone{margin:0 auto;width:min(230px,56vw);text-align:center}
-.hero-phone video{display:block;width:100%;height:auto;border-radius:34px;border:9px solid #111;background:#111;box-shadow:0 40px 70px -25px rgba(48,79,35,.55),0 0 0 1px rgba(255,255,255,.4) inset;animation:hp-float 6s ease-in-out infinite}
+.hero-phone video{display:block;width:100%;height:auto;border-radius:34px;border:9px solid #111;background:#111;box-shadow:0 40px 70px -25px rgba(48,79,35,.55),0 0 0 1px rgba(255,255,255,.4) inset}
 .hero-phone figcaption{font-size:12px;color:#5b6b55;margin-top:10px}
-@keyframes hp-float{50%{transform:translateY(-8px)}}
 @media (min-width:900px){
   .hero-split{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px}
   .hero-split .hero-copy{text-align:left}
@@ -621,7 +620,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
 .hero-qr{display:none}
 @media (min-width:900px) and (hover:hover){.hero-qr{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:13px;line-height:1.35;color:#4b5a45;text-align:left}
   .hero-qr img{background:#fff;padding:6px;border-radius:12px;border:1px solid rgba(61,100,45,.2)}}
-@media (prefers-reduced-motion:reduce){header .hb,.hero-phone video{animation:none}}
+@media (prefers-reduced-motion:reduce){header .hb{animation:none}}
 </style>
 </head>
 <body>
