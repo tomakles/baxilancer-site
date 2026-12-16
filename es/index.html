@@ -528,8 +528,8 @@
       line-height: 1.5;
     }
   </style>
-  <link rel="stylesheet" href="/assets/modern.css?v=1" />
-  <script src="/assets/modern.js?v=3" defer></script>
+  <link rel="stylesheet" href="/assets/modern.css?v=2" />
+  <script src="/assets/modern.js?v=4" defer></script>
 <style>
 /* hero: demo video in a phone + slowly drifting app screens behind (preview 2026-12-16) */
 header .hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
@@ -616,10 +616,11 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
 </header>
 
 <main>
-  <section class="section">
+  <section class="section" data-sec="features">
     <h2>Qué hace BAXILANCER por ti</h2>
     <div class="grid">
       <div class="card">
+        <video class="card-loop" data-loop="gps" src="/videos/features/es-gps.mp4" poster="/videos/features/es-gps.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>📍 Control de tiempo automático</h3>
         <p>
           Crea un proyecto, asigna una dirección y márcalo como activo. Cuando estás en el lugar,
@@ -627,6 +628,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="receipts" src="/videos/features/es-receipts.mp4" poster="/videos/features/es-receipts.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>🧾 Escaneo de recibos y facturas</h3>
         <p>
           Haz una foto de un recibo o factura y la IA extrae los conceptos. Asígnalo a un proyecto
@@ -634,6 +636,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="reports" src="/videos/features/es-reports.mp4" poster="/videos/features/es-reports.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>📊 Informes para facturación</h3>
         <p>
           Consulta el tiempo por proyecto, los gastos vinculados y genera resúmenes listos para
@@ -643,7 +646,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" data-sec="who">
     <h2>¿Para quién es BAXILANCER?</h2>
     <div class="grid">
       <div class="card">
@@ -670,7 +673,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
     </div>
   </section>
 
-<section class="section">
+<section class="section" data-sec="quickbooks">
     <h2>Exportación a QuickBooks</h2>
     <div class="grid">
       <div class="card">
@@ -684,7 +687,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" data-sec="offer">
     <h2>Oferta para los primeros 100 usuarios</h2>
     <div class="pricing-box">
       <p>Plataformas: iOS y Android</p>
@@ -697,7 +700,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- SEO text section -->
-  <section class="section" id="seo-copy">
+  <section class="section" data-sec="why" id="seo-copy">
     <h2>App de control de tiempo con GPS y escaneo de recibos</h2>
     <p>
       BAXILANCER es una app de control de tiempo pensada para freelancers y autónomos.
@@ -716,7 +719,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- FAQ section matching FAQ schema -->
-  <section class="section">
+  <section class="section" data-sec="faq">
     <h2>FAQ: control de tiempo automático con BAXILANCER</h2>
     <div class="faq-list">
       <div class="faq-item">

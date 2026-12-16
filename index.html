@@ -586,8 +586,8 @@
       line-height: 1.5;
     }
   </style>
-  <link rel="stylesheet" href="/assets/modern.css?v=1" />
-  <script src="/assets/modern.js?v=3" defer></script>
+  <link rel="stylesheet" href="/assets/modern.css?v=2" />
+  <script src="/assets/modern.js?v=4" defer></script>
 <style>
 /* hero: demo video in a phone + slowly drifting app screens behind (preview 2026-12-16) */
 header .hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
@@ -675,7 +675,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
 
 <main>
   <!-- Problem → Solution -->
-  <section class="section">
+  <section class="section" data-sec="problem">
     <h2>The Problem With Manual Time Tracking</h2>
     <p>
       Most contractors still track hours on paper, in spreadsheets, or by memory. The result: forgotten hours, inaccurate invoices, and lost money. After a long day running between sites, who remembers exactly when they arrived and left each one?
@@ -689,10 +689,11 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- Features -->
-  <section class="section">
+  <section class="section" data-sec="features">
     <h2>How It Works</h2>
     <div class="grid">
       <div class="card">
+        <video class="card-loop" data-loop="gps" src="/videos/features/en-gps.mp4" poster="/videos/features/en-gps.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>📍 GPS-based time tracking</h3>
         <p>
           Create a project and set the address. BAXILANCER detects when you arrive and leave, and logs your hours in the background. No manual timers, no forgetting to clock in.
@@ -701,6 +702,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="multi" src="/videos/features/en-multi.mp4" poster="/videos/features/en-multi.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>🔄 Multiple sites in one day</h3>
         <p>
           Plumbers, electricians and other tradespeople often visit several locations per day. BAXILANCER handles this seamlessly — drive from one address to the next and each project logs its own hours.
@@ -709,6 +711,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="receipts" src="/videos/features/en-receipts.mp4" poster="/videos/features/en-receipts.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>🧾 Receipt scanning for materials</h3>
         <p>
           Photograph receipts and invoices. AI parses individual items automatically. Assign materials to one project or split them across multiple jobs from the same receipt.
@@ -717,6 +720,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="reports" src="/videos/features/en-reports.mp4" poster="/videos/features/en-reports.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>📊 Reports you can send to clients</h3>
         <p>
           Generate work summaries, financial overviews and detailed time logs. Export as PDF, CSV or Excel — ready for invoices, tax filings and project documentation.
@@ -725,6 +729,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="qb" src="/videos/features/en-qb.mp4" poster="/videos/features/en-qb.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>🧮 Export to QuickBooks</h3>
         <p>
           Send customers, invoices and receipts to QuickBooks Online as files it imports, with your sales tax. Only new work is exported, so nothing is entered twice.
@@ -733,12 +738,14 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="calendar" src="/videos/features/en-calendar.mp4" poster="/videos/features/en-calendar.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>📅 Built-in work calendar</h3>
         <p>
           Every tracked session is saved to a monthly calendar. See how many hours you worked each day, broken down by project. Monthly totals are shown in hours and working days.
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="profit" src="/videos/features/en-profit.mp4" poster="/videos/features/en-profit.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>💰 Profit tracking per project</h3>
         <p>
           See your real hourly rate based on actual hours worked. Track gross and net profit for each job. Know exactly which projects are making you money — and which ones are not.
@@ -748,7 +755,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- Use cases by profession -->
-  <section class="section">
+  <section class="section" data-sec="trades">
     <h2>Built for Every Trade</h2>
     <div class="grid">
       <div class="card">
@@ -799,7 +806,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- Why GPS beats manual -->
-  <section class="section" id="seo-copy">
+  <section class="section" data-sec="why" id="seo-copy">
     <h2>Why Automatic Tracking Beats Manual Methods</h2>
     <p>
       Paper timesheets, spreadsheets, start/stop timer apps — they all have the same flaw: they depend on you remembering to use them. On a busy day with multiple locations, that rarely happens consistently.
@@ -816,7 +823,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- Free availability -->
-  <section class="section">
+  <section class="section" data-sec="offer">
     <h2>Founding offer: first 100 users</h2>
     <div class="pricing-box">
       <p>Platform: iOS &amp; Android</p>
@@ -829,7 +836,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- FAQ -->
-  <section class="section">
+  <section class="section" data-sec="faq">
     <h2>Frequently Asked Questions</h2>
     <div class="faq-list">
       <div class="faq-item">
@@ -878,7 +885,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- CTA -->
-  <section class="section" style="text-align:center; padding: 40px 0;">
+  <section class="section" data-sec="cta" style="text-align:center; padding: 40px 0;">
     <h2>Get BAXILANCER — be one of the first 100</h2>
     <p style="max-width:560px; margin:0 auto 24px; color:var(--text-muted); font-size:17px;">
       Stop guessing your hours. Download the app, set up your first project, and let GPS do the rest while you focus on the actual work.

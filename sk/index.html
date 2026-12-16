@@ -528,8 +528,8 @@
       line-height: 1.5;
     }
   </style>
-  <link rel="stylesheet" href="/assets/modern.css?v=1" />
-  <script src="/assets/modern.js?v=3" defer></script>
+  <link rel="stylesheet" href="/assets/modern.css?v=2" />
+  <script src="/assets/modern.js?v=4" defer></script>
 <style>
 /* hero: demo video in a phone + slowly drifting app screens behind (preview 2026-12-16) */
 header .hero-bg{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
@@ -616,10 +616,11 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
 </header>
 
 <main>
-  <section class="section">
+  <section class="section" data-sec="features">
     <h2>Čo pre vás BAXILANCER urobí</h2>
     <div class="grid">
       <div class="card">
+        <video class="card-loop" data-loop="gps" src="/videos/features/sk-gps.mp4" poster="/videos/features/sk-gps.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>📍 Automatické meranie času</h3>
         <p>
           Vytvorte projekt, nastavte adresu a označte ho ako aktívny. Keď ste na mieste, časovač beží.
@@ -627,6 +628,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="receipts" src="/videos/features/sk-receipts.mp4" poster="/videos/features/sk-receipts.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>🧾 Sken bločkov a faktúr</h3>
         <p>
           Odfotíte bloček alebo faktúru a AI rozpozná položky. Priraďte ich naraz k projektu,
@@ -634,6 +636,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
         </p>
       </div>
       <div class="card">
+        <video class="card-loop" data-loop="reports" src="/videos/features/sk-reports.mp4" poster="/videos/features/sk-reports.jpg" muted loop playsinline preload="none" width="640" height="480" aria-hidden="true"></video>
         <h3>📊 Prehľady pre fakturáciu</h3>
         <p>
           Uvidíte čas na projektoch, priradené výdavky a vytvoríte súhrny pripravené pre fakturáciu
@@ -643,7 +646,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" data-sec="who">
     <h2>Pre koho je BAXILANCER?</h2>
     <div class="grid">
       <div class="card">
@@ -669,7 +672,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
     </div>
   </section>
 
-<section class="section">
+<section class="section" data-sec="quickbooks">
     <h2>Export do QuickBooks</h2>
     <div class="grid">
       <div class="card">
@@ -683,7 +686,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" data-sec="offer">
     <h2>Ponuka pre prvých 100 používateľov</h2>
     <div class="pricing-box">
       <p>Platformy: iOS a Android</p>
@@ -696,7 +699,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- SEO text section -->
-  <section class="section" id="seo-copy">
+  <section class="section" data-sec="why" id="seo-copy">
     <h2>Aplikácia na meranie času s GPS a skenovaním bločkov</h2>
     <p>
       BAXILANCER je aplikácia na evidenciu času vytvorená pre freelancerov a sólo živnostníkov.
@@ -715,7 +718,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   </section>
 
   <!-- FAQ section matching FAQ schema -->
-  <section class="section">
+  <section class="section" data-sec="faq">
     <h2>FAQ: automatické meranie času v BAXILANCER</h2>
     <div class="faq-list">
       <div class="faq-item">

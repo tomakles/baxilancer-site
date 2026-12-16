@@ -11,6 +11,7 @@
     progressBar();
     faqAccordion();
     storeLinks();
+    engagement();
     if (!reduceMotion) {
       reveal();
       spotlight();
@@ -219,6 +220,53 @@
         }
       });
     });
+  }
+
+  // Card loops: load and play only while on screen (saves data on phones), pause when scrolled away.
+  // Engagement counter (same anonymous table, no cookies): scroll depth 25/50/75/100 %, each section seen for 1 s,
+  // and each card loop watched for 2 s. Each fires at most once per page view.
+  function engagement() {
+    var sent = {};
+    function once(event, detail) {
+      var k = event + ":" + detail;
+      if (sent[k]) return;
+      sent[k] = 1;
+      bxCount({ event: event, detail: String(detail).slice(0, 40) });
+    }
+    function depth() {
+      var doc = document.documentElement;
+      var max = Math.max(doc.scrollHeight - window.innerHeight, 1);
+      var pct = (window.scrollY || doc.scrollTop || 0) / max * 100;
+      [25, 50, 75, 100].forEach(function (d) { if (pct >= d - 2) once("scroll", d); });
+    }
+    var ticking = false;
+    window.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      setTimeout(function () { ticking = false; depth(); }, 400);
+    }, { passive: true });
+    if (!("IntersectionObserver" in window)) return;
+    var timers = new WeakMap();
+    function watch(nodes, ratio, ms, fire, onIn, onOut) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            if (onIn) onIn(e.target);
+            timers.set(e.target, setTimeout(function () { fire(e.target); }, ms));
+          } else {
+            clearTimeout(timers.get(e.target));
+            if (onOut) onOut(e.target);
+          }
+        });
+      }, { threshold: ratio });
+      Array.prototype.forEach.call(nodes, function (n) { io.observe(n); });
+    }
+    watch(document.querySelectorAll("[data-sec]"), 0.3, 1000, function (el) { once("section", el.getAttribute("data-sec")); });
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    watch(document.querySelectorAll("video.card-loop"), 0.6, 2000,
+      function (v) { once("video", v.getAttribute("data-loop")); },
+      function (v) { if (!reduce) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } },
+      function (v) { v.pause(); });
   }
 
   if (document.readyState === "loading") {
