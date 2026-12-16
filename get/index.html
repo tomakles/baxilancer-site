@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Get Baxilancer</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/modern.css?v=1" />
+  <script src="/assets/modern.js?v=3" defer></script>
+  <style>
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;background:#f3f8ef;color:#304F23;text-align:center}
+    main{max-width:420px;margin:0 auto;padding:56px 20px}
+    img.logo{width:84px;height:84px;border-radius:20px}
+    h1{font-size:26px;margin:18px 0 8px}
+    p{color:#4b5a45;line-height:1.5}
+    .badges{display:flex;flex-direction:column;gap:14px;align-items:center;margin-top:26px}
+  </style>
+</head>
+<body>
+<main>
+  <img class="logo" src="/favicon-192x192.png" alt="Baxilancer">
+  <h1>Get Baxilancer</h1>
+  <p>Opening your app store… If nothing happens, pick yours below.</p>
+  <div class="badges">
+    <a id="ios" href="https://apps.apple.com/us/app/baxilancer/id6757809629"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" style="height:54px"></a>
+    <a id="android" href="https://play.google.com/store/apps/details?id=com.tomakles.baxilancer"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:78px"></a>
+  </div>
+</main>
+<script>
+  // a phone that scanned the QR code goes straight to its store; the click goes through modern.js, so it is counted
+  window.addEventListener("load", function () {
+    var ua = navigator.userAgent || "";
+    var id = /android/i.test(ua) ? "android" : (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) ? "ios" : "";
+    if (id) setTimeout(function () { document.getElementById(id).click(); }, 400);
+  });
+</script>
+</body>
+</html>

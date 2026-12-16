@@ -618,6 +618,9 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
   .hero-split .pill{grid-area:pill;justify-self:center}.hero-split h1{grid-area:h1}.hero-phone{grid-area:phone}
   .hero-split .store-badges{grid-area:badges}.hero-split .free-note{grid-area:note;justify-self:center}.hero-split .subtitle{grid-area:sub;text-align:center}
 }
+.hero-qr{display:none}
+@media (min-width:900px) and (hover:hover){.hero-qr{display:flex;align-items:center;gap:12px;margin-top:16px;font-size:13px;line-height:1.35;color:#4b5a45;text-align:left}
+  .hero-qr img{background:#fff;padding:6px;border-radius:12px;border:1px solid rgba(61,100,45,.2)}}
 @media (prefers-reduced-motion:reduce){header .hb,.hero-phone video{animation:none}}
 </style>
 </head>
@@ -660,6 +663,7 @@ header .hb3{left:38%;top:58%;transform:rotate(-4deg);animation:hb-drift3 34s eas
     <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height: 64px;">
   </a>
 </div>
+      <div class="hero-qr"><img src="/videos/qr-get.svg" alt="QR code: get the app" width="92" height="92"><span>On a computer?<br>Scan with your phone<br>to install.</span></div>
       <p class="free-note">First 100 users get 12 months free · <span class="founding-spots">86</span> spots left</p>
     </div>
       <figure class="hero-phone">
