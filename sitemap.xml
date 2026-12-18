@@ -3,13 +3,13 @@
   <!-- === EN: Homepage + landing pages === -->
   <url>
     <loc>https://www.baxilancer.ovh/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/gps-time-tracking/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -27,13 +27,13 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/receipt-scanner/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/reports/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/quickbooks-export/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,19 +53,19 @@
   <!-- === EN: Blog === -->
   <url>
     <loc>https://www.baxilancer.ovh/blog/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/blog/why-manual-time-tracking-fails-on-job-sites/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -73,25 +73,25 @@
   <!-- === EN: Guides === -->
   <url>
     <loc>https://www.baxilancer.ovh/guides/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/guides/time-tracking-for-electricians/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/guides/time-tracking-for-plumbers/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/guides/time-tracking-for-hvac-technicians/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -99,7 +99,7 @@
   <!-- === EN: Legal === -->
   <url>
     <loc>https://www.baxilancer.ovh/privacy/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -107,19 +107,19 @@
   <!-- === DE === -->
   <url>
     <loc>https://www.baxilancer.ovh/de/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/gps-time-tracking/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/receipt-scanner/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -131,49 +131,49 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/reports/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/quickbooks-export/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/guides/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/guides/time-tracking-for-electricians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/guides/time-tracking-for-plumbers/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/guides/time-tracking-for-hvac-technicians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/privacy/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -181,19 +181,19 @@
   <!-- === ES === -->
   <url>
     <loc>https://www.baxilancer.ovh/es/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/gps-time-tracking/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/receipt-scanner/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -205,49 +205,49 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/reports/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/quickbooks-export/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/guides/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/guides/time-tracking-for-electricians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/guides/time-tracking-for-plumbers/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/guides/time-tracking-for-hvac-technicians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/privacy/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -255,19 +255,19 @@
   <!-- === PL === -->
   <url>
     <loc>https://www.baxilancer.ovh/pl/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/gps-time-tracking/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/receipt-scanner/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -279,49 +279,49 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/reports/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/quickbooks-export/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/guides/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/guides/time-tracking-for-electricians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/guides/time-tracking-for-plumbers/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/guides/time-tracking-for-hvac-technicians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/privacy/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -329,19 +329,19 @@
   <!-- === SK === -->
   <url>
     <loc>https://www.baxilancer.ovh/sk/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/gps-time-tracking/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/receipt-scanner/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -353,49 +353,49 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/reports/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/quickbooks-export/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/guides/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/guides/time-tracking-for-electricians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/guides/time-tracking-for-plumbers/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/guides/time-tracking-for-hvac-technicians/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/privacy/</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -407,7 +407,7 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/tools/contractor-hourly-rate-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -443,211 +443,211 @@
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/guides/time-tracking-for-house-cleaners/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/guides/time-tracking-for-landscapers/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/guides/time-tracking-for-handymen/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/guides/time-tracking-for-painters/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/clockify-alternative-for-contractors/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/quickbooks-time-alternative/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/timesheet-template-for-contractors/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/contractor-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/plumbing-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/electrical-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/hvac-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/handyman-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/cleaning-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/landscaping-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/templates/painting-invoice-template/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/tools/invoice-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/tools/invoice-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/tools/invoice-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/tools/invoice-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/tools/invoice-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/tools/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/tools/estimate-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/tools/time-card-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/tools/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/tools/estimate-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/sk/tools/time-card-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/tools/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/tools/estimate-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/de/tools/time-card-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/tools/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/tools/estimate-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/es/tools/time-card-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/tools/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/tools/estimate-generator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.baxilancer.ovh/pl/tools/time-card-calculator/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
