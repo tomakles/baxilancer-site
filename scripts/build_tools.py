@@ -321,7 +321,8 @@ TABS = {
                invoiceD="Arbeit, Material und MwSt. eintragen und PDF-Rechnung herunterladen.",
                estimateD="Ein Angebot als PDF schicken und es nach der Zusage mit einem Klick in eine Rechnung verwandeln.",
                timecardD="Die Stunden der Woche mit Pausen und Überstunden zusammenrechnen und als PDF-Stundenzettel herunterladen.",
-               open="Öffnen", moreH="", more="",
+               open="Öffnen", moreH="Lieber zum Ausdrucken?",
+               more='Die kostenlose <a href="/de/vorlagen/stundenzettel-vorlage/">Stundenzettel-Vorlage</a> gibt es als Excel, das Stunden und Betrag selbst ausrechnet, und als PDF zum Ausdrucken.',
                appH="Oder die App macht es", app="Baxilancer, eine App für Handwerker, erfasst die Stunden auf jeder Baustelle per GPS, ordnet Belege dem Auftrag zu und erstellt daraus die Rechnung."),
     "es": dict(invoice="🧾 Factura", estimate="📝 Presupuesto", timecard="⏱ Calculadora de horas", all="Todas las herramientas",
                hubTitle="Herramientas gratis para autónomos: factura, presupuesto y registro de horas | BAXILANCER",
@@ -341,7 +342,8 @@ TABS = {
                invoiceD="Wpisz robociznę, materiały i VAT i pobierz fakturę PDF.",
                estimateD="Wyślij wycenę w PDF, a po akceptacji zamień ją jednym kliknięciem na fakturę.",
                timecardD="Zsumuj godziny z tygodnia z przerwami i nadgodzinami i pobierz ewidencję w PDF.",
-               open="Otwórz", moreH="", more="",
+               open="Otwórz", moreH="Wolisz wersję do druku?",
+               more='Darmowy <a href="/pl/szablony/ewidencja-godzin-pracy-wzor/">wzór ewidencji godzin pracy</a> pobierzesz jako Excel, który sam liczy godziny i kwotę, albo jako PDF do druku.',
                appH="Albo niech zrobi to aplikacja", app="Baxilancer, aplikacja dla fachowców, liczy godziny na każdym zleceniu przez GPS, przypisuje paragony do zlecenia i robi z nich fakturę."),
 }
 
@@ -707,8 +709,8 @@ def shell(lang, rel, title, desc, h1, meta, body, lds, active):
 
 {ld}
 
-{CSS}{SHELL_CSS}  <link rel="stylesheet" href="/assets/modern.css?v=1" />
-  <script src="/assets/modern.js?v=3" defer></script>
+{CSS}{SHELL_CSS}  <link rel="stylesheet" href="/assets/modern.css?v=2" />
+  <script src="/assets/modern.js?v=4" defer></script>
 </head>
 <body>
 

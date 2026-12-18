@@ -657,4 +657,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://www.baxilancer.ovh/de/vorlagen/stundenzettel-vorlage/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.baxilancer.ovh/pl/szablony/ewidencja-godzin-pracy-wzor/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
 </urlset>

@@ -200,8 +200,26 @@
     supported[browser].label,
   );
 
+  // Prefer the page's own hreflang alternate; a page that lists alternates but none for this
+  // language has no translation, so suggest that language's home page instead of a 404.
+  const alternatePath = (lang) => {
+    const links = document.querySelectorAll('link[rel="alternate"][hreflang]');
+    if (!links.length) return null;
+    for (const link of links) {
+      if (baseLang(link.getAttribute("hreflang")) === lang && link.getAttribute("hreflang") !== "x-default") {
+        try {
+          return new URL(link.href).pathname;
+        } catch {
+          return null;
+        }
+      }
+    }
+    return supported[lang].path;
+  };
+
   const basePath = stripLangPrefix(window.location.pathname);
-  const targetHref = `${buildPathForLang(browser, basePath)}${window.location.search || ""}${window.location.hash || ""}`;
+  const targetPath = alternatePath(browser) || buildPathForLang(browser, basePath);
+  const targetHref = `${targetPath}${window.location.search || ""}${window.location.hash || ""}`;
 
   const style = document.createElement("style");
   style.textContent = `

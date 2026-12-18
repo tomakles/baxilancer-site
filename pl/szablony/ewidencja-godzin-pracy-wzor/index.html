@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/assets/lang.js" defer></script>
+  <link rel="stylesheet" href="/assets/footer.css" />
+  <script src="/assets/footer.js?v=ga4" defer></script>
+
+  <title>Ewidencja godzin pracy – darmowy wzór Excel i PDF | BAXILANCER</title>
+  <meta name="description" content="Darmowy wzór ewidencji godzin pracy (zestawienie godzin) dla fachowców i jednoosobowych firm: Excel sam liczy godziny i kwotę, PDF do druku. Bez rejestracji." />
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
+  <link rel="canonical" href="https://www.baxilancer.ovh/pl/szablony/ewidencja-godzin-pracy-wzor/" />
+
+  <link rel="alternate" href="https://www.baxilancer.ovh/templates/timesheet-template-for-contractors/" hreflang="en" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/de/vorlagen/stundenzettel-vorlage/" hreflang="de" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/pl/szablony/ewidencja-godzin-pracy-wzor/" hreflang="pl" />
+  <link rel="alternate" href="https://www.baxilancer.ovh/templates/timesheet-template-for-contractors/" hreflang="x-default" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#3D642D" />
+
+  <meta property="og:title" content="Ewidencja godzin pracy – darmowy wzór Excel i PDF | BAXILANCER" />
+  <meta property="og:description" content="Darmowy wzór ewidencji godzin pracy (zestawienie godzin) dla fachowców i jednoosobowych firm: Excel sam liczy godziny i kwotę, PDF do druku. Bez rejestracji." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="BAXILANCER" />
+  <meta property="og:url" content="https://www.baxilancer.ovh/pl/szablony/ewidencja-godzin-pracy-wzor/" />
+  <meta property="og:image" content="https://www.baxilancer.ovh/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Ewidencja godzin pracy – darmowy wzór w Excelu i PDF",
+  "inLanguage": "pl-PL",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "author": {
+    "@type": "Organization",
+    "name": "BAXILANCER",
+    "url": "https://www.baxilancer.ovh/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "BAXILANCER",
+    "url": "https://www.baxilancer.ovh/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.baxilancer.ovh/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.baxilancer.ovh/pl/szablony/ewidencja-godzin-pracy-wzor/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Czy wzór ewidencji godzin jest darmowy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Pobierz plik Excel lub PDF, bez rejestracji i bez podawania e-maila."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy wersja Excel sama liczy godziny?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak. Wpisz godzinę rozpoczęcia, zakończenia i przerwę, a policzy godziny, kwotę według Twojej stawki i sumy tygodniowe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy działa w LibreOffice i Arkuszach Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, to zwykły plik .xlsx, który otworzysz w LibreOffice Calc i w Arkuszach Google."
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+    :root {
+      --primary-green: #3D642D;
+      --primary-green-dark: #304F23;
+      --accent-yellow: #F6B600;
+      --bg-grey: #F2F3F3;
+      --border-grey: #D7D7D7;
+      --text-main: #111827;
+      --text-muted: #4B5563;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background: var(--bg-grey);
+    }
+
+    header {
+      background: #ffffff;
+      padding: 24px 20px 48px;
+      border-bottom: 1px solid var(--border-grey);
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      position: relative;
+      text-align: center;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+.brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 24px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .logo-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 12px;
+      background: var(--bg-grey);
+      object-fit: contain;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      font-size: 36px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--primary-green);
+    }
+
+    .logo-text span {
+      color: var(--accent-yellow);
+    }
+
+    .nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav a {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-grey);
+      font-size: 12px;
+      background: #ffffff;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .nav a:hover {
+      border-color: var(--primary-green);
+      color: var(--primary-green);
+    }
+
+    .title {
+      margin-top: 16px;
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 10px 0 10px;
+      color: var(--primary-green);
+    }
+
+    .meta {
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 16px 60px;
+    }
+
+    article {
+      background: #ffffff;
+      border: 1px solid var(--border-grey);
+      border-radius: 16px;
+      padding: 22px 20px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+    }
+
+    article h2 {
+      margin: 18px 0 10px;
+      font-size: 22px;
+      color: var(--primary-green-dark);
+    }
+
+    article p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    article ul, article ol {
+      margin: 0 0 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    .callout {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-grey);
+      background: #fafafa;
+    }
+
+    .callout a {
+      color: var(--primary-green);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .callout a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 32px;
+      font-size: 14px;
+      color: #6b7280;
+      border-top: 1px solid var(--border-grey);
+      background: #ffffff;
+    }
+
+    footer a {
+      color: inherit;
+    }
+
+    footer a:hover {
+      color: var(--primary-green);
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/modern.css?v=2" />
+  <script src="/assets/modern.js?v=4" defer></script>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="top">
+      <a class="brand" href="/pl/">
+        <img src="/favicon-192x192.png" alt="BAXILANCER logo" class="logo-icon" width="72" height="72">
+        <div class="logo-text"><span>BAXI</span>LANCER</div>
+      </a>
+      <div class="nav">
+        <a href="/pl/gps-time-tracking/">GPS</a>
+        <a href="/pl/tools/">Darmowe narzędzia</a>
+        <a href="/pl/guides/">Wszystkie poradniki</a>
+      </div>
+    </div>
+    <div class="title">
+      <h1>Ewidencja godzin pracy – darmowy wzór w Excelu i PDF</h1>
+      <div class="meta">Aktualizacja: 2026-12-18 • Czas czytania: ~4 min</div>
+    </div>
+  </div>
+</header>
+<main>
+  <article>
+
+    <p>
+      Darmowy tygodniowy wzór ewidencji godzin pracy (zestawienia godzin) dla fachowców, złotych rączek, firm sprzątających, ogrodników i wszystkich, którzy rozliczają się za godzinę. Plik Excel sam liczy godziny i kwotę, a PDF możesz wydrukować i wypełniać na budowie.
+    </p>
+    <div class="callout" style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+      <a href="/templates/files/ewidencja-godzin-pracy-wzor.xlsx" download>⬇ Pobierz Excel (.xlsx)</a>
+      <a href="/templates/files/ewidencja-godzin-pracy-wzor.pdf" download>⬇ Pobierz PDF do druku</a>
+    </div>
+    <h2>Co zawiera wzór?</h2>
+    <ul>
+      <li>Datę, klienta lub zlecenie i adres każdej wizyty.</li>
+      <li>Godzinę rozpoczęcia i zakończenia, przerwę w minutach i przepracowane godziny (w Excelu liczone automatycznie).</li>
+      <li>Stawkę godzinową wpisaną raz na górze oraz kwotę za każdy wiersz i cały tydzień.</li>
+      <li>Miejsce na podpis zleceniodawcy.</li>
+    </ul>
+    <h2>Jak wypełnić zestawienie godzin</h2>
+    <ol>
+      <li>Wpisz raz imię i nazwisko, firmę i stawkę godzinową.</li>
+      <li>Po każdej wizycie zapisz datę, zlecenie i adres.</li>
+      <li>Dodaj godzinę rozpoczęcia, zakończenia i przerwę. Excel policzy godziny; na papierze zaokrąglaj do kwadransa.</li>
+      <li>Na koniec tygodnia użyj sum do faktury lub rachunku.</li>
+    </ol>
+    <h2>Umowa zlecenie i rozliczenie godzinowe</h2>
+    <p>
+      Przy umowie zlecenia strony muszą ustalić, jak potwierdzana jest liczba godzin wykonania zlecenia – ze względu na minimalną stawkę godzinową. Podpisane przez obie strony tygodniowe zestawienie godzin to prosty sposób, żeby mieć to na piśmie. Przy współpracy B2B takie zestawienie ułatwia z kolei rozliczenie faktury z klientem.
+    </p>
+    <h2>Wskazówki, żeby nie tracić godzin</h2>
+    <ul>
+      <li>Wypełniaj na miejscu, nie w piątek: krótkie wizyty zapomina się najszybciej.</li>
+      <li>Wyjazdy po materiał do hurtowni zapisuj jako osobny wiersz.</li>
+      <li>Adres w każdym wierszu pomaga, gdy klient pyta: „Ile Pan tu był?”.</li>
+      <li>Zachowuj kopię każdego tygodnia do rozliczeń.</li>
+    </ul>
+    <h2>Albo niech telefon wypełni ewidencję za Ciebie</h2>
+    <p>
+      Jeśli papierowa lub excelowa ewidencja to dla Ciebie kolejna robota, Baxilancer to aplikacja, która robi to sama. Zapisujesz adres zlecenia raz, a czas na miejscu zapisuje się, gdy przyjeżdżasz i gdy wyjeżdżasz.
+    </p>
+    <ol>
+      <li><strong>Zapisz każdy adres raz.</strong></li>
+      <li><strong>Rano dotknij „Rozpocznij pracę”.</strong></li>
+      <li><strong>Pracuj.</strong> Czas rusza, gdy przyjedziesz, i zatrzymuje się, gdy odjedziesz. Przerwa jednym dotknięciem.</li>
+      <li><strong>Wieczorem sprawdź kalendarz</strong> i w razie potrzeby popraw wpis ręcznie.</li>
+    </ol>
+    <p>
+      Lokalizacja służy tylko do startu i zatrzymania czasu w zapisanych miejscach. Dojazdy między zleceniami nie są liczone, a dane nigdy nie są sprzedawane. Aplikacja działa bez zasięgu i synchronizuje się później.
+    </p>
+    <ul>
+      <li>Zrób zdjęcie paragonu: <a href="/pl/receipt-scanner/">skaner paragonów</a> odczyta pozycje z pomocą AI i przypisze materiał do zlecenia.</li>
+      <li>Faktury PDF z zapisanych godzin i materiałów – albo online w darmowym <a href="/pl/tools/invoice-generator/">generatorze faktur</a>.</li>
+      <li>Zestawienia godzin i <a href="/pl/reports/">raporty</a> w PDF, CSV lub Excelu.</li>
+    </ul>
+    <h2>Najczęstsze pytania</h2>
+    <h3>Czy wzór ewidencji godzin jest darmowy?</h3>
+    <p>Tak. Pobierz plik Excel lub PDF, bez rejestracji i bez podawania e-maila.</p>
+    <h3>Czy wersja Excel sama liczy godziny?</h3>
+    <p>Tak. Wpisz godzinę rozpoczęcia, zakończenia i przerwę, a policzy godziny, kwotę według Twojej stawki i sumy tygodniowe. Zmiany przez północ też liczą się poprawnie.</p>
+    <h3>Czy działa w LibreOffice i Arkuszach Google?</h3>
+    <p>Tak, to zwykły plik .xlsx, który otworzysz w LibreOffice Calc i w Arkuszach Google.</p>
+    <h3>Czy mogę policzyć godziny online?</h3>
+    <p>Tak, w darmowym <a href="/pl/tools/time-card-calculator/">kalkulatorze godzin pracy</a> – z przerwami, nocnymi zmianami i PDF.</p>
+    <p>
+      Więcej darmowych narzędzi: <a href="/pl/tools/invoice-generator/">generator faktur</a> • <a href="/pl/tools/estimate-generator/">generator wycen</a> • <a href="/pl/tools/time-card-calculator/">kalkulator godzin pracy</a>
+    </p>
+
+    <div class="callout" style="display: flex; flex-direction: column; align-items: center; gap: 16px;">
+      <p style="margin: 0; font-weight: bold;">Zacznij z BAXILANCER już dziś</p>
+      <div style="display: flex; gap: 16px; justify-content: center; align-items: center; flex-wrap: wrap;">
+        <a href="https://apps.apple.com/pl/app/baxilancer/id6757809629" target="_blank" rel="noopener noreferrer">
+          <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/pl-pl?size=250x83&amp;releaseDate=1711929600" alt="App Store" style="height: 44px; border-radius: 6px; transform: translateY(2px);">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.tomakles.baxilancer&hl=pl" target="_blank" style="display: flex; align-items: center;" title="Google Play">
+          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/pl_badge_web_generic.png" alt="Google Play" style="height: 64px;">
+        </a>
+      </div>
+    </div>
+  </article>
+</main>
+<footer>
+  © 2026 BAXILANCER • <a href="/pl/">Start</a> • <a href="/pl/guides/">Poradniki</a> • <a href="/pl/privacy/">Prywatność</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>
+</footer>
+</body>
+</html>
