@@ -45,7 +45,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 3629
+/Length 3624
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -173,7 +173,7 @@ BT /F1 10 Tf 12 TL ET
 BT 1 0 0 1 48 132 Tm (Thank you for your business!) Tj T* ET
 BT /F3 8 Tf 9.6 TL ET
 .419608 .447059 .501961 rg
-BT 1 0 0 1 36 24 Tm (Free template from Go Charlie \(gocharlieapp.com\). The free Go Charlie app fills in hours and invoices for you.) Tj T* ET
+BT 1 0 0 1 36 24 Tm (Free template from Go Charlie \(gocharlieapp.com\). The Go Charlie app fills in hours and invoices for you.) Tj T* ET
  
 
 endstream
@@ -233,11 +233,11 @@ xref
 0000000142 00000 n 
 0000000349 00000 n 
 0000000632 00000 n 
-0000004313 00000 n 
-0000004364 00000 n 
-0000004471 00000 n 
-0000004583 00000 n 
-0000004698 00000 n 
+0000004308 00000 n 
+0000004359 00000 n 
+0000004466 00000 n 
+0000004578 00000 n 
+0000004693 00000 n 
 trailer
 <<
 /Size 11
@@ -246,5 +246,5 @@ trailer
 /ID [ <b6b36101a55a23a939a20f158c6e5782> <b6b36101a55a23a939a20f158c6e5782> ]
 >>
 startxref
-5005
+5000
 %%EOF
