@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Connect Go Charlie | Go Charlie</title>
   <meta name="robots" content="noindex,nofollow" />
-  <meta name="referrer" content="no-referrer" />
+  <meta name="referrer" content="strict-origin" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <meta name="theme-color" content="#11244b" />
   <style>
@@ -36,6 +36,14 @@
     .small a { color: var(--green); }
     .who { font-size: 14px; background: #eef3fa; border-radius: 16px; padding: 10px 14px; margin-bottom: 16px; }
     .hidden { display: none; }
+    .social { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+    .social button { flex: none; display: flex; align-items: center; justify-content: center; gap: 10px; }
+    .social svg { width: 18px; height: 18px; }
+    .apple { background: #000; color: #fff; }
+    .google { background: #fff; color: #1f1f1f; border: 1px solid #747775; }
+    .or { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 13px; margin-top: 16px; }
+    .or::before, .or::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    .note { font-size: 14px; background: #fff4e5; border-radius: 16px; padding: 10px 14px; margin-bottom: 16px; color: var(--ink); }
     #captcha { margin-top: 14px; min-height: 78px; }
   </style>
 </head>
@@ -48,6 +56,17 @@
     <section id="signin" class="hidden">
       <h1>Sign in to connect</h1>
       <p><b id="signin-client">An AI assistant</b> wants to read your Go Charlie data. Sign in with your Go Charlie account first.</p>
+      <div class="social">
+        <button type="button" class="apple" id="apple-btn" disabled>
+          <svg viewBox="0 0 384 512" aria-hidden="true" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.500-2.8-74.3 20.7-88.500 20.700-15 0-49.400-19.700-76.400-19.700C63.300 141.200 4 184.800 4 273.500q0 39.300 14.400 81.200c12.800 36.7 59 126.7 107.200 125.2 25.200-.6 43-17.900 75.800-17.900 31.800 0 48.300 17.900 76.400 17.900 48.6-.7 90.4-82.500 102.6-119.300-65.200-30.700-61.700-90-61.700-91.9zm-56.600-164.2c27.300-32.400 24.800-61.900 24-72.500-24.100 1.400-52 16.400-67.900 34.9-17.500 19.800-27.8 44.300-25.600 71.9 26.100 2 49.900-11.400 69.5-34.3z"/></svg>
+          Continue with Apple
+        </button>
+        <button type="button" class="google" id="google-btn">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+          Continue with Google
+        </button>
+      </div>
+      <div class="or">or with e-mail</div>
       <form id="signin-form" autocomplete="on">
         <label for="email">E-mail</label>
         <input id="email" type="email" autocomplete="username" required />
@@ -63,6 +82,7 @@
     <section id="consent" class="hidden">
       <h1><span id="client-name">An AI assistant</span> wants to read your Go Charlie data</h1>
       <div class="who">Signed in as <b id="user-email"></b> · <a href="#" id="switch">not you?</a></div>
+      <div class="note hidden" id="new-account">This is a new account with no data yet. If you use the app with a different sign-in, tap “not you?” and choose that one.</div>
       <p>If you allow it, it can read:</p>
       <ul>
         <li>your jobs, their prices, labor fees and materials</li>
@@ -91,15 +111,19 @@
     const SUPABASE_URL = 'https://yvtupqfrmhtrfjuuevjf.supabase.co';
     const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl2dHVwcWZybWh0cmZqdXVldmpmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTY4NTYzMDYsImV4cCI6MjA3MjQzMjMwNn0.8kdsZjuUN3IG1W0PvbdBhHpwHXw77TpPm4GKcfZ_ry4';
     const HCAPTCHA_SITE_KEY = 'ab7c7e62-17fe-438e-bbe8-323e5d665144';
+    // Sign in with Apple for the web: a Services ID, registered for this domain and listed in Supabase's Apple Client IDs
+    const APPLE_SERVICES_ID = 'com.gocharlieapp.web';
+    const APPLE_RETURN_URL = 'https://www.gocharlieapp.com/connect/';
 
     const $ = (id) => document.getElementById(id);
     const show = (id) => ['loading', 'signin', 'consent', 'problem'].forEach((s) => $(s).classList.toggle('hidden', s !== id));
     const problem = (text) => { $('problem-text').textContent = text; show('problem'); };
 
-    const authorizationId = new URLSearchParams(location.search).get('authorization_id');
+    const params = new URLSearchParams(location.search);
+    const authorizationId = params.get('authorization_id');
     // this page keeps its own session, separate from the app; it never signs the user out anywhere else
     const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
-      auth: { persistSession: true, storageKey: 'baxilancer-connect', detectSessionInUrl: false, autoRefreshToken: true },
+      auth: { persistSession: true, storageKey: 'baxilancer-connect', detectSessionInUrl: false, autoRefreshToken: true, flowType: 'pkce' },
     });
 
     function safeRedirect(url) {
@@ -143,8 +167,68 @@
       try {
         $('redirect-host').textContent = data?.redirect_uri ? `After you choose, you go back to ${new URL(data.redirect_uri).host}.` : '';
       } catch { /* unusual redirect address: no hint */ }
+      const { data: { user } } = await supabase.auth.getUser();
+      $('new-account').classList.toggle('hidden', !(user && Date.now() - Date.parse(user.created_at) < 120000));
       show('consent');
     }
+
+    // Apple's window has to open straight from the click, so the script and the nonce are ready beforehand
+    let appleNonce = null;
+    async function prepareApple() {
+      if (!window.AppleID) return;
+      const raw = [...crypto.getRandomValues(new Uint8Array(32))].map((b) => b.toString(16).padStart(2, '0')).join('');
+      const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw)))]
+        .map((b) => b.toString(16).padStart(2, '0')).join('');
+      window.AppleID.auth.init({ clientId: APPLE_SERVICES_ID, scope: 'name email', redirectURI: APPLE_RETURN_URL, usePopup: true, nonce: hash });
+      appleNonce = raw;
+      $('apple-btn').disabled = false;
+    }
+    let appleRequested = false;
+    function loadApple() {
+      if (appleRequested) return;
+      appleRequested = true;
+      const s = document.createElement('script');
+      s.src = 'https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js';
+      s.async = true;
+      s.onload = () => prepareApple().catch(() => {});
+      document.head.appendChild(s);
+    }
+    function showSignIn() {
+      show('signin');
+      loadCaptcha();
+      loadApple();
+    }
+
+    $('apple-btn').addEventListener('click', async () => {
+      $('signin-err').textContent = '';
+      $('apple-btn').disabled = true;
+      const nonce = appleNonce;
+      try {
+        const res = await window.AppleID.auth.signIn();
+        const { error } = await supabase.auth.signInWithIdToken({ provider: 'apple', token: res.authorization.id_token, nonce });
+        if (error) throw error;
+        await showConsent();
+      } catch (e) {
+        if (e?.error !== 'popup_closed_by_user' && e?.error !== 'user_cancelled_authorize') {
+          $('signin-err').textContent = 'Apple sign-in did not work. Please try again.';
+        }
+      }
+      prepareApple().catch(() => {});
+    });
+
+    $('google-btn').addEventListener('click', async () => {
+      $('signin-err').textContent = '';
+      $('google-btn').disabled = true;
+      const back = `${location.origin}${location.pathname}?authorization_id=${encodeURIComponent(authorizationId)}`;
+      const { error } = await supabase.auth.signInWithOAuth({
+        provider: 'google',
+        options: { redirectTo: back, queryParams: { prompt: 'select_account' } },
+      });
+      if (error) {
+        $('google-btn').disabled = false;
+        $('signin-err').textContent = 'Google sign-in did not work. Please try again.';
+      }
+    });
 
     async function decide(approve) {
       $('allow').disabled = $('deny').disabled = true;
@@ -164,8 +248,7 @@
     $('switch').addEventListener('click', async (e) => {
       e.preventDefault();
       await supabase.auth.signOut({ scope: 'local' });
-      show('signin');
-      loadCaptcha();
+      showSignIn();
     });
 
     $('signin-form').addEventListener('submit', async (e) => {
@@ -185,12 +268,23 @@
       showConsent();
     });
 
+    window.addEventListener('pageshow', () => { $('google-btn').disabled = false; });
+
     (async () => {
       if (!authorizationId) { problem('Open this page from your AI assistant (for example Claude: Settings → Connectors → Go Charlie → Connect).'); return; }
+      // back from Google: trade the one-time code for a session and drop it from the address bar
+      const code = params.get('code');
+      const failed = params.get('error') || new URLSearchParams(location.hash.slice(1)).get('error');
+      let signInFailed = !!failed;
+      if (code) {
+        const { error } = await supabase.auth.exchangeCodeForSession(code);
+        signInFailed = !!error;
+      }
+      if (code || failed) history.replaceState(null, '', `${location.pathname}?authorization_id=${encodeURIComponent(authorizationId)}`);
       const { data } = await supabase.auth.getSession();
       if (data?.session) { showConsent(); return; }
-      show('signin');
-      loadCaptcha();
+      showSignIn();
+      if (signInFailed) $('signin-err').textContent = 'Google sign-in did not work. Please try again.';
     })();
   </script>
 </body>
