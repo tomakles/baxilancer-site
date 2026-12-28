@@ -18,7 +18,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
 SITE = "https://www.baxilancer.ovh"
-GREEN = "3D642D"
+GREEN = "11244B"
 FONT_DIR = "/System/Library/Fonts/Supplemental"
 pdfmetrics.registerFont(TTFont("Arial", os.path.join(FONT_DIR, "Arial.ttf")))
 pdfmetrics.registerFont(TTFont("Arial-Bold", os.path.join(FONT_DIR, "Arial Bold.ttf")))
@@ -36,23 +36,23 @@ LANGS = {
         "sign": "Unterschrift Auftraggeber: ____________________",
         "date": "Datum: ____________",
         "money_fmt": '#,##0.00 "€"',
-        "footer": "Kostenlose Vorlage von Baxilancer (baxilancer.ovh). Die kostenlose App Baxilancer füllt Stunden und Rechnungen für dich aus.",
+        "footer": "Kostenlose Vorlage von Go Charlie (baxilancer.ovh). Die kostenlose App Go Charlie füllt Stunden und Rechnungen für dich aus.",
         "store_cc": "de",
         "play_hl": "de",
         "apple_badge": "de-de",
         "play_badge": "de",
-        "meta_title": "Stundenzettel Vorlage kostenlos (Excel & PDF) für Handwerker | BAXILANCER",
-        "meta_desc": "Kostenlose Stundenzettel-Vorlage für Handwerker und Selbstständige: Excel rechnet Stunden und Betrag aus, PDF zum Ausdrucken. Ohne Anmeldung.",
+        "meta_title": "Stundenzettel Vorlage kostenlos (Excel & PDF) für Dienstleister | Go Charlie",
+        "meta_desc": "Kostenlose Stundenzettel-Vorlage für Selbstständige und Dienstleister: Excel rechnet Stunden und Betrag aus, PDF zum Ausdrucken. Ohne Anmeldung.",
         "h1": "Stundenzettel Vorlage kostenlos – Excel & PDF",
         "updated": "Aktualisiert: 2026-12-18 • Lesezeit: ~4 Min.",
         "nav": [("/de/gps-time-tracking/", "GPS‑Zeiterfassung"), ("/de/tools/", "Kostenlose Tools"), ("/de/guides/", "Alle Leitfäden")],
-        "footer_html": '© 2026 BAXILANCER • <a href="/de/">Start</a> • <a href="/de/guides/">Leitfäden</a> • <a href="/de/privacy/">Datenschutz</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        "footer_html": '© 2026 Go Charlie • <a href="/de/">Start</a> • <a href="/de/guides/">Leitfäden</a> • <a href="/de/privacy/">Datenschutz</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
         "dl_xlsx": "⬇ Excel herunterladen (.xlsx)",
         "dl_pdf": "⬇ PDF zum Ausdrucken",
-        "cta": "Jetzt mit BAXILANCER starten",
+        "cta": "Jetzt mit Go Charlie starten",
         "body": """
     <p>
-      Ein kostenloser Stundenzettel für eine Woche – für Handwerker, Hausmeisterservice, Reinigung, Garten- und Landschaftsbau und alle Selbstständigen, die nach Stunden abrechnen. Die Excel-Datei rechnet Stunden und Betrag selbst aus, das PDF kannst du ausdrucken und auf der Baustelle ausfüllen.
+      Ein kostenloser Stundenzettel für eine Woche – für Dienstleister, Hausmeisterservice, Reinigung, Garten- und Landschaftsbau und alle Selbstständigen, die nach Stunden abrechnen. Die Excel-Datei rechnet Stunden und Betrag selbst aus, das PDF kannst du ausdrucken und auf der Baustelle ausfüllen.
     </p>
     {downloads}
     <h2>Was steht im Stundenzettel?</h2>
@@ -82,7 +82,7 @@ LANGS = {
     </ul>
     <h2>Oder lass das Handy den Stundenzettel ausfüllen</h2>
     <p>
-      Wenn dir ein Stundenzettel auf Papier oder in Excel zu viel Arbeit ist: Baxilancer ist eine App, die ihn für dich ausfüllt. Du speicherst die Adresse eines Auftrags einmal, und die Zeit vor Ort wird erfasst, wenn du ankommst und wieder gehst.
+      Wenn dir ein Stundenzettel auf Papier oder in Excel zu viel Arbeit ist: Go Charlie ist eine App, die ihn für dich ausfüllt. Du speicherst die Adresse eines Auftrags einmal, und die Zeit vor Ort wird erfasst, wenn du ankommst und wieder gehst.
     </p>
     <ol>
       <li><strong>Jede Adresse einmal speichern.</strong></li>
@@ -129,23 +129,23 @@ LANGS = {
         "sign": "Podpis zleceniodawcy: ____________________",
         "date": "Data: ____________",
         "money_fmt": '#,##0.00 "zł"',
-        "footer": "Darmowy szablon od Baxilancer (baxilancer.ovh). Darmowa aplikacja Baxilancer sama uzupełnia godziny i faktury.",
+        "footer": "Darmowy szablon od Go Charlie (baxilancer.ovh). Darmowa aplikacja Go Charlie sama uzupełnia godziny i faktury.",
         "store_cc": "pl",
         "play_hl": "pl",
         "apple_badge": "pl-pl",
         "play_badge": "pl",
-        "meta_title": "Ewidencja godzin pracy – darmowy wzór Excel i PDF | BAXILANCER",
-        "meta_desc": "Darmowy wzór ewidencji godzin pracy (zestawienie godzin) dla fachowców i jednoosobowych firm: Excel sam liczy godziny i kwotę, PDF do druku. Bez rejestracji.",
+        "meta_title": "Ewidencja godzin pracy – darmowy wzór Excel i PDF | Go Charlie",
+        "meta_desc": "Darmowy wzór ewidencji godzin pracy (zestawienie godzin) dla jednoosobowych firm i freelancerów: Excel sam liczy godziny i kwotę, PDF do druku. Bez rejestracji.",
         "h1": "Ewidencja godzin pracy – darmowy wzór w Excelu i PDF",
         "updated": "Aktualizacja: 2026-12-18 • Czas czytania: ~4 min",
         "nav": [("/pl/gps-time-tracking/", "GPS"), ("/pl/tools/", "Darmowe narzędzia"), ("/pl/guides/", "Wszystkie poradniki")],
-        "footer_html": '© 2026 BAXILANCER • <a href="/pl/">Start</a> • <a href="/pl/guides/">Poradniki</a> • <a href="/pl/privacy/">Prywatność</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        "footer_html": '© 2026 Go Charlie • <a href="/pl/">Start</a> • <a href="/pl/guides/">Poradniki</a> • <a href="/pl/privacy/">Prywatność</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
         "dl_xlsx": "⬇ Pobierz Excel (.xlsx)",
         "dl_pdf": "⬇ Pobierz PDF do druku",
-        "cta": "Zacznij z BAXILANCER już dziś",
+        "cta": "Zacznij z Go Charlie już dziś",
         "body": """
     <p>
-      Darmowy tygodniowy wzór ewidencji godzin pracy (zestawienia godzin) dla fachowców, złotych rączek, firm sprzątających, ogrodników i wszystkich, którzy rozliczają się za godzinę. Plik Excel sam liczy godziny i kwotę, a PDF możesz wydrukować i wypełniać na budowie.
+      Darmowy tygodniowy wzór ewidencji godzin pracy (zestawienia godzin) dla złotych rączek, firm sprzątających, ogrodników i wszystkich, którzy rozliczają się za godzinę. Plik Excel sam liczy godziny i kwotę, a PDF możesz wydrukować i wypełniać na budowie.
     </p>
     {downloads}
     <h2>Co zawiera wzór?</h2>
@@ -175,7 +175,7 @@ LANGS = {
     </ul>
     <h2>Albo niech telefon wypełni ewidencję za Ciebie</h2>
     <p>
-      Jeśli papierowa lub excelowa ewidencja to dla Ciebie kolejna robota, Baxilancer to aplikacja, która robi to sama. Zapisujesz adres zlecenia raz, a czas na miejscu zapisuje się, gdy przyjeżdżasz i gdy wyjeżdżasz.
+      Jeśli papierowa lub excelowa ewidencja to dla Ciebie kolejna robota, Go Charlie to aplikacja, która robi to sama. Zapisujesz adres zlecenia raz, a czas na miejscu zapisuje się, gdy przyjeżdżasz i gdy wyjeżdżasz.
     </p>
     <ol>
       <li><strong>Zapisz każdy adres raz.</strong></li>
@@ -274,7 +274,7 @@ def build_pdf(t, lang, path):
     W, H = landscape(A4)
     c = canvas.Canvas(path, pagesize=(W, H))
     c.setTitle(t["title_doc"])
-    c.setAuthor("Baxilancer")
+    c.setAuthor("Go Charlie")
     m = 36
     y = H - m - 6
     c.setFillColor(colors.HexColor("#" + GREEN))
@@ -355,8 +355,8 @@ def build_page(t, lang):
         "inLanguage": t["html_lang"],
         "datePublished": "2026-12-18",
         "dateModified": "2026-12-18",
-        "author": {"@type": "Organization", "name": "BAXILANCER", "url": SITE + "/"},
-        "publisher": {"@type": "Organization", "name": "BAXILANCER", "url": SITE + "/",
+        "author": {"@type": "Organization", "name": "Go Charlie", "url": SITE + "/"},
+        "publisher": {"@type": "Organization", "name": "Go Charlie", "url": SITE + "/",
                       "logo": {"@type": "ImageObject", "url": SITE + "/logo.png"}},
         "mainEntityOfPage": {"@type": "WebPage", "@id": page_url},
     }
@@ -389,12 +389,12 @@ def build_page(t, lang):
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <meta name="theme-color" content="#3D642D" />
+  <meta name="theme-color" content="#11244b" />
 
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
   <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="BAXILANCER" />
+  <meta property="og:site_name" content="Go Charlie" />
   <meta property="og:url" content="{page_url}" />
   <meta property="og:image" content="{SITE}/logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -411,8 +411,8 @@ def build_page(t, lang):
   <div class="header-inner">
     <div class="top">
       <a class="brand" href="/{lang}/">
-        <img src="/favicon-192x192.png" alt="BAXILANCER logo" class="logo-icon" width="72" height="72">
-        <div class="logo-text"><span>BAXI</span>LANCER</div>
+        <img src="/favicon-192x192.png" alt="Go Charlie logo" class="logo-icon" width="72" height="72">
+        <div class="logo-text"><span>GO</span> CHARLIE</div>
       </a>
       <div class="nav">
 {nav}

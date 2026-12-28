@@ -533,7 +533,7 @@
         ${navLinks}
       </nav>
       <div class="footer-meta">
-        <span>© ${year} BAXILANCER</span>
+        <span>© ${year} Go Charlie</span>
       </div>
       <div class="footer-contact">
         <span>${t.contact}:</span>

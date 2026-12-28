@@ -269,17 +269,17 @@
   cursor:pointer;
 }
 #lang-notice .btn.primary{
-  background:var(--primary-green, #3D642D);
-  border-color:var(--primary-green, #3D642D);
+  background:var(--primary-green, #11244b);
+  border-color:var(--primary-green, #11244b);
   color:#ffffff;
 }
 #lang-notice .btn.primary:hover{
-  background:var(--primary-green-dark, #304F23);
-  border-color:var(--primary-green-dark, #304F23);
+  background:var(--primary-green-dark, #0a1733);
+  border-color:var(--primary-green-dark, #0a1733);
 }
 #lang-notice .btn:hover{
-  border-color:var(--primary-green, #3D642D);
-  color:var(--primary-green, #3D642D);
+  border-color:var(--primary-green, #11244b);
+  color:var(--primary-green, #11244b);
 }
 @media (max-width: 520px){
   #lang-notice{

@@ -1,4 +1,4 @@
-// BAXILANCER – small interaction layer (scroll reveal, pointer spotlight, FAQ accordion).
+// Go Charlie – small interaction layer (scroll reveal, pointer spotlight, FAQ accordion).
 // Everything here is progressive enhancement: without it the pages render as plain static HTML.
 (function () {
   "use strict";

@@ -1,4 +1,4 @@
-# Firebase Setup Guide for BAXILANCER Watchlist
+# Firebase Setup Guide for Go Charlie Watchlist
 
 This guide explains how to set up Firebase Firestore to store email watchlist submissions.
 

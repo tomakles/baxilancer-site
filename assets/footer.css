@@ -48,14 +48,14 @@
 }
 
 .site-lang-switcher .lang-link:hover {
-  border-color: var(--primary-green, #3d642d);
-  color: var(--primary-green, #3d642d);
+  border-color: var(--primary-green, #11244b);
+  color: var(--primary-green, #11244b);
 }
 
 .site-lang-switcher .lang-link.active {
-  background: var(--primary-green, #3d642d);
+  background: var(--primary-green, #11244b);
   color: #ffffff;
-  border-color: var(--primary-green, #3d642d);
+  border-color: var(--primary-green, #11244b);
 }
 
 header .top .nav {
@@ -148,8 +148,8 @@ header .top .nav {
 }
 
 .site-topnav .topnav-pill a:hover {
-  background: rgba(61, 100, 45, 0.09);
-  color: var(--primary-green, #3d642d);
+  background: rgba(17, 36, 75, 0.09);
+  color: var(--primary-green, #11244b);
 }
 
 .site-topnav .topnav-pill a:active {
@@ -157,17 +157,17 @@ header .top .nav {
 }
 
 .site-topnav .topnav-pill a.active {
-  background: var(--primary-green, #3d642d);
+  background: var(--primary-green, #11244b);
   color: #ffffff;
 }
 
 .site-topnav .topnav-pill a.active:hover {
-  background: var(--primary-green-dark, #304f23);
+  background: var(--primary-green-dark, #0a1733);
   color: #ffffff;
 }
 
 .site-topnav .topnav-pill a:focus-visible {
-  outline: 3px solid rgba(246, 182, 0, 0.55);
+  outline: 3px solid rgba(108, 198, 250, 0.55);
   outline-offset: 2px;
 }
 
@@ -194,7 +194,7 @@ header .top .nav {
 }
 
 .site-footer a:hover {
-  color: var(--primary-green, #3d642d);
+  color: var(--primary-green, #11244b);
 }
 
 .site-footer .footer-inner {
@@ -229,7 +229,7 @@ header .top .nav {
 }
 
 .site-footer .footer-nav a.active {
-  color: var(--primary-green, #3d642d);
+  color: var(--primary-green, #11244b);
   font-weight: 800;
 }
 
@@ -268,7 +268,7 @@ header .top .nav {
 }
 
 .cookie-banner .cookie-text a {
-  color: var(--primary-green, #3d642d);
+  color: var(--primary-green, #11244b);
 }
 
 .cookie-banner .cookie-actions {
@@ -290,18 +290,18 @@ header .top .nav {
 }
 
 .cookie-banner .cookie-btn:hover {
-  border-color: var(--primary-green, #3d642d);
+  border-color: var(--primary-green, #11244b);
 }
 
 .cookie-banner .cookie-btn.primary {
-  background: var(--primary-green, #3d642d);
-  border-color: var(--primary-green, #3d642d);
+  background: var(--primary-green, #11244b);
+  border-color: var(--primary-green, #11244b);
   color: #ffffff;
 }
 
 .cookie-banner .cookie-btn.primary:hover {
-  background: var(--primary-green-dark, #304f23);
-  border-color: var(--primary-green-dark, #304f23);
+  background: var(--primary-green-dark, #0a1733);
+  border-color: var(--primary-green-dark, #0a1733);
 }
 
 @media (max-width: 540px) {
