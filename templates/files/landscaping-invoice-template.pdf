@@ -1,88 +1,250 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R ]
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056gocharlieapp\056com\057\077utm\137source\075template\046utm\137medium\075pdf\046utm\137campaign\075landscaping\055invoice\055template)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 36 20 576 34 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.baxilancer.ovh/?utm_source=template&utm_medium=pdf&utm_campaign=landscaping-invoice-template)
->> /Border [ 0 0 0 ] /Rect [ 36 20 576 34 ] /Subtype /Link /Type /Annot
+/Length 3623
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 48 732 Tm (Your Business Name) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 48 718 Tm (Street, City, State ZIP) Tj T* ET
+BT 1 0 0 1 48 706 Tm (Phone \267 e-mail \267 License #) Tj T* ET
+.066667 .141176 .294118 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 457.088 728 Tm (INVOICE) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 449.988 716 Tm (LANDSCAPING SERVICES) Tj T* ET
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 696 Tm (Invoice #) Tj T* ET
+n 452 694 m 564 694 l S
+BT 1 0 0 1 382 680 Tm (Date) Tj T* ET
+n 452 678 m 564 678 l S
+BT 1 0 0 1 382 664 Tm (Due date) Tj T* ET
+n 452 662 m 564 662 l S
+.419608 .447059 .501961 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 642 Tm (BILL TO) Tj T* ET
+BT 1 0 0 1 306 642 Tm (JOB / SITE \267 DATES) Tj T* ET
+.843137 .843137 .843137 RG
+n 48 622 m 286 622 l S
+n 306 622 m 564 622 l S
+n 48 606 m 286 606 l S
+n 306 606 m 564 606 l S
+n 48 590 m 286 590 l S
+n 306 590 m 564 590 l S
+.066667 .141176 .294118 rg
+n 48 546 516 18 re f*
+1 1 1 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 552 Tm (Description) Tj T* ET
+BT 1 0 0 1 312 552 Tm (Qty / hours) Tj T* ET
+BT 1 0 0 1 392 552 Tm (Rate) Tj T* ET
+BT 1 0 0 1 477 552 Tm (Amount) Tj T* ET
+n 48 524 260 22 re S
+n 308 524 80 22 re S
+n 388 524 85 22 re S
+n 473 524 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 531 Tm (Lawn mowing \(visit\)) Tj T* ET
+n 48 502 260 22 re S
+n 308 502 80 22 re S
+n 388 502 85 22 re S
+n 473 502 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 509 Tm (Labor \(hours\)) Tj T* ET
+n 48 480 260 22 re S
+n 308 480 80 22 re S
+n 388 480 85 22 re S
+n 473 480 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 487 Tm (Mulch / soil \(yards\)) Tj T* ET
+n 48 458 260 22 re S
+n 308 458 80 22 re S
+n 388 458 85 22 re S
+n 473 458 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 465 Tm (Plants and materials) Tj T* ET
+n 48 436 260 22 re S
+n 308 436 80 22 re S
+n 388 436 85 22 re S
+n 473 436 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 443 Tm (Leaf cleanup) Tj T* ET
+n 48 414 260 22 re S
+n 308 414 80 22 re S
+n 388 414 85 22 re S
+n 473 414 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 421 Tm (Debris haul-away) Tj T* ET
+n 48 392 260 22 re S
+n 308 392 80 22 re S
+n 388 392 85 22 re S
+n 473 392 91 22 re S
+n 48 370 260 22 re S
+n 308 370 80 22 re S
+n 388 370 85 22 re S
+n 473 370 91 22 re S
+n 48 348 260 22 re S
+n 308 348 80 22 re S
+n 388 348 85 22 re S
+n 473 348 91 22 re S
+n 48 326 260 22 re S
+n 308 326 80 22 re S
+n 388 326 85 22 re S
+n 473 326 91 22 re S
+n 48 304 260 22 re S
+n 308 304 80 22 re S
+n 388 304 85 22 re S
+n 473 304 91 22 re S
+n 48 282 260 22 re S
+n 308 282 80 22 re S
+n 388 282 85 22 re S
+n 473 282 91 22 re S
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 258 Tm (Subtotal) Tj T* ET
+n 472 256 m 564 256 l S
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 240 Tm (Sales tax) Tj T* ET
+n 472 238 m 564 238 l S
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 382 222 Tm (Total due) Tj T* ET
+n 472 220 m 564 220 l S
+BT /F2 9 Tf 10.8 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 48 192 Tm (PAYMENT DETAILS) Tj T* ET
+n 48 174 m 306 174 l S
+n 48 158 m 306 158 l S
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 132 Tm (Thank you for your business!) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 36 24 Tm (Free template from Go Charlie \(gocharlieapp.com\). The free Go Charlie app fills in hours and invoices for you.) Tj T* ET
+ 
+
+endstream
 endobj
 6 0 obj
 <<
-/Annots [ 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261209141859+01'00') /Creator (anonymous) /Keywords () /ModDate (D:20261209141859+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Landscaping Invoice Template) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1305
+/Author (anonymous)
+/CreationDate (D\07220261209141859\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261209141859\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Landscaping Invoice Template)
+/Trapped /False
 >>
-stream
-Gatm;gMYb*&:Ml+b[OqBU/aX>\ii*Z)gL=&fiTZL7:'LpY-k<gThA;`rQ^M1,)^9Gkh6'-_=@$aE-Ndk(teW(jS'u+\;oM--O,MsZiqd-!RUs\d=oM!+qjXOi"]lFKa>J<E*Nm>?d#m0laBQHUon,DkK+H,Im`k2Vd^30-G*or":I@S!)!UTG!iK=)Z^/n\+(^pOHZc7.S6*'E0E28pTSDl-@rqopSTeVa4[%(GJ>Yd"<P,:6h2C]dnI`=FH[D]!l#6O/DJ('%i,h;q&WX#`$"8#;*h]^bA`if%0^a"b78K#Xp!(;?gd&8ZZ.G(<f/&U#d'1JQkI0$/>oP<ao-U4$`hsu(Z\eg"PZPI`E\S]$c\aFj^\S+:;F[ReMQmW\\rfa'ViGI;20T@>YiEhK9\n<fTK^$qk9)EKB$X(9V_,*3P%rCaiNE1,6LERn@!>8^&]fGZok*r4eXub4^T`_\hi*]615d,s1#[qO0G'C1M**@,Wab65WI!(4W+-I\>:M0KUc)Y"&DCnJjT#!IUtZ;l1e2DNmStTi\J3f1#3<+/tJ`gFG3Zi&V%^RMFl_SZlMF=Cu8NkH!jb*2f+BkjgqHse"ki"l+Ta4iWll&YK;8P#H[;&+!:.dP/Go4LJr[2\(16MX@Za,7<@`=>T=Q)G&>#ej5O%#'H3Kl5mOt';#$%R6e6mU7jW8nnk^I[bjkgrqsNCtrC=+4VN,lu;F"R&Ur>9;]R3K?[!B=4[+jB3*Dp*(JXU`bc`,_1472@>6Ig,NFObu]BrVKi<(h23R_U_Z(4e,=Ir;U;%R!m[F:hb!ip+W2h@30<&_4i6W/4%6SDnOi]ZROiBPN?]-ckg3<,%lQRWQS+8OlaH:7rpS_/i3bNcIc*DdehUERF23ainid$.U=X_r2m1S<>nuSn..:X^N$Tfn]>K5)a(%ZUpKXW$Y`#A(^tpA1LF4FD;*33ISfE+].25-8Q=8EsdPf$.LrFa^p.jSD<$X!]<a-A-5/@:>9.Y!lpfn0^TIG)Q*_YS-0>(ofr=*mWQ9[]5Gb<c;#tQ;o8'jVl4BuIY(Y"->XE08I\Dl>pjfUSJXdY0t-jN&j)tN<`4!]Y=><(T%ZT1k/UMTU&jp?\,7dVF5B^,I\&,9R*MGJI'FS35iu!`9&0tGI7qN6i!?s2C$Y?ugI?kPCJM6pMgsY][]m`?mm&NhlgCV4[rIc'N4[H/><G']<CcrnhfbYanpNt\3np[YiO4E/?!Lqi^<Tudj6nF'#FhNpb3.U@Pm,Qqno3)$0Ac/+Rq>e4BqbASH$c?ehli(KYm0dXia3HF0.d~>endstream
 endobj
 xref
 0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000679 00000 n 
-0000000891 00000 n 
-0000000959 00000 n 
-0000001240 00000 n 
-0000001299 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000349 00000 n 
+0000000635 00000 n 
+0000004310 00000 n 
+0000004361 00000 n 
+0000004468 00000 n 
+0000004580 00000 n 
+0000004695 00000 n 
 trailer
 <<
-/ID 
-[<83193e89d1fa29df3ab705e2dc797bc3><83193e89d1fa29df3ab705e2dc797bc3>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
 /Size 11
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <83193e89d1fa29df3ab705e2dc797bc3> <83193e89d1fa29df3ab705e2dc797bc3> ]
 >>
 startxref
-2696
+5005
 %%EOF

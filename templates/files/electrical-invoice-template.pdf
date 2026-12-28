@@ -1,88 +1,247 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R ]
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056gocharlieapp\056com\057\077utm\137source\075template\046utm\137medium\075pdf\046utm\137campaign\075electrical\055invoice\055template)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 36 20 576 34 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.baxilancer.ovh/?utm_source=template&utm_medium=pdf&utm_campaign=electrical-invoice-template)
->> /Border [ 0 0 0 ] /Rect [ 36 20 576 34 ] /Subtype /Link /Type /Annot
+/Length 3559
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 48 732 Tm (Your Business Name) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 48 718 Tm (Street, City, State ZIP) Tj T* ET
+BT 1 0 0 1 48 706 Tm (Phone \267 e-mail \267 License #) Tj T* ET
+.066667 .141176 .294118 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 457.088 728 Tm (INVOICE) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 458.988 716 Tm (ELECTRICAL SERVICES) Tj T* ET
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 696 Tm (Invoice #) Tj T* ET
+n 452 694 m 564 694 l S
+BT 1 0 0 1 382 680 Tm (Date) Tj T* ET
+n 452 678 m 564 678 l S
+BT 1 0 0 1 382 664 Tm (Due date) Tj T* ET
+n 452 662 m 564 662 l S
+.419608 .447059 .501961 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 642 Tm (BILL TO) Tj T* ET
+BT 1 0 0 1 306 642 Tm (JOB / SITE \267 DATES) Tj T* ET
+.843137 .843137 .843137 RG
+n 48 622 m 286 622 l S
+n 306 622 m 564 622 l S
+n 48 606 m 286 606 l S
+n 306 606 m 564 606 l S
+n 48 590 m 286 590 l S
+n 306 590 m 564 590 l S
+.066667 .141176 .294118 rg
+n 48 546 516 18 re f*
+1 1 1 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 552 Tm (Description) Tj T* ET
+BT 1 0 0 1 312 552 Tm (Qty / hours) Tj T* ET
+BT 1 0 0 1 392 552 Tm (Rate) Tj T* ET
+BT 1 0 0 1 477 552 Tm (Amount) Tj T* ET
+n 48 524 260 22 re S
+n 308 524 80 22 re S
+n 388 524 85 22 re S
+n 473 524 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 531 Tm (Service call / diagnostic) Tj T* ET
+n 48 502 260 22 re S
+n 308 502 80 22 re S
+n 388 502 85 22 re S
+n 473 502 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 509 Tm (Labor \(hours\)) Tj T* ET
+n 48 480 260 22 re S
+n 308 480 80 22 re S
+n 388 480 85 22 re S
+n 473 480 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 487 Tm (Materials: wire, boxes, breakers) Tj T* ET
+n 48 458 260 22 re S
+n 308 458 80 22 re S
+n 388 458 85 22 re S
+n 473 458 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 465 Tm (Fixtures or devices installed) Tj T* ET
+n 48 436 260 22 re S
+n 308 436 80 22 re S
+n 388 436 85 22 re S
+n 473 436 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 443 Tm (Permit and inspection fee) Tj T* ET
+n 48 414 260 22 re S
+n 308 414 80 22 re S
+n 388 414 85 22 re S
+n 473 414 91 22 re S
+n 48 392 260 22 re S
+n 308 392 80 22 re S
+n 388 392 85 22 re S
+n 473 392 91 22 re S
+n 48 370 260 22 re S
+n 308 370 80 22 re S
+n 388 370 85 22 re S
+n 473 370 91 22 re S
+n 48 348 260 22 re S
+n 308 348 80 22 re S
+n 388 348 85 22 re S
+n 473 348 91 22 re S
+n 48 326 260 22 re S
+n 308 326 80 22 re S
+n 388 326 85 22 re S
+n 473 326 91 22 re S
+n 48 304 260 22 re S
+n 308 304 80 22 re S
+n 388 304 85 22 re S
+n 473 304 91 22 re S
+n 48 282 260 22 re S
+n 308 282 80 22 re S
+n 388 282 85 22 re S
+n 473 282 91 22 re S
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 258 Tm (Subtotal) Tj T* ET
+n 472 256 m 564 256 l S
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 240 Tm (Sales tax) Tj T* ET
+n 472 238 m 564 238 l S
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 382 222 Tm (Total due) Tj T* ET
+n 472 220 m 564 220 l S
+BT /F2 9 Tf 10.8 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 48 192 Tm (PAYMENT DETAILS) Tj T* ET
+n 48 174 m 306 174 l S
+n 48 158 m 306 158 l S
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 132 Tm (Thank you for your business!) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 36 24 Tm (Free template from Go Charlie \(gocharlieapp.com\). The free Go Charlie app fills in hours and invoices for you.) Tj T* ET
+ 
+
+endstream
 endobj
 6 0 obj
 <<
-/Annots [ 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261209141859+01'00') /Creator (anonymous) /Keywords () /ModDate (D:20261209141859+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Electrical Invoice Template) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1316
+/Author (anonymous)
+/CreationDate (D\07220261209141859\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261209141859\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Electrical Invoice Template)
+/Trapped /False
 >>
-stream
-Gatm;gMYb*&:Ml+bb?a^O]=j87dZ]*3/&/dP)Y.s?0"G_kuq:o$7%X$r;Fp&Z6G-A>'(D[n_eY:Gih>-`5'>&;ubHrJ;XOo>VTV+OtABFnKD&N/3-Qe7mu=0,@5??;YU;;&(g4-oLjJ.i8RRGKrf(":A=;fP(+U"hbc+a'pIB,3Bi?g=+K?.OW26s">0`aWitGWQr'8'RnCic*2Zm1Hk+=HD']$B^E)al?g!/Yh<h?r,i%uF!r;^Wc#RYSZF)5u$1E0CNZ6tb":k#@MaDB-N.u"';*oLu@<g#TQ@oC'isOS/CVfW.cStI[Cn(iMUgh+_S<u:'(-c$IVTIYA3a'7=G4um=Q8ZFZf'0Dh'R+l.Ycc^'U=Ktt_H?7^0-3b[`ul0%C*=*0p(2nkZ>s%c'Z*iaQWO`=FX3!JdB]moT@E.YKT26?j@9E]LuJ$@U%A[!3Hd`)bD*`Kfo,Z8!Qg>7HTZ,8UZ7t*([qHko44`qk&QUnCES"cH!#^HpYA=H!B9'R!>hH8."XeWo.I<Y-[5KfF[rLqY&NLZiTM?$DX1'KMn@!NrJ85:gR?7)<S2Es8_CaA_<-;t>$pMt/6!2EFC!%8?"FO@<YjT7/UML:X*M_?mdTqK^Z-<K38Y2BUL2S#lF\J@nk_0\5/Q6fO%7e*bVTO%PGD&1!(@8"4j]6P"idVGSWH_dJ.nYBbaB-%O@MV*h#/?u*n+2ZX<-W]Xj]DQ6u91$CJiYW[Pmcignl/j;a5hfIK\P+^De^%Mf_s"E.=l;G^hVPm?9Ls25,b>"ccRrpkGes&Ll8&Y`Yq:c0IUPhlN"(YUZ8UNF.rE^WAbll7`9J$Nj6^$j)DB&:DYTE%Qc`Ps%![9%JM=fLY;&)R?)TYa=FjLqsI90d(5N5bJ\kJo;NZn*+JkXS,d!BsAiG%rtD=#&L+moJ>5&-IgPk/-hQXSpnXMQ]&sWW55IK0dhMVB4Pe'6;>bHdddMZSA)-*#W4Vj9E,T;E,o/I&8H6+90Wu$E4WIr&Sc?tQ5U>pk2aB[,=2i7"cbSLm.]oI*11utcD$(o;rU@f[V8,>a2^#>mDST0]Y9u3Q>)AW\4N;d@dc9KOjt'(Ls?^>B:DF,2:iAYK_3.D+AHU"S/'-1;?-4.c=4KMmGuHgfl[@_ZXbgu/B<O775S8t\3a4Te$)(WiBRfaQX;-[&[nklaY#0Z_/jmP/`)oAo[:$[?Wqmt:[-_\N;U6El'g-Im1m@;5U6"63PDA-X)\^m9:5.q.aRU,jE-YNAU.I\A`]/;]DFAhOraAWWh*Son,V2ocfo2rK2R&!We%iI#3,:9_o[B:E$cD~>endstream
 endobj
 xref
 0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000678 00000 n 
-0000000890 00000 n 
-0000000958 00000 n 
-0000001238 00000 n 
-0000001297 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000349 00000 n 
+0000000634 00000 n 
+0000004245 00000 n 
+0000004296 00000 n 
+0000004403 00000 n 
+0000004515 00000 n 
+0000004630 00000 n 
 trailer
 <<
-/ID 
-[<2999480d0b305ba168d7bd2cc795e1d2><2999480d0b305ba168d7bd2cc795e1d2>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
 /Size 11
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <2999480d0b305ba168d7bd2cc795e1d2> <2999480d0b305ba168d7bd2cc795e1d2> ]
 >>
 startxref
-2705
+4939
 %%EOF

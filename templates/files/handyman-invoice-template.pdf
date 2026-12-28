@@ -1,88 +1,250 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R ]
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056gocharlieapp\056com\057\077utm\137source\075template\046utm\137medium\075pdf\046utm\137campaign\075handyman\055invoice\055template)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 36 20 576 34 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.baxilancer.ovh/?utm_source=template&utm_medium=pdf&utm_campaign=handyman-invoice-template)
->> /Border [ 0 0 0 ] /Rect [ 36 20 576 34 ] /Subtype /Link /Type /Annot
+/Length 3621
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 14 Tf 16.8 TL ET
+BT 1 0 0 1 48 732 Tm (Your Business Name) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 48 718 Tm (Street, City, State ZIP) Tj T* ET
+BT 1 0 0 1 48 706 Tm (Phone \267 e-mail \267 License #) Tj T* ET
+.066667 .141176 .294118 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 457.088 728 Tm (INVOICE) Tj T* ET
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 463.497 716 Tm (HANDYMAN SERVICES) Tj T* ET
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 696 Tm (Invoice #) Tj T* ET
+n 452 694 m 564 694 l S
+BT 1 0 0 1 382 680 Tm (Date) Tj T* ET
+n 452 678 m 564 678 l S
+BT 1 0 0 1 382 664 Tm (Due date) Tj T* ET
+n 452 662 m 564 662 l S
+.419608 .447059 .501961 rg
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 642 Tm (BILL TO) Tj T* ET
+BT 1 0 0 1 306 642 Tm (JOB / SITE \267 DATES) Tj T* ET
+.843137 .843137 .843137 RG
+n 48 622 m 286 622 l S
+n 306 622 m 564 622 l S
+n 48 606 m 286 606 l S
+n 306 606 m 564 606 l S
+n 48 590 m 286 590 l S
+n 306 590 m 564 590 l S
+.066667 .141176 .294118 rg
+n 48 546 516 18 re f*
+1 1 1 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 552 Tm (Description) Tj T* ET
+BT 1 0 0 1 312 552 Tm (Qty / hours) Tj T* ET
+BT 1 0 0 1 392 552 Tm (Rate) Tj T* ET
+BT 1 0 0 1 477 552 Tm (Amount) Tj T* ET
+n 48 524 260 22 re S
+n 308 524 80 22 re S
+n 388 524 85 22 re S
+n 473 524 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 531 Tm (Labor \(hours\)) Tj T* ET
+n 48 502 260 22 re S
+n 308 502 80 22 re S
+n 388 502 85 22 re S
+n 473 502 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 509 Tm (Materials \(see receipts\)) Tj T* ET
+n 48 480 260 22 re S
+n 308 480 80 22 re S
+n 388 480 85 22 re S
+n 473 480 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 487 Tm (Trip to hardware store) Tj T* ET
+n 48 458 260 22 re S
+n 308 458 80 22 re S
+n 388 458 85 22 re S
+n 473 458 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 465 Tm (Small task: ) Tj T* ET
+n 48 436 260 22 re S
+n 308 436 80 22 re S
+n 388 436 85 22 re S
+n 473 436 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 443 Tm (Small task: ) Tj T* ET
+n 48 414 260 22 re S
+n 308 414 80 22 re S
+n 388 414 85 22 re S
+n 473 414 91 22 re S
+.611765 .639216 .686275 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 52 421 Tm (Disposal / haul-away) Tj T* ET
+n 48 392 260 22 re S
+n 308 392 80 22 re S
+n 388 392 85 22 re S
+n 473 392 91 22 re S
+n 48 370 260 22 re S
+n 308 370 80 22 re S
+n 388 370 85 22 re S
+n 473 370 91 22 re S
+n 48 348 260 22 re S
+n 308 348 80 22 re S
+n 388 348 85 22 re S
+n 473 348 91 22 re S
+n 48 326 260 22 re S
+n 308 326 80 22 re S
+n 388 326 85 22 re S
+n 473 326 91 22 re S
+n 48 304 260 22 re S
+n 308 304 80 22 re S
+n 388 304 85 22 re S
+n 473 304 91 22 re S
+n 48 282 260 22 re S
+n 308 282 80 22 re S
+n 388 282 85 22 re S
+n 473 282 91 22 re S
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 258 Tm (Subtotal) Tj T* ET
+n 472 256 m 564 256 l S
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 382 240 Tm (Sales tax) Tj T* ET
+n 472 238 m 564 238 l S
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 382 222 Tm (Total due) Tj T* ET
+n 472 220 m 564 220 l S
+BT /F2 9 Tf 10.8 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 48 192 Tm (PAYMENT DETAILS) Tj T* ET
+n 48 174 m 306 174 l S
+n 48 158 m 306 158 l S
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 132 Tm (Thank you for your business!) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 36 24 Tm (Free template from Go Charlie \(gocharlieapp.com\). The free Go Charlie app fills in hours and invoices for you.) Tj T* ET
+ 
+
+endstream
 endobj
 6 0 obj
 <<
-/Annots [ 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261209141859+01'00') /Creator (anonymous) /Keywords () /ModDate (D:20261209141859+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (Handyman Invoice Template) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1297
+/Author (anonymous)
+/CreationDate (D\07220261209141859\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261209141859\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (Handyman Invoice Template)
+/Trapped /False
 >>
-stream
-Gatm;;01GN&:Vs/fUKT#S^t2Zfp;)d"PTV<81o-JPFK356l`oZS&(sRs8I1QE/^WjSJITDj^[uJgXXGM1%=_Xbia?WE1+STpC%moF9,'[!n%C6dPHMs6jt,^nel(e$6^Q&E81fGn&t)&0"4h]kc066>3QDcs+Brd9>r#.9Rb1G$'mun"Aaj+%hnG!*ruS8J,>E`BdT7u)m/EbE0\tc2__:4Xl5oBmI<m+EIMH<h(Hl;_ZPs/cu2u8b8Yekc#lltGh!u,r!6XaGYBe,8)Wn?%Ct(Y$/lJM&MT8-&e`3U06(IX#Tcc+h2JO,rD[_d'jZhJn3dn!d#Ih8#1MQ0ojA-5dG6/qS%7&FNCo7cUpj?^bNbRb**NHd+\J1``l48WPAuhD!i$nL!@nF#@B:G\(5;Ai`=Nj'*Z`GABXD$>nLl\EX5V1B&Ffi)>/]oNePL94Kq*CMZX>$*'^Xq+14f);>rr'&cGB&2bpC#Tff1!0<APVja(led^]IbnhY5h2$3;O8'EOP_Ypb3uiTG&g/Pba/fA7OMNk<,eH]+YGR.u#PZC]kkSD4YM$^KO%#onXV8!&JElSC(5kbe$,R`0sf_^8YV?-P=]]$AIX41SqKc@=G-bj?%8*S#A(P@s'jj8.slCE0fiK2oH6lJjqBi4-R^lN:`;K56Y"T^iAQHSFf:+q>$KYSQjT8mr!3KE<l@?6ga:LRikfK4G/0Ln1KbEWZj8-3FbpQ>3&(<$Q.Y-I>YMi$h\'M,A\\$aIfQ?D6p^CF#Nf>]E76Jok/s&8DAV^jZ7dShL-f@hV+b"U]AY9=9'AWfXflbDisKLXIIi;-Q/6Q?WO..3?Nu6ZAmm*,8K%rY$j)60+2fW%FE&9/;*sPUqD.94k>t8Z45/3Hca#Vj,DpSN4ooF]k]6*`$O?^K"XkXtQ=e::>72/a3K+9.-qg^#=oU4,-S$1Nr+%!\I1+.V(k_:>mU3!\I18W\d%Z:@>&;!\I1)<=4E5SA(a4#jcVQkuo;u/PZEA3=5&<f5EQP4PY.dgW-n,<IS1N0f^56H*[,adnfIjV@/lm>Z\Ga^=gH@TbSfQ-,p.])</H^cPgQT*3:URKr;&]WVN7>+KIm.b7-[/RQ59kpXc0S$H#_%(f+cB%EN!n:9!%mX6kaG-kC8FO*dL+=>hAY?ZOSk.R(bQgqj,Rm2]JX*qra-5PdNlcu2:$/pM\m2_FQH]^%hb=6lBZ3K$VBJe'/4iL,sDGaURA<8Xud'm%(YatLqn$P1Z3q;J94T3AF,Ol^ggB1:9_JL[8\LM?Oa6Qf]*5+MQ^5Q39k~>endstream
 endobj
 xref
 0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000676 00000 n 
-0000000888 00000 n 
-0000000956 00000 n 
-0000001234 00000 n 
-0000001293 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000349 00000 n 
+0000000632 00000 n 
+0000004305 00000 n 
+0000004356 00000 n 
+0000004463 00000 n 
+0000004575 00000 n 
+0000004690 00000 n 
 trailer
 <<
-/ID 
-[<61666f875be4852968011aa449e6cdde><61666f875be4852968011aa449e6cdde>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
 /Size 11
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <61666f875be4852968011aa449e6cdde> <61666f875be4852968011aa449e6cdde> ]
 >>
 startxref
-2682
+4997
 %%EOF

@@ -1,88 +1,286 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R ]
+/Contents 5 0 R
+/MediaBox [ 0 0 792 612 ]
+/Parent 2 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056gocharlieapp\056com\057\077utm\137source\075template\046utm\137medium\075pdf)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 36 20 756 34 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.baxilancer.ovh/?utm_source=template&utm_medium=pdf)
->> /Border [ 0 0 0 ] /Rect [ 36 20 756 34 ] /Subtype /Link /Type /Annot
+/Length 3979
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.066667 .141176 .294118 rg
+BT /F2 20 Tf 24 TL ET
+BT 1 0 0 1 36 562 Tm (Weekly Timesheet) Tj T* ET
+.066667 .094118 .152941 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 36 534 Tm (Name:) Tj T* ET
+n 98 532 m 211 532 l S
+BT 1 0 0 1 221 534 Tm (Business:) Tj T* ET
+n 283 532 m 396 532 l S
+BT 1 0 0 1 406 534 Tm (Week of:) Tj T* ET
+n 468 532 m 581 532 l S
+BT 1 0 0 1 591 534 Tm (Hourly rate:) Tj T* ET
+n 653 532 m 766 532 l S
+BT /F2 9 Tf 10.8 TL ET
+.066667 .141176 .294118 rg
+n 36 496 720 18 re f*
+1 1 1 rg
+BT 1 0 0 1 40 502 Tm (Date) Tj T* ET
+BT 1 0 0 1 102 502 Tm (Customer / job) Tj T* ET
+BT 1 0 0 1 232 502 Tm (Job address) Tj T* ET
+BT 1 0 0 1 402 502 Tm (Start) Tj T* ET
+BT 1 0 0 1 454 502 Tm (End) Tj T* ET
+BT 1 0 0 1 506 502 Tm (Break) Tj T* ET
+BT 1 0 0 1 554 502 Tm (Hours) Tj T* ET
+BT 1 0 0 1 602 502 Tm (Amount) Tj T* ET
+BT 1 0 0 1 664 502 Tm (Notes) Tj T* ET
+.843137 .843137 .843137 RG
+n 36 474 62 22 re S
+n 98 474 130 22 re S
+n 228 474 170 22 re S
+n 398 474 52 22 re S
+n 450 474 52 22 re S
+n 502 474 48 22 re S
+n 550 474 48 22 re S
+n 598 474 62 22 re S
+n 660 474 96 22 re S
+n 36 452 62 22 re S
+n 98 452 130 22 re S
+n 228 452 170 22 re S
+n 398 452 52 22 re S
+n 450 452 52 22 re S
+n 502 452 48 22 re S
+n 550 452 48 22 re S
+n 598 452 62 22 re S
+n 660 452 96 22 re S
+n 36 430 62 22 re S
+n 98 430 130 22 re S
+n 228 430 170 22 re S
+n 398 430 52 22 re S
+n 450 430 52 22 re S
+n 502 430 48 22 re S
+n 550 430 48 22 re S
+n 598 430 62 22 re S
+n 660 430 96 22 re S
+n 36 408 62 22 re S
+n 98 408 130 22 re S
+n 228 408 170 22 re S
+n 398 408 52 22 re S
+n 450 408 52 22 re S
+n 502 408 48 22 re S
+n 550 408 48 22 re S
+n 598 408 62 22 re S
+n 660 408 96 22 re S
+n 36 386 62 22 re S
+n 98 386 130 22 re S
+n 228 386 170 22 re S
+n 398 386 52 22 re S
+n 450 386 52 22 re S
+n 502 386 48 22 re S
+n 550 386 48 22 re S
+n 598 386 62 22 re S
+n 660 386 96 22 re S
+n 36 364 62 22 re S
+n 98 364 130 22 re S
+n 228 364 170 22 re S
+n 398 364 52 22 re S
+n 450 364 52 22 re S
+n 502 364 48 22 re S
+n 550 364 48 22 re S
+n 598 364 62 22 re S
+n 660 364 96 22 re S
+n 36 342 62 22 re S
+n 98 342 130 22 re S
+n 228 342 170 22 re S
+n 398 342 52 22 re S
+n 450 342 52 22 re S
+n 502 342 48 22 re S
+n 550 342 48 22 re S
+n 598 342 62 22 re S
+n 660 342 96 22 re S
+n 36 320 62 22 re S
+n 98 320 130 22 re S
+n 228 320 170 22 re S
+n 398 320 52 22 re S
+n 450 320 52 22 re S
+n 502 320 48 22 re S
+n 550 320 48 22 re S
+n 598 320 62 22 re S
+n 660 320 96 22 re S
+n 36 298 62 22 re S
+n 98 298 130 22 re S
+n 228 298 170 22 re S
+n 398 298 52 22 re S
+n 450 298 52 22 re S
+n 502 298 48 22 re S
+n 550 298 48 22 re S
+n 598 298 62 22 re S
+n 660 298 96 22 re S
+n 36 276 62 22 re S
+n 98 276 130 22 re S
+n 228 276 170 22 re S
+n 398 276 52 22 re S
+n 450 276 52 22 re S
+n 502 276 48 22 re S
+n 550 276 48 22 re S
+n 598 276 62 22 re S
+n 660 276 96 22 re S
+n 36 254 62 22 re S
+n 98 254 130 22 re S
+n 228 254 170 22 re S
+n 398 254 52 22 re S
+n 450 254 52 22 re S
+n 502 254 48 22 re S
+n 550 254 48 22 re S
+n 598 254 62 22 re S
+n 660 254 96 22 re S
+n 36 232 62 22 re S
+n 98 232 130 22 re S
+n 228 232 170 22 re S
+n 398 232 52 22 re S
+n 450 232 52 22 re S
+n 502 232 48 22 re S
+n 550 232 48 22 re S
+n 598 232 62 22 re S
+n 660 232 96 22 re S
+n 36 210 62 22 re S
+n 98 210 130 22 re S
+n 228 210 170 22 re S
+n 398 210 52 22 re S
+n 450 210 52 22 re S
+n 502 210 48 22 re S
+n 550 210 48 22 re S
+n 598 210 62 22 re S
+n 660 210 96 22 re S
+n 36 188 62 22 re S
+n 98 188 130 22 re S
+n 228 188 170 22 re S
+n 398 188 52 22 re S
+n 450 188 52 22 re S
+n 502 188 48 22 re S
+n 550 188 48 22 re S
+n 598 188 62 22 re S
+n 660 188 96 22 re S
+.066667 .094118 .152941 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 502 170 Tm (Total) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 36 138 Tm (Customer signature: ______________________________     Date: ____________) Tj T* ET
+BT /F3 8 Tf 9.6 TL ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 36 24 Tm (Free template from Go Charlie \(gocharlieapp.com\). The free Go Charlie app fills in hours and invoices for you.) Tj T* ET
+ 
+
+endstream
 endobj
 6 0 obj
 <<
-/Annots [ 5 0 R ] /Contents 10 0 R /MediaBox [ 0 0 792 612 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
 >>
 endobj
 7 0 obj
 <<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261209134420+01'00') /Creator (anonymous) /Keywords () /ModDate (D:20261209134420+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (untitled) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1139
+/Author (anonymous)
+/CreationDate (D\07220261209134420\05301\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261209134420\05301\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
 >>
-stream
-GasJS9lJcG&;KZL'm"2<:rNrB;K&%BgVooN@3_G3!elfa[9H92A@ZCRrQ`c3/Ep^a"\>0(_r2h<0-Daeq+$.rG9,(R6a,At;OX$`.@XIT517(*.a&i>-"Y4K<BA9Ebo\DR^KlO:RWL/LoQ^F8'mgliL#[n.^%gsmO8X!3G+Cj6]q8V/o:;=OM])(ak=cUGa5[RZ'kS#be-s?O)*YI!Iktlp;dJp[RQAkhKhm',R1IkP4c[6?*d54]*0qUeARZ$G]2T0-?NfF*C"Osu=Eg&ZWh`$[?R5UgN[$4*fM8J/EQ-V+F:/U^s#M]+SlO,*=>(%oq,U,E1dR]kYHE,$l+Gf<)l"TAD;F*N1UEJa.BYX3]fdF6U%9MBVXME>\mCk!rP-6%[J0D?YBd_3cC3Wam5R7+<nPHuGPus$W/tkR7G";QIlpRdlQpoJKUJ<trRD@trWtIF0'th3PFo>-.Vk:-9j7MommGm+dLo&?CY>JPe&*_1R=#4HNjP<T'5NO%G['57`D3).jtKgg@I1ODEpcoK&(GE=QKLh)SlnBd.*=>7q)&TO9Mcd<m"t9A6(TAgSlnBd.*=>7q)&TO$rJ'Rm"t9A5sDJKSlnBd.*=>7q)&TO$rJ'Rm"t9AfCGeZ+>4/b!sNtD+:h<0"bJkRfG!<LK"T":$;8IP<+(ESr#,cbQO#.ZfG!?e#1clbXK[Aj9a+QGb-,68[u%mEN'1%p@UP28^^<`UlVq8GUAPo6H(>3l_UoO`2$R+5(g(2p+"52<"aPVB0+d1V`h";+&EHImXK[A*R0p#lP[D<N?R>i40_Rp1&d,0B%'6[dI$"c;:m>>)+C?AqM_Oimq#UXKDc.]r;Lo8kj\6r'!/%pU";YG4M=LiQWtbh>=@->j!\4uHf.b:H6spVHSg^crYc>RU$:FVS6!bt\!u-$3+HJ5M"F5PSq<(LUq@BL*@)I140=&hV[JT(_m^#D?AZFi0iNW41\'o?hDs6L/09Ss<+NqXpr.Z\h^<YO0$tNB*p_>$[[`jYuZ6Eqc530ekGWL,`+2+SoG7T%lM`0VBd>*;0DVK0GoCV.`D>S+XDu2U\B#Ds^Q^8RI>H-X[Zb#khJMt.=r]n)e[W6nk[_M!TIL`tOJ"Y%?ddQ.^c1L8cJ+g<biW~>endstream
 endobj
 xref
 0 11
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000637 00000 n 
-0000000849 00000 n 
-0000000917 00000 n 
-0000001178 00000 n 
-0000001237 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000349 00000 n 
+0000000578 00000 n 
+0000004609 00000 n 
+0000004660 00000 n 
+0000004767 00000 n 
+0000004879 00000 n 
+0000004994 00000 n 
 trailer
 <<
-/ID 
-[<57ce1356c456ce467185b783d3b1440c><57ce1356c456ce467185b783d3b1440c>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
 /Size 11
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <57ce1356c456ce467185b783d3b1440c> <57ce1356c456ce467185b783d3b1440c> ]
 >>
 startxref
-2468
+5284
 %%EOF

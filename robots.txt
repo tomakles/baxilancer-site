@@ -3,4 +3,4 @@ Disallow: /.history/
 Disallow: /FIREBASE_SETUP.md
 Disallow: /README.md
 
-Sitemap: https://www.baxilancer.ovh/sitemap.xml
+Sitemap: https://www.gocharlieapp.com/sitemap.xml

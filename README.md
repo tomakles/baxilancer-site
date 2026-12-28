@@ -39,8 +39,8 @@ _(coming soon)_
 ---
 
 ### Contact  
-📩 support: baxilancer@gmail.com  
-🌍 website: https://baxilancer.ovh  
+📩 support: hello@gocharlieapp.com  
+🌍 website: https://www.gocharlieapp.com  
 📷 Instagram: https://instagram.com/gocharlieapp  
 
 ---

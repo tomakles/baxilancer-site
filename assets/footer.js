@@ -521,7 +521,7 @@
     })
     .join("");
 
-  const email = "baxilancer@gmail.com";
+  const email = "hello@gocharlieapp.com";
   footer.innerHTML = `
     <div class="footer-inner">
       <div class="footer-solutions" style="margin-bottom: 32px; text-align: center;">

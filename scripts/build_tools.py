@@ -10,7 +10,7 @@ import json
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://www.baxilancer.ovh"
+SITE = "https://www.gocharlieapp.com"
 DATE = "2026-12-09"
 CSS = open(os.path.join(ROOT, "scripts", "invoice-generator.head.css.html")).read()
 CURRENCIES = ["USD", "EUR", "GBP", "CAD", "AUD", "CZK", "PLN", "CHF"]
@@ -41,7 +41,7 @@ T = {
         pdfBtn="⬇ Download PDF invoice", newBtn="New invoice",
         itemPh="Labor, materials, service call...", row1="Labor (hours)", row2="Materials", remove="Remove line",
         loading="Still loading, try again in a second.",
-        pdfTitle="INVOICE", yourBiz="Your Business", billTo="BILL TO", site="JOB / SITE", created="Created with Go Charlie · baxilancer.ovh", file="Invoice",
+        pdfTitle="INVOICE", yourBiz="Your Business", billTo="BILL TO", site="JOB / SITE", created="Created with Go Charlie · gocharlieapp.com", file="Invoice",
         after1="Invoice downloaded. Next time, skip the typing.",
         after2="Go Charlie, an app for people who work on the go, tracks your hours at each job by itself and turns hours and scanned receipts into the invoice.",
         tipsH="How to fill in an invoice that gets paid",
@@ -57,7 +57,7 @@ T = {
              ("Is my data sent anywhere?", "No. The PDF is made in your browser. Your business details are saved only in this browser, so the next invoice is faster. \"New invoice\" clears the customer and lines."),
              ("Can I add sales tax?", "Yes. Enter the tax percentage and the tax and total are calculated. Use 0 where your services are not taxed.")],
         more='More free tools: <a href="/tools/contractor-hourly-rate-calculator/">hourly rate calculator</a> • <a href="/templates/timesheet-template-for-contractors/">timesheet template</a> • <a href="/guides/">trade guides</a>',
-        footer='<a href="/">Home</a> • <a href="/guides/">Guides</a> • <a href="/privacy/">Privacy</a> • Contact: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        footer='<a href="/">Home</a> • <a href="/guides/">Guides</a> • <a href="/privacy/">Privacy</a> • Contact: <a href="mailto:hello@gocharlieapp.com">hello@gocharlieapp.com</a>',
     ),
     "sk": dict(
         html_lang="sk-SK", locale="sk-SK", cur="EUR", paper="a4", datefmt="d.m.y",
@@ -75,7 +75,7 @@ T = {
         pdfBtn="⬇ Stiahnuť PDF faktúru", newBtn="Nová faktúra",
         itemPh="Práca, materiál, výjazd...", row1="Práca (hodiny)", row2="Materiál", remove="Odstrániť riadok",
         loading="Ešte sa načítava, skúste to o sekundu znova.",
-        pdfTitle="FAKTÚRA", yourBiz="Vaše meno", billTo="ODBERATEĽ", site="MIESTO VÝKONU", created="Vytvorené v aplikácii Go Charlie · baxilancer.ovh", file="Faktura",
+        pdfTitle="FAKTÚRA", yourBiz="Vaše meno", billTo="ODBERATEĽ", site="MIESTO VÝKONU", created="Vytvorené v aplikácii Go Charlie · gocharlieapp.com", file="Faktura",
         after1="Faktúra je stiahnutá. Nabudúce si písanie ušetrite.",
         after2="Go Charlie je aplikácia pre prácu v teréne aj u klientov: sama meria hodiny na každej zákazke a z hodín a naskenovaných bločkov pripraví faktúru.",
         tipsH="Ako vyplniť faktúru, ktorú zaplatia načas",
@@ -91,7 +91,7 @@ T = {
              ("Posielajú sa moje údaje niekam?", "Nie. PDF vzniká priamo vo vašom prehliadači. Vaše údaje dodávateľa sa uložia iba v tomto prehliadači, aby ďalšia faktúra bola rýchlejšia. „Nová faktúra“ vymaže odberateľa a položky."),
              ("Môžem pridať DPH?", "Áno. Zadajte sadzbu DPH v percentách a DPH aj celková suma sa vypočítajú. Ak nie ste platiteľ DPH, nechajte 0.")],
         more='Ďalšie čítanie: <a href="/sk/guides/">návody pre živnostníkov</a> • <a href="/sk/reports/">prehľady a export</a>',
-        footer='<a href="/sk/">Domov</a> • <a href="/sk/guides/">Návody</a> • <a href="/sk/privacy/">Súkromie</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        footer='<a href="/sk/">Domov</a> • <a href="/sk/guides/">Návody</a> • <a href="/sk/privacy/">Súkromie</a> • Kontakt: <a href="mailto:hello@gocharlieapp.com">hello@gocharlieapp.com</a>',
     ),
     "de": dict(
         html_lang="de-DE", locale="de-DE", cur="EUR", paper="a4", datefmt="d.m.y",
@@ -109,7 +109,7 @@ T = {
         pdfBtn="⬇ PDF-Rechnung herunterladen", newBtn="Neue Rechnung",
         itemPh="Arbeitszeit, Material, Anfahrt...", row1="Arbeitszeit (Stunden)", row2="Material", remove="Position entfernen",
         loading="Wird noch geladen, bitte gleich noch einmal versuchen.",
-        pdfTitle="RECHNUNG", yourBiz="Ihre Firma", billTo="RECHNUNGSEMPFÄNGER", site="LEISTUNGSORT", created="Erstellt mit Go Charlie · baxilancer.ovh", file="Rechnung",
+        pdfTitle="RECHNUNG", yourBiz="Ihre Firma", billTo="RECHNUNGSEMPFÄNGER", site="LEISTUNGSORT", created="Erstellt mit Go Charlie · gocharlieapp.com", file="Rechnung",
         after1="Rechnung heruntergeladen. Nächstes Mal ohne Tippen.",
         after2="Go Charlie, eine App für die mobile Zeiterfassung, erfasst Ihre Stunden auf jeder Baustelle automatisch und macht aus Stunden und gescannten Belegen die Rechnung.",
         tipsH="So schreiben Sie eine Rechnung, die pünktlich bezahlt wird",
@@ -125,7 +125,7 @@ T = {
              ("Werden meine Daten irgendwohin gesendet?", "Nein. Das PDF entsteht in Ihrem Browser. Ihre Firmendaten werden nur in diesem Browser gespeichert, damit die nächste Rechnung schneller geht. „Neue Rechnung“ löscht Kunde und Positionen."),
              ("Kann ich MwSt. hinzufügen?", "Ja. Geben Sie den Steuersatz in Prozent ein, Steuer und Gesamtbetrag werden berechnet. Als Kleinunternehmer lassen Sie 0 stehen.")],
         more='Weiterlesen: <a href="/de/guides/">Ratgeber für Dienstleister</a> • <a href="/de/reports/">Berichte und Export</a>',
-        footer='<a href="/de/">Startseite</a> • <a href="/de/guides/">Ratgeber</a> • <a href="/de/privacy/">Datenschutz</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        footer='<a href="/de/">Startseite</a> • <a href="/de/guides/">Ratgeber</a> • <a href="/de/privacy/">Datenschutz</a> • Kontakt: <a href="mailto:hello@gocharlieapp.com">hello@gocharlieapp.com</a>',
     ),
     "es": dict(
         html_lang="es-ES", locale="es-ES", cur="EUR", paper="a4", datefmt="d/m/y",
@@ -143,7 +143,7 @@ T = {
         pdfBtn="⬇ Descargar factura PDF", newBtn="Nueva factura",
         itemPh="Mano de obra, materiales, desplazamiento...", row1="Mano de obra (horas)", row2="Materiales", remove="Quitar línea",
         loading="Todavía se está cargando, inténtalo en un segundo.",
-        pdfTitle="FACTURA", yourBiz="Tu empresa", billTo="CLIENTE", site="OBRA", created="Creado con Go Charlie · baxilancer.ovh", file="Factura",
+        pdfTitle="FACTURA", yourBiz="Tu empresa", billTo="CLIENTE", site="OBRA", created="Creado con Go Charlie · gocharlieapp.com", file="Factura",
         after1="Factura descargada. La próxima vez, sin escribir.",
         after2="Go Charlie, una app de control horario para trabajo en movilidad, registra sola tus horas en cada obra y convierte las horas y los tickets escaneados en la factura.",
         tipsH="Cómo hacer una factura que se pague a tiempo",
@@ -159,7 +159,7 @@ T = {
              ("¿Se envían mis datos a algún sitio?", "No. El PDF se crea en tu navegador. Tus datos de emisor se guardan solo en este navegador para que la próxima factura sea más rápida. «Nueva factura» borra el cliente y las líneas."),
              ("¿Puedo añadir IVA?", "Sí. Escribe el porcentaje de IVA y se calculan el impuesto y el total. Deja 0 si tu factura no lleva IVA.")],
         more='Más lectura: <a href="/es/guides/">guías para autónomos</a> • <a href="/es/reports/">informes y exportación</a>',
-        footer='<a href="/es/">Inicio</a> • <a href="/es/guides/">Guías</a> • <a href="/es/privacy/">Privacidad</a> • Contacto: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        footer='<a href="/es/">Inicio</a> • <a href="/es/guides/">Guías</a> • <a href="/es/privacy/">Privacidad</a> • Contacto: <a href="mailto:hello@gocharlieapp.com">hello@gocharlieapp.com</a>',
     ),
     "pl": dict(
         html_lang="pl-PL", locale="pl-PL", cur="PLN", paper="a4", datefmt="d.m.y",
@@ -177,7 +177,7 @@ T = {
         pdfBtn="⬇ Pobierz fakturę PDF", newBtn="Nowa faktura",
         itemPh="Robocizna, materiały, dojazd...", row1="Robocizna (godziny)", row2="Materiały", remove="Usuń pozycję",
         loading="Jeszcze się ładuje, spróbuj za sekundę.",
-        pdfTitle="FAKTURA", yourBiz="Twoja firma", billTo="NABYWCA", site="MIEJSCE USŁUGI", created="Utworzono w Go Charlie · baxilancer.ovh", file="Faktura",
+        pdfTitle="FAKTURA", yourBiz="Twoja firma", billTo="NABYWCA", site="MIEJSCE USŁUGI", created="Utworzono w Go Charlie · gocharlieapp.com", file="Faktura",
         after1="Faktura pobrana. Następnym razem bez wpisywania.",
         after2="Go Charlie, aplikacja dla pracujących w terenie, sama liczy godziny na każdym zleceniu i z godzin oraz zeskanowanych paragonów robi fakturę.",
         tipsH="Jak wystawić fakturę, którą klient opłaci na czas",
@@ -193,7 +193,7 @@ T = {
              ("Czy moje dane są gdzieś wysyłane?", "Nie. PDF powstaje w Twojej przeglądarce. Dane sprzedawcy są zapisywane tylko w tej przeglądarce, żeby następna faktura poszła szybciej. „Nowa faktura” czyści nabywcę i pozycje."),
              ("Czy mogę doliczyć VAT?", "Tak. Wpisz stawkę VAT w procentach, a podatek i suma przeliczą się same. Przy zwolnieniu z VAT zostaw 0.")],
         more='Czytaj dalej: <a href="/pl/guides/">poradniki dla pracujących w terenie</a> • <a href="/pl/reports/">raporty i eksport</a>',
-        footer='<a href="/pl/">Strona główna</a> • <a href="/pl/guides/">Poradniki</a> • <a href="/pl/privacy/">Prywatność</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        footer='<a href="/pl/">Strona główna</a> • <a href="/pl/guides/">Poradniki</a> • <a href="/pl/privacy/">Prywatność</a> • Kontakt: <a href="mailto:hello@gocharlieapp.com">hello@gocharlieapp.com</a>',
     ),
 }
 
@@ -277,7 +277,7 @@ JS = r"""
       B(true); doc.setFontSize(12); col(G); T(L.total,W-230,y+4); T(pm(t.tot),W-M,y+4,{align:'right'});
       y+=34; B(false); if(E.notes.value){doc.setFontSize(9.5);col(ink);T(doc.splitTextToSize(E.notes.value,W-2*M),M,y)}
       const n=doc.getNumberOfPages(); doc.setPage(n); doc.setFontSize(7.5); B(false); col(grey);
-      doc.textWithLink(L.created,M,H-22,{url:'https://www.baxilancer.ovh'+C.home+'?utm_source='+C.kind+'_generator&utm_medium=pdf&utm_campaign=created_with'});
+      doc.textWithLink(L.created,M,H-22,{url:'https://www.gocharlieapp.com'+C.home+'?utm_source='+C.kind+'_generator&utm_medium=pdf&utm_campaign=created_with'});
       doc.save(L.file+'-'+(E.num.value||'1').replace(/[^\w-]+/g,'_')+'.pdf');
       try{const k=LSN;localStorage.setItem(k,String((parseInt(localStorage.getItem(k)||'0',10)||0)+1))}catch(e){}
       const a=document.getElementById('after'); a.style.display='flex'; a.scrollIntoView({behavior:'smooth',block:'center'});
@@ -625,7 +625,7 @@ TCJS = r"""
       if(r.rate){bold=false; col(ink); doc.setFontSize(10); line(L.rate, money(r.rate)+(r.over>0?'  (× '+dec(r.x,1)+')':'')); bold=true; col(G); doc.setFontSize(12); line(L.pay, money(r.pay).replace(/[  ]/g,' '))}
       bold=false; y+=40; col(grey); doc.setFontSize(9); doc.setDrawColor(150,150,150); doc.line(M,y,M+180,y); doc.line(W-M-180,y,W-M,y);
       T(L.sign1,M,y+12); T(L.sign2,W-M-180,y+12);
-      doc.setFontSize(7.5); doc.textWithLink(L.created,M,H-22,{url:'https://www.baxilancer.ovh'+C.home+'?utm_source=timecard_calculator&utm_medium=pdf&utm_campaign=created_with'});
+      doc.setFontSize(7.5); doc.textWithLink(L.created,M,H-22,{url:'https://www.gocharlieapp.com'+C.home+'?utm_source=timecard_calculator&utm_medium=pdf&utm_campaign=created_with'});
       doc.save(L.file+'-'+iso(ds[0])+'.pdf');
       const a=document.getElementById('after'); a.style.display='flex'; a.scrollIntoView({behavior:'smooth',block:'center'});
       if(window.bxCount)window.bxCount({event:'tool_pdf',source:'timecard_calculator',medium:'web',campaign:C.lang});
@@ -644,7 +644,7 @@ def tool_path(lang, rel):
 
 def badges():
     return """      <div style="display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;">
-        <a href="https://apps.apple.com/us/app/baxilancer/id6757809629" target="_blank" rel="noopener noreferrer"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1711929600" alt="Download on the App Store" style="height:44px;border-radius:6px;transform:translateY(2px);"></a>
+        <a href="https://apps.apple.com/us/app/id6757809629" target="_blank" rel="noopener noreferrer"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1711929600" alt="Download on the App Store" style="height:44px;border-radius:6px;transform:translateY(2px);"></a>
         <a href="https://play.google.com/store/apps/details?id=com.tomakles.baxilancer" target="_blank" style="display:flex;align-items:center;" title="Get it on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:64px;"></a>
       </div>"""
 

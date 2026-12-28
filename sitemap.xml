@@ -2,49 +2,49 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- === EN: Homepage + landing pages === -->
   <url>
-    <loc>https://www.baxilancer.ovh/</loc>
+    <loc>https://www.gocharlieapp.com/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/gps-time-tracking/</loc>
+    <loc>https://www.gocharlieapp.com/gps-time-tracking/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/automatic-time-tracking-for-freelancers/</loc>
+    <loc>https://www.gocharlieapp.com/automatic-time-tracking-for-freelancers/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/job-site-time-tracking-app/</loc>
+    <loc>https://www.gocharlieapp.com/job-site-time-tracking-app/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/receipt-scanner/</loc>
+    <loc>https://www.gocharlieapp.com/receipt-scanner/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/reports/</loc>
+    <loc>https://www.gocharlieapp.com/reports/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/claude/</loc>
+    <loc>https://www.gocharlieapp.com/claude/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/quickbooks-export/</loc>
+    <loc>https://www.gocharlieapp.com/quickbooks-export/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -52,19 +52,19 @@
 
   <!-- === EN: Blog === -->
   <url>
-    <loc>https://www.baxilancer.ovh/blog/</loc>
+    <loc>https://www.gocharlieapp.com/blog/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
+    <loc>https://www.gocharlieapp.com/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/blog/why-manual-time-tracking-fails-on-job-sites/</loc>
+    <loc>https://www.gocharlieapp.com/blog/why-manual-time-tracking-fails-on-job-sites/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -72,25 +72,25 @@
 
   <!-- === EN: Guides === -->
   <url>
-    <loc>https://www.baxilancer.ovh/guides/</loc>
+    <loc>https://www.gocharlieapp.com/guides/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/time-tracking-for-electricians/</loc>
+    <loc>https://www.gocharlieapp.com/guides/time-tracking-for-electricians/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/time-tracking-for-plumbers/</loc>
+    <loc>https://www.gocharlieapp.com/guides/time-tracking-for-plumbers/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/time-tracking-for-hvac-technicians/</loc>
+    <loc>https://www.gocharlieapp.com/guides/time-tracking-for-hvac-technicians/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -98,7 +98,7 @@
 
   <!-- === EN: Legal === -->
   <url>
-    <loc>https://www.baxilancer.ovh/privacy/</loc>
+    <loc>https://www.gocharlieapp.com/privacy/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
@@ -106,73 +106,73 @@
 
   <!-- === DE === -->
   <url>
-    <loc>https://www.baxilancer.ovh/de/</loc>
+    <loc>https://www.gocharlieapp.com/de/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/gps-time-tracking/</loc>
+    <loc>https://www.gocharlieapp.com/de/gps-time-tracking/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/receipt-scanner/</loc>
+    <loc>https://www.gocharlieapp.com/de/receipt-scanner/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/claude/</loc>
+    <loc>https://www.gocharlieapp.com/de/claude/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/reports/</loc>
+    <loc>https://www.gocharlieapp.com/de/reports/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/quickbooks-export/</loc>
+    <loc>https://www.gocharlieapp.com/de/quickbooks-export/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
+    <loc>https://www.gocharlieapp.com/de/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/guides/</loc>
+    <loc>https://www.gocharlieapp.com/de/guides/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/guides/time-tracking-for-electricians/</loc>
+    <loc>https://www.gocharlieapp.com/de/guides/time-tracking-for-electricians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/guides/time-tracking-for-plumbers/</loc>
+    <loc>https://www.gocharlieapp.com/de/guides/time-tracking-for-plumbers/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/guides/time-tracking-for-hvac-technicians/</loc>
+    <loc>https://www.gocharlieapp.com/de/guides/time-tracking-for-hvac-technicians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/privacy/</loc>
+    <loc>https://www.gocharlieapp.com/de/privacy/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
@@ -180,73 +180,73 @@
 
   <!-- === ES === -->
   <url>
-    <loc>https://www.baxilancer.ovh/es/</loc>
+    <loc>https://www.gocharlieapp.com/es/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/gps-time-tracking/</loc>
+    <loc>https://www.gocharlieapp.com/es/gps-time-tracking/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/receipt-scanner/</loc>
+    <loc>https://www.gocharlieapp.com/es/receipt-scanner/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/claude/</loc>
+    <loc>https://www.gocharlieapp.com/es/claude/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/reports/</loc>
+    <loc>https://www.gocharlieapp.com/es/reports/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/quickbooks-export/</loc>
+    <loc>https://www.gocharlieapp.com/es/quickbooks-export/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
+    <loc>https://www.gocharlieapp.com/es/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/guides/</loc>
+    <loc>https://www.gocharlieapp.com/es/guides/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/guides/time-tracking-for-electricians/</loc>
+    <loc>https://www.gocharlieapp.com/es/guides/time-tracking-for-electricians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/guides/time-tracking-for-plumbers/</loc>
+    <loc>https://www.gocharlieapp.com/es/guides/time-tracking-for-plumbers/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/guides/time-tracking-for-hvac-technicians/</loc>
+    <loc>https://www.gocharlieapp.com/es/guides/time-tracking-for-hvac-technicians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/privacy/</loc>
+    <loc>https://www.gocharlieapp.com/es/privacy/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
@@ -254,73 +254,73 @@
 
   <!-- === PL === -->
   <url>
-    <loc>https://www.baxilancer.ovh/pl/</loc>
+    <loc>https://www.gocharlieapp.com/pl/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/gps-time-tracking/</loc>
+    <loc>https://www.gocharlieapp.com/pl/gps-time-tracking/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/receipt-scanner/</loc>
+    <loc>https://www.gocharlieapp.com/pl/receipt-scanner/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/claude/</loc>
+    <loc>https://www.gocharlieapp.com/pl/claude/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/reports/</loc>
+    <loc>https://www.gocharlieapp.com/pl/reports/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/quickbooks-export/</loc>
+    <loc>https://www.gocharlieapp.com/pl/quickbooks-export/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
+    <loc>https://www.gocharlieapp.com/pl/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/guides/</loc>
+    <loc>https://www.gocharlieapp.com/pl/guides/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/guides/time-tracking-for-electricians/</loc>
+    <loc>https://www.gocharlieapp.com/pl/guides/time-tracking-for-electricians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/guides/time-tracking-for-plumbers/</loc>
+    <loc>https://www.gocharlieapp.com/pl/guides/time-tracking-for-plumbers/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/guides/time-tracking-for-hvac-technicians/</loc>
+    <loc>https://www.gocharlieapp.com/pl/guides/time-tracking-for-hvac-technicians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/privacy/</loc>
+    <loc>https://www.gocharlieapp.com/pl/privacy/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
@@ -328,341 +328,341 @@
 
   <!-- === SK === -->
   <url>
-    <loc>https://www.baxilancer.ovh/sk/</loc>
+    <loc>https://www.gocharlieapp.com/sk/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/gps-time-tracking/</loc>
+    <loc>https://www.gocharlieapp.com/sk/gps-time-tracking/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/receipt-scanner/</loc>
+    <loc>https://www.gocharlieapp.com/sk/receipt-scanner/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/claude/</loc>
+    <loc>https://www.gocharlieapp.com/sk/claude/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/reports/</loc>
+    <loc>https://www.gocharlieapp.com/sk/reports/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/quickbooks-export/</loc>
+    <loc>https://www.gocharlieapp.com/sk/quickbooks-export/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
+    <loc>https://www.gocharlieapp.com/sk/blog/how-freelancers-contractors-track-work-hours-automatically/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/guides/</loc>
+    <loc>https://www.gocharlieapp.com/sk/guides/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/guides/time-tracking-for-electricians/</loc>
+    <loc>https://www.gocharlieapp.com/sk/guides/time-tracking-for-electricians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/guides/time-tracking-for-plumbers/</loc>
+    <loc>https://www.gocharlieapp.com/sk/guides/time-tracking-for-plumbers/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/guides/time-tracking-for-hvac-technicians/</loc>
+    <loc>https://www.gocharlieapp.com/sk/guides/time-tracking-for-hvac-technicians/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/privacy/</loc>
+    <loc>https://www.gocharlieapp.com/sk/privacy/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/gps-time-tracking-for-contractors/</loc>
+    <loc>https://www.gocharlieapp.com/gps-time-tracking-for-contractors/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/tools/contractor-hourly-rate-calculator/</loc>
+    <loc>https://www.gocharlieapp.com/tools/contractor-hourly-rate-calculator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/blog/</loc>
+    <loc>https://www.gocharlieapp.com/de/blog/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/blog/</loc>
+    <loc>https://www.gocharlieapp.com/es/blog/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/blog/</loc>
+    <loc>https://www.gocharlieapp.com/pl/blog/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/blog/</loc>
+    <loc>https://www.gocharlieapp.com/sk/blog/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/job-site-time-tracking-app/</loc>
+    <loc>https://www.gocharlieapp.com/de/job-site-time-tracking-app/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/time-tracking-for-house-cleaners/</loc>
+    <loc>https://www.gocharlieapp.com/guides/time-tracking-for-house-cleaners/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/time-tracking-for-landscapers/</loc>
+    <loc>https://www.gocharlieapp.com/guides/time-tracking-for-landscapers/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/time-tracking-for-handymen/</loc>
+    <loc>https://www.gocharlieapp.com/guides/time-tracking-for-handymen/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/time-tracking-for-painters/</loc>
+    <loc>https://www.gocharlieapp.com/guides/time-tracking-for-painters/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/clockify-alternative-for-contractors/</loc>
+    <loc>https://www.gocharlieapp.com/clockify-alternative-for-contractors/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/quickbooks-time-alternative/</loc>
+    <loc>https://www.gocharlieapp.com/quickbooks-time-alternative/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/timesheet-template-for-contractors/</loc>
+    <loc>https://www.gocharlieapp.com/templates/timesheet-template-for-contractors/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/contractor-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/contractor-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/plumbing-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/plumbing-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/electrical-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/electrical-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/hvac-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/hvac-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/handyman-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/handyman-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/cleaning-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/cleaning-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/landscaping-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/landscaping-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/templates/painting-invoice-template/</loc>
+    <loc>https://www.gocharlieapp.com/templates/painting-invoice-template/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/tools/invoice-generator/</loc>
+    <loc>https://www.gocharlieapp.com/tools/invoice-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/tools/invoice-generator/</loc>
+    <loc>https://www.gocharlieapp.com/sk/tools/invoice-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/tools/invoice-generator/</loc>
+    <loc>https://www.gocharlieapp.com/de/tools/invoice-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/tools/invoice-generator/</loc>
+    <loc>https://www.gocharlieapp.com/es/tools/invoice-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/tools/invoice-generator/</loc>
+    <loc>https://www.gocharlieapp.com/pl/tools/invoice-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/tools/</loc>
+    <loc>https://www.gocharlieapp.com/tools/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/tools/estimate-generator/</loc>
+    <loc>https://www.gocharlieapp.com/tools/estimate-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/tools/time-card-calculator/</loc>
+    <loc>https://www.gocharlieapp.com/tools/time-card-calculator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/tools/</loc>
+    <loc>https://www.gocharlieapp.com/sk/tools/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/tools/estimate-generator/</loc>
+    <loc>https://www.gocharlieapp.com/sk/tools/estimate-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/sk/tools/time-card-calculator/</loc>
+    <loc>https://www.gocharlieapp.com/sk/tools/time-card-calculator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/tools/</loc>
+    <loc>https://www.gocharlieapp.com/de/tools/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/tools/estimate-generator/</loc>
+    <loc>https://www.gocharlieapp.com/de/tools/estimate-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/tools/time-card-calculator/</loc>
+    <loc>https://www.gocharlieapp.com/de/tools/time-card-calculator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/tools/</loc>
+    <loc>https://www.gocharlieapp.com/es/tools/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/tools/estimate-generator/</loc>
+    <loc>https://www.gocharlieapp.com/es/tools/estimate-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/es/tools/time-card-calculator/</loc>
+    <loc>https://www.gocharlieapp.com/es/tools/time-card-calculator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/tools/</loc>
+    <loc>https://www.gocharlieapp.com/pl/tools/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/tools/estimate-generator/</loc>
+    <loc>https://www.gocharlieapp.com/pl/tools/estimate-generator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/tools/time-card-calculator/</loc>
+    <loc>https://www.gocharlieapp.com/pl/tools/time-card-calculator/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/guides/how-much-to-charge-per-hour/</loc>
+    <loc>https://www.gocharlieapp.com/guides/how-much-to-charge-per-hour/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/de/vorlagen/stundenzettel-vorlage/</loc>
+    <loc>https://www.gocharlieapp.com/de/vorlagen/stundenzettel-vorlage/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://www.baxilancer.ovh/pl/szablony/ewidencja-godzin-pracy-wzor/</loc>
+    <loc>https://www.gocharlieapp.com/pl/szablony/ewidencja-godzin-pracy-wzor/</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>

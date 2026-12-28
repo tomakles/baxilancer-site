@@ -17,7 +17,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
-SITE = "https://www.baxilancer.ovh"
+SITE = "https://www.gocharlieapp.com"
 GREEN = "11244B"
 FONT_DIR = "/System/Library/Fonts/Supplemental"
 pdfmetrics.registerFont(TTFont("Arial", os.path.join(FONT_DIR, "Arial.ttf")))
@@ -36,7 +36,7 @@ LANGS = {
         "sign": "Unterschrift Auftraggeber: ____________________",
         "date": "Datum: ____________",
         "money_fmt": '#,##0.00 "€"',
-        "footer": "Kostenlose Vorlage von Go Charlie (baxilancer.ovh). Die kostenlose App Go Charlie füllt Stunden und Rechnungen für dich aus.",
+        "footer": "Kostenlose Vorlage von Go Charlie (gocharlieapp.com). Die kostenlose App Go Charlie füllt Stunden und Rechnungen für dich aus.",
         "store_cc": "de",
         "play_hl": "de",
         "apple_badge": "de-de",
@@ -46,7 +46,7 @@ LANGS = {
         "h1": "Stundenzettel Vorlage kostenlos – Excel & PDF",
         "updated": "Aktualisiert: 2026-12-18 • Lesezeit: ~4 Min.",
         "nav": [("/de/gps-time-tracking/", "GPS‑Zeiterfassung"), ("/de/tools/", "Kostenlose Tools"), ("/de/guides/", "Alle Leitfäden")],
-        "footer_html": '© 2026 Go Charlie • <a href="/de/">Start</a> • <a href="/de/guides/">Leitfäden</a> • <a href="/de/privacy/">Datenschutz</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        "footer_html": '© 2026 Go Charlie • <a href="/de/">Start</a> • <a href="/de/guides/">Leitfäden</a> • <a href="/de/privacy/">Datenschutz</a> • Kontakt: <a href="mailto:hello@gocharlieapp.com">hello@gocharlieapp.com</a>',
         "dl_xlsx": "⬇ Excel herunterladen (.xlsx)",
         "dl_pdf": "⬇ PDF zum Ausdrucken",
         "cta": "Jetzt mit Go Charlie starten",
@@ -129,7 +129,7 @@ LANGS = {
         "sign": "Podpis zleceniodawcy: ____________________",
         "date": "Data: ____________",
         "money_fmt": '#,##0.00 "zł"',
-        "footer": "Darmowy szablon od Go Charlie (baxilancer.ovh). Darmowa aplikacja Go Charlie sama uzupełnia godziny i faktury.",
+        "footer": "Darmowy szablon od Go Charlie (gocharlieapp.com). Darmowa aplikacja Go Charlie sama uzupełnia godziny i faktury.",
         "store_cc": "pl",
         "play_hl": "pl",
         "apple_badge": "pl-pl",
@@ -139,7 +139,7 @@ LANGS = {
         "h1": "Ewidencja godzin pracy – darmowy wzór w Excelu i PDF",
         "updated": "Aktualizacja: 2026-12-18 • Czas czytania: ~4 min",
         "nav": [("/pl/gps-time-tracking/", "GPS"), ("/pl/tools/", "Darmowe narzędzia"), ("/pl/guides/", "Wszystkie poradniki")],
-        "footer_html": '© 2026 Go Charlie • <a href="/pl/">Start</a> • <a href="/pl/guides/">Poradniki</a> • <a href="/pl/privacy/">Prywatność</a> • Kontakt: <a href="mailto:baxilancer@gmail.com">baxilancer@gmail.com</a>',
+        "footer_html": '© 2026 Go Charlie • <a href="/pl/">Start</a> • <a href="/pl/guides/">Poradniki</a> • <a href="/pl/privacy/">Prywatność</a> • Kontakt: <a href="mailto:hello@gocharlieapp.com">hello@gocharlieapp.com</a>',
         "dl_xlsx": "⬇ Pobierz Excel (.xlsx)",
         "dl_pdf": "⬇ Pobierz PDF do druku",
         "cta": "Zacznij z Go Charlie już dziś",
@@ -368,7 +368,7 @@ def build_page(t, lang):
     desc = html.escape(t["meta_desc"])
     style = open(os.path.join(os.path.dirname(__file__), "..", "templates/timesheet-template-for-contractors/index.html"), encoding="utf-8").read()
     style = style[style.index("  <style>"): style.index("</head>")]
-    apple = f"https://apps.apple.com/{t['store_cc']}/app/baxilancer/id6757809629"
+    apple = f"https://apps.apple.com/{t['store_cc']}/app/id6757809629"
     play = f"https://play.google.com/store/apps/details?id=com.tomakles.baxilancer&hl={t['play_hl']}"
     return f"""<!DOCTYPE html>
 <html lang="{t['html_lang']}">
